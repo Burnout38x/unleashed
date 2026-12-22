@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/shared/rocks/rock.gdshader" id="1_aexyk"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/shared/rocks/rock_albedo.png" id="2_61h34"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/shared/rocks/rock_normal.png" id="3_oa0mw"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/shared/rocks/rock_orm.png" id="4_444rk"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_aexyk")
+shader_parameter/albedo_tex = ExtResource("2_61h34")
+shader_parameter/normal_tex = ExtResource("3_oa0mw")
+shader_parameter/orm_tex = ExtResource("4_444rk")
+shader_parameter/tile_rect = Vector4(0, 0, 1, 1)
+shader_parameter/tri_rect = Vector4(0, 0, 1, 1)
+shader_parameter/tri_scale = 0.3333333333333333
+shader_parameter/normal_strength = null
+shader_parameter/ao_strength = null
+shader_parameter/wet_strength = null
+shader_parameter/tint = null
+shader_parameter/tri_tint = Vector3(2.9, 2.85, 2.75)
+shader_parameter/tri_tilt = null

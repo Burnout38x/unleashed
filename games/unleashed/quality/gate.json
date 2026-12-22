@@ -1,0 +1,5 @@
+{
+  "_about": "Which files tests/style_check.gd holds to strict. strict_paths must pass now; everything else is reported until the lead sets strict_everywhere to true (or runs the test with -- --strict-all).",
+  "strict_paths": ["res://games/unleashed/style/"],
+  "strict_everywhere": false
+}

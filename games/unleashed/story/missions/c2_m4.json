@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c2_m4",
+ "chapter": 2,
+ "order": 6,
+ "slot": "required",
+ "title": "Dune's road",
+ "brief": [
+  "Dune takes the rough terrace cut where wheels can't follow.",
+  "Hover only. Catch Dune's Skiff and take it down before the end."
+ ],
+ "type": "chase",
+ "params": {
+  "target": "dune"
+ },
+ "place": "terrace",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "rare",
+ "drive_rule": "hover",
+ "skills": "on",
+ "driver": "dune",
+ "field": [
+  "dune",
+  "marrow",
+  "kite"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within",
+   "share": 0.8
+  },
+  {
+   "kind": "unleash_takedown"
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c2_m3"
+ ],
+ "unlocks": [
+  "c2_m5",
+  "c2_boss"
+ ]
+}

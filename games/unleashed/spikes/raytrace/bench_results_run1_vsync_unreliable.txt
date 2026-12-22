@@ -1,0 +1,16 @@
+# 2026-12-14T20:20:31Z 4.8.stable.official.6b1d9928d
+rep=1 RT_RESULT res=1080 look=base rt=off gpu_ms_median=5.10 gpu_ms_mean=5.66 cpu_ms_median=0.15 wall_ms_median=8.35 samples=300 triangles=638 status=no pass
+rep=1 RT_RESULT res=1080 look=base rt=sw gpu_ms_median=22.19 gpu_ms_mean=24.97 cpu_ms_median=0.20 wall_ms_median=24.65 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=1 RT_RESULT res=1080 look=high rt=off gpu_ms_median=43.79 gpu_ms_mean=54.44 cpu_ms_median=0.31 wall_ms_median=45.52 samples=300 triangles=638 status=no pass
+rep=1 RT_RESULT res=1080 look=high rt=sw gpu_ms_median=21.48 gpu_ms_mean=57.74 cpu_ms_median=0.35 wall_ms_median=21.50 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=1 RT_RESULT res=2160 look=base rt=off gpu_ms_median=4.16 gpu_ms_mean=4.40 cpu_ms_median=0.18 wall_ms_median=8.32 samples=300 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=base rt=sw gpu_ms_median=7.52 gpu_ms_mean=7.53 cpu_ms_median=0.23 wall_ms_median=8.31 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=1 RT_RESULT res=2160 look=high rt=off gpu_ms_median=45.27 gpu_ms_mean=75.87 cpu_ms_median=0.46 wall_ms_median=45.50 samples=300 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high rt=sw gpu_ms_median=50.68 gpu_ms_mean=50.68 cpu_ms_median=0.42 wall_ms_median=6.90 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=2 RT_RESULT res=1080 look=base rt=off gpu_ms_median=7.09 gpu_ms_mean=8.90 cpu_ms_median=0.10 wall_ms_median=8.89 samples=300 triangles=638 status=no pass
+rep=2 RT_RESULT res=1080 look=base rt=sw gpu_ms_median=2.08 gpu_ms_mean=2.25 cpu_ms_median=0.19 wall_ms_median=5.54 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=2 RT_RESULT res=1080 look=high rt=off gpu_ms_median=12.42 gpu_ms_mean=15.86 cpu_ms_median=0.35 wall_ms_median=12.47 samples=300 triangles=638 status=no pass
+rep=2 RT_RESULT res=1080 look=high rt=sw gpu_ms_median=39.67 gpu_ms_mean=51.74 cpu_ms_median=0.33 wall_ms_median=40.17 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=2 RT_RESULT res=2160 look=base rt=off gpu_ms_median=3.12 gpu_ms_mean=3.21 cpu_ms_median=0.15 wall_ms_median=3.95 samples=300 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=base rt=sw gpu_ms_median=7.43 gpu_ms_mean=8.02 cpu_ms_median=0.21 wall_ms_median=7.66 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'
+rep=2 RT_RESULT res=2160 look=high rt=sw gpu_ms_median=473.75 gpu_ms_mean=473.75 cpu_ms_median=0.67 wall_ms_median=6.89 samples=300 triangles=638 status=sw: pipeline ready on 'Apple M4 Pro (Apple9)'

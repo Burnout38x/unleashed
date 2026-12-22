@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "glass_edge"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.10, 0.16, 0.13, 1)
+shader_parameter/roughness = 0.04
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.6
+shader_parameter/env_fallback_desktop = 0.3
+shader_parameter/phone_lift = 0.6

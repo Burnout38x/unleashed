@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/saltline/shaders/props.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/palette_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/palette_orm.png" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/palette_emit.png" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/concrete_diff.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/macro.png" id="6"]
+
+[resource]
+resource_name = "props"
+shader = ExtResource("1")
+shader_parameter/palette_albedo = ExtResource("2")
+shader_parameter/palette_orm = ExtResource("3")
+shader_parameter/palette_emit = ExtResource("4")
+shader_parameter/detail_albedo = ExtResource("5")
+shader_parameter/macro = ExtResource("6")
+shader_parameter/detail_scale = 0.47619
+shader_parameter/sun_dir = Vector3(-0.256000, 0.156000, -0.954000)
+shader_parameter/baked_sun = true
+shader_parameter/detail_far = 30.0

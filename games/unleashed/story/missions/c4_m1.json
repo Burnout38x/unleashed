@@ -1,0 +1,55 @@
+{
+ "format": 1,
+ "id": "c4_m1",
+ "chapter": 4,
+ "order": 1,
+ "slot": "required",
+ "title": "Freight tunnel",
+ "brief": [
+  "Brask heard you took a seat from Vex. Brask is bigger than Vex.",
+  "Wheels only. Reach the end of the tunnels ahead of three hunters."
+ ],
+ "type": "escape",
+ "params": {
+  "hunters": [
+   "brask",
+   "vex",
+   "corvo"
+  ],
+  "wrecks": 2
+ },
+ "place": "vault_line",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "legendary",
+ "drive_rule": "wheels",
+ "skills": "on",
+ "driver": "brask",
+ "field": [
+  "brask",
+  "vex",
+  "corvo"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "no_wrecks"
+  },
+  {
+   "kind": "charge",
+   "cells": 5
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [],
+ "unlocks": [
+  "c4_m2",
+  "c4_boss"
+ ]
+}

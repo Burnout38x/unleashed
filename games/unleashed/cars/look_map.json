@@ -1,0 +1,149 @@
+{
+ "format": 1,
+ "note": "Roster cars drawn by a generated look (art_src/cars/generated, make_gen_car.sh). scripts/car.gd draws a physics car with 'look' at the listed tiers when that look's files are present, else with the roster's own look (the scripted model, or the stand in). Roster ids, names, stats and prices are unchanged. Blade's scripted look stays in cars/blade.json (the loader's fallback and the comparison); the other four roster cars also carry their generated look in cars/<id>.json, so cars on rails and the garage show it too. The owner can change any row.",
+ "looks": {
+  "blade": {
+   "look": "blade_gt",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "common mid engine coupe: Blade's own generated body"
+  },
+  "tempest": {
+   "look": "gen_wedge",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "legendary hyper wedge with a split tail: the angular mid engine car"
+  },
+  "lumen": {
+   "look": "gen_rosso",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "epic swept coupe with seams curling over the arches: the curved mid engine car"
+  },
+  "arc": {
+   "look": "gen_coupe",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "rare car under a hoop wing: the front engine coupe with its hoop wing"
+  },
+  "meridian": {
+   "look": "gen_volt",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "odyssey long low grand tourer by Blade's maker: the long electric fastback"
+  },
+  "wraith": {
+   "look": "sf_wraith",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "epic black glass wedge on blade wheels with one thin seam: a ready made model by Max Hordin (CC BY, art_src/cars/sketchfab/credits.json)"
+  },
+  "zenith": {
+   "look": "sf_zenith",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "odyssey hover on four open rings, a forked tail over a flat glass topped hull: a ready made model by radekstepan (CC BY, art_src/cars/sketchfab/credits.json)"
+  },
+  "ridge": {
+   "look": "sf_ridge",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "common all terrain buggy on exposed arms with a roof light bar: a ready made model by TiyaMakes (CC BY, art_src/cars/sketchfab/credits.json)"
+  },
+  "halo": {
+   "look": "sf_halo",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "legendary hover, a low flat hull with a glowing ring pod circling the tail: a ready made model by NIXO (CC BY, art_src/cars/sketchfab/credits.json)"
+  },
+  "rook": {
+   "look": "sf_rook",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "rare armoured rammer on big treaded wheels: a ready made model by Vijaysarathi (CC BY, art_src/cars/sketchfab/credits.json)"
+  },
+  "cinder": {
+   "look": "sf_cinder",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "dark muscle car with burnt orange stripes: a ready made model (CC BY, author in art_src/cars/sketchfab/credits.json)"
+  },
+  "vapor": {
+   "look": "sf_vapor",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "low black supercar on bronze wheels: a ready made model (CC BY, author in art_src/cars/sketchfab/credits.json)"
+  },
+  "mantis": {
+   "look": "sf_mantis",
+   "tiers": [
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "apex"
+   ],
+   "why": "narrow hover car on four pad arms: a ready made model by VertaScan (CC BY, art_src/cars/sketchfab/credits.json)"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "format": 1,
+ "id": "c1_m4",
+ "chapter": 1,
+ "order": 6,
+ "slot": "required",
+ "title": "Wren's game",
+ "brief": [
+  "Wren marked four cars on Saltline for a bet, Wren's own included.",
+  "Take all four down inside three laps. Wren will not make it easy."
+ ],
+ "type": "takedown_targets",
+ "params": {
+  "targets": [
+   "wren",
+   "dune",
+   "ilse",
+   "brask"
+  ],
+  "count": 4,
+  "laps": 3
+ },
+ "place": "saltline",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "common",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "wren",
+ "field": [
+  "wren",
+  "dune",
+  "ilse",
+  "brask",
+  "marrow"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within_laps",
+   "laps": 2
+  },
+  {
+   "kind": "distinct_causes"
+  }
+ ],
+ "reward": {
+  "district": 1,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c1_m3"
+ ],
+ "unlocks": [
+  "c1_m5",
+  "c1_boss"
+ ]
+}

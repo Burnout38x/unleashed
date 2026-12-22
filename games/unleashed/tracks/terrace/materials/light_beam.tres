@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/terrace/shaders/beam.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/lightmap.png" id="2"]
+
+[resource]
+resource_name = "light_beam"
+shader = ExtResource("1")
+shader_parameter/lightmap = ExtResource("2")
+shader_parameter/lm_rect = Vector4(-420.000, 760.000, 1920.000, 1320.000)
+shader_parameter/lm_scale = 6.000

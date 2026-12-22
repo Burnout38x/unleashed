@@ -1,0 +1,458 @@
+{
+ "format": 1,
+ "chapter": 4,
+ "pools": {
+  "first_overtake": [
+   [
+    "chief",
+    "Good. Hold it there."
+   ],
+   [
+    "chief",
+    "Clean pass. Now protect it."
+   ]
+  ],
+  "takedown": [
+   [
+    "chief",
+    "Good hit. Back on the line."
+   ],
+   [
+    "chief",
+    "That one's done. Next."
+   ]
+  ],
+  "last_lap": [
+   [
+    "chief",
+    "Last lap. Nothing silly."
+   ],
+   [
+    "chief",
+    "Final stretch. Keep it tidy."
+   ]
+  ],
+  "falling_behind": [
+   [
+    "chief",
+    "Breathe. Next corner, not the last one."
+   ],
+   [
+    "chief",
+    "Lost a place. Take it back on exit."
+   ]
+  ],
+  "wreck": [
+   [
+    "chief",
+    "Reset. You're fine. Drive."
+   ],
+   [
+    "chief",
+    "Shake it off. The line's still there."
+   ]
+  ]
+ },
+ "missions": {
+  "c4_m1": {
+   "before": [
+    [
+     "brask",
+     "You hit my friend. Tunnels are narrow."
+    ],
+    [
+     "chief",
+     "Brask fills the tunnel. Pass in the cuttings, not inside."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "brask",
+      "Run, then. Tunnels end."
+     ]
+    ],
+    "takedown": [
+     [
+      "chief",
+      "Good. Keep moving."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Brask is closing. Don't brake in a straight line."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Daylight ahead. That's the end gate."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "brask",
+     "Fast. Next time, the tunnel's shorter."
+    ]
+   ],
+   "loss": [
+    [
+     "brask",
+     "Tunnels are narrow. Told you."
+    ]
+   ]
+  },
+  "c4_m2": {
+   "before": [
+    [
+     "brask",
+     "You want my seat? Come and push."
+    ],
+    [
+     "chief",
+     "Brask brakes early at junctions. Hit there."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "chief",
+      "Don't pass. Stay behind and hit."
+     ]
+    ],
+    "takedown": [
+     [
+      "brask",
+      "You push well."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Brask's away in the tunnel. Close in the cutting."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate soon. Hit now."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "brask",
+     "Seventh seat. Earned with the bumper."
+    ],
+    [
+     "chief",
+     "Seven. Ilse next, and Ilse doesn't touch anyone."
+    ]
+   ],
+   "loss": [
+    [
+     "brask",
+     "Push harder next time."
+    ]
+   ]
+  },
+  "c4_m3": {
+   "before": [
+    [
+     "ilse",
+     "My times. Clean ones. Match them, then we talk."
+    ],
+    [
+     "chief",
+     "Mist on the crests. Trust your marks, not your eyes."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "ilse",
+      "You're behind my split. I'm not surprised."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last gate. Hold the line through the mist."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "ilse",
+     "Acceptable. Come and race me properly."
+    ]
+   ],
+   "loss": [
+    [
+     "ilse",
+     "Messy. Again, with fewer corrections."
+    ]
+   ]
+  },
+  "c4_o1": {
+   "before": [
+    [
+     "chief",
+     "Hover slides hiss, not squeal. Listen for it."
+    ],
+    [
+     "chief",
+     "Long sweepers, no room to spare. Nine cells."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Behind on cells. Start the slide earlier."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last sweeper before daylight. Make it long."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Clean slides in a tunnel. Not many manage that."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "You lifted in the tunnel. Commit."
+    ]
+   ]
+  },
+  "c4_o2": {
+   "before": [
+    [
+     "corvo",
+     "My friends brake later than you. Watch."
+    ],
+    [
+     "chief",
+     "They brake late. Hit them at turn in."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "corvo",
+      "Careless of them."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "chief",
+      "Good. Next mark."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "They're away. Out-brake them at the next junction."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Finish it."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "corvo",
+     "Noted. You brake late too."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Junctions are where they're slow. Use them."
+    ]
+   ]
+  },
+  "c4_m4": {
+   "before": [
+    [
+     "chief",
+     "Everything we own is in that pod. No pressure."
+    ],
+    [
+     "corvo",
+     "Pods are slow. Crests are blind. Bad combination."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "chief",
+      "Good hit. Get back beside the pod."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Pod's alone over the crest. Drop back."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "corvo",
+      "Leaving the pod? Generous."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate. Stay beside it."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Spares are safe. So's the crew."
+    ]
+   ],
+   "loss": [
+    [
+     "corvo",
+     "Should have braked later."
+    ]
+   ]
+  },
+  "c4_m5": {
+   "before": [
+    [
+     "ilse",
+     "No contact. If you touch me, you've already lost."
+    ],
+    [
+     "chief",
+     "Ilse is perfect, not fast. Be braver in the switchbacks."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "ilse",
+      "Clean pass. Thank you."
+     ]
+    ],
+    "takedown": [
+     [
+      "ilse",
+      "Was that necessary?"
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Ilse won't make a mistake. You have to make the gap."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Clean and late into the final switchback."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "ilse",
+     "Eighth seat. You earned it fairly."
+    ],
+    [
+     "chief",
+     "Eight. Corvo next. Corvo brakes after everyone."
+    ]
+   ],
+   "loss": [
+    [
+     "ilse",
+     "Clean racing wins. It usually does."
+    ]
+   ]
+  },
+  "c4_boss": {
+   "before": [
+    [
+     "corvo",
+     "Brake when you like. I'll brake after."
+    ],
+    [
+     "chief",
+     "Corvo out-brakes, then runs wide. Cut back on exit."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "corvo",
+      "Brave. Do it again at the junction."
+     ]
+    ],
+    "takedown": [
+     [
+      "corvo",
+      "You braked later than me. Impossible."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "corvo",
+      "You blinked."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Final junction. Close the inside."
+     ]
+    ]
+   },
+   "heat_won": [
+    [
+     "chief",
+     "Heat's yours. Corvo will dive harder."
+    ]
+   ],
+   "heat_lost": [
+    [
+     "chief",
+     "Corvo got the inside. Close the door earlier."
+    ]
+   ],
+   "win": [
+    [
+     "corvo",
+     "Ninth seat. You out-braked me. Remember it."
+    ],
+    [
+     "chief",
+     "Nine. One left, and Sable never loses it."
+    ]
+   ],
+   "loss": [
+    [
+     "corvo",
+     "I braked later. I always do."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c2_m3",
+ "chapter": 2,
+ "order": 3,
+ "slot": "required",
+ "title": "Switchbacks",
+ "brief": [
+  "Dune trains on the terraces at dawn. Odile wants your times first.",
+  "Seven gates on Terrace Pass. The blind crests hide every one."
+ ],
+ "type": "time_gates",
+ "params": {
+  "gates": 7,
+  "slack": 1.25
+ },
+ "place": "terrace",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "rare",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "dune",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "time_left",
+   "share": 0.3
+  },
+  {
+   "kind": "time_left",
+   "share": 0.6
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c2_m2"
+ ],
+ "unlocks": [
+  "c2_o1",
+  "c2_o2",
+  "c2_m4",
+  "c2_boss"
+ ]
+}

@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/badge.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/materials/car/badges.png" id="2"]
+
+[resource]
+resource_name = "badge_emblem_skard"
+shader = ExtResource("1")
+shader_parameter/ink_colour = Color(0.86, 0.86, 0.87, 1)
+shader_parameter/panel_on = 0.0
+shader_parameter/ink_metallic = 1.0
+shader_parameter/ink_roughness = 0.12
+shader_parameter/cell_rect = Vector4(0.5, 0.0, 0.625, 0.111111)
+shader_parameter/use_vertex_ink = false
+shader_parameter/fill_background = true
+shader_parameter/atlas = ExtResource("2")
+shader_parameter/spot_aspect = 2.167
+shader_parameter/flip_u = false

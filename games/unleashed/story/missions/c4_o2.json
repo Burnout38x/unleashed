@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "id": "c4_o2",
+ "chapter": 4,
+ "order": 5,
+ "slot": "optional",
+ "title": "Junctions",
+ "brief": [
+  "Corvo and friends brake late into every junction. Make it cost them.",
+  "Four marked cars, three laps on Vault Line."
+ ],
+ "type": "takedown_targets",
+ "params": {
+  "targets": [
+   "corvo",
+   "brask",
+   "vex",
+   "tallis"
+  ],
+  "count": 4,
+  "laps": 3
+ },
+ "place": "vault_line",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "legendary",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "corvo",
+ "field": [
+  "corvo",
+  "brask",
+  "vex",
+  "tallis",
+  "kite"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within_laps",
+   "laps": 2
+  },
+  {
+   "kind": "distinct_causes"
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m3"
+ ],
+ "unlocks": []
+}

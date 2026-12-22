@@ -1,0 +1,315 @@
+{
+	"format": 1,
+	"note": "Numbers the balance model needs beyond the game's own data files (DESIGN.md sections 4A, 4B, 5, 6, 6A). Read by balance/balance_model.gd; asserted by tests/balance_test.gd.",
+	"lap": {
+		"note": "Point mass over the Saltline centre line, planned the way tests/autopilot.gd plans the benchmark lap: corner speed from 13 m/s2 per 1.5 grip, braking 13 m/s2 per 18 brake, drive launch x (1 - (v/top)^2). Mass does not change lap time in car.gd (drive and grip both scale with mass), so it is a contact axis only.",
+		"track": "res://games/unleashed/tracks/saltline/track.json",
+		"reference_car": "blade",
+		"lat_per_grip": 8.6667,
+		"brake_plan": 13.0,
+		"smooth": 2,
+		"span": 3,
+		"measured": {
+			"note": "Benchmark laps measured with balance/bench_laps.gd on Saltline, roster stats, 2026-12-14 (before this pass) and after it. Blade 62.69 s was measured earlier by the S2 drive test.",
+			"before": {
+				"blade": 62.741,
+				"vapor": 62.802,
+				"tempest": 59.947,
+				"skiff": 68.182,
+				"meridian": 58.939
+			},
+			"after": {
+				"blade": 62.741,
+				"meridian": 58.939,
+				"ridge": 62.968,
+				"arc": 61.626,
+				"lumen": 60.559,
+				"tempest": 59.466,
+				"skiff": 63.389,
+				"mantis": 62.074
+			},
+			"hover_rule_before": {
+				"skiff": 66.97
+			}
+		},
+		"max_model_error_pct": 1.0,
+		"max_step_pct": 2.0,
+		"max_ladder_pct": 9.0,
+		"hover_lane_s": 0.8,
+		"hover_max_with_lane_pct": 1.5,
+		"hover_max_without_lane_pct": 3.0
+	},
+	"skills": {
+		"note": "Lap gain at Rank III measured by tests/skill_balance_test.gd on the grey track (flying laps, same scripted drifts, drafts and passes on both runs), after the balance pass's car and skill numbers (2026-12-14); measured_before_pct is the run before it. One cell of Charge is worth cell_value_pct of lap time there (Afterglow's 0.75 extra cells a lap gave +0.89% on the old Lumen). Meridian's runs hit the wall about 20 times a run, so its two rows are noisy.",
+		"measured_rank3_pct": {
+			"afterglow": 0.41,
+			"late_apex": 0.69,
+			"phase_step": -1.8,
+			"bulwark": -1.02,
+			"overdrive": 0.05,
+			"updraft": 0.49,
+			"echo_charge": 1.07,
+			"ion_lance": -0.77,
+			"ghostline": 0.3,
+			"slingshot": -0.01,
+			"pair_meridian": -0.13,
+			"pair_zenith": 0.16
+		},
+		"measured_with": {},
+		"cell_value_pct": 1.19,
+		"clean_exits_per_lap": 3,
+		"unleash_per_lap": 1,
+		"draft_s_per_lap": 6.0,
+		"race_value": {
+			"note": "What a defensive or contact skill saves in a race, seconds a use, against a lap the solo benchmark cannot show: a Static Net or Magnet Mine dodged, a wreck avoided (3 s), a takedown (1 cell back and a rival out of the way). Chance a use meets that event in a race lap. Updraft: the marked gap (at most 0.5 s by the track rules) plus a laid Cold Patch or Magnet Mine cleared (about 2 s) on 3 uses in 10. Slingshot: the boost cell it replaces (about 0.75 s) plus arriving at full speed the moment the draft ends, with no wind up, at a pass (about 0.3 s, an estimate for play to confirm).",
+			"phase_step": {
+				"saves_s": 1.6,
+				"chance": 0.6
+			},
+			"bulwark": {
+				"saves_s": 3.0,
+				"chance": 0.35
+			},
+			"updraft": {
+				"saves_s": 1.1,
+				"chance": 1.0
+			},
+			"ion_lance": {
+				"saves_s": 2.4,
+				"chance": 0.5
+			},
+			"slingshot": {
+				"saves_s": 1.05,
+				"chance": 1.0
+			}
+		},
+		"max_rank3_over_rank1": 1.5,
+		"max_uptime": 0.35,
+		"cells_per_lap": 4.0,
+		"lap_s": 62.7,
+		"measured_before_pct": {
+			"afterglow": 0.89,
+			"late_apex": 0.66,
+			"phase_step": -1.69,
+			"bulwark": -0.96,
+			"overdrive": 0.04,
+			"updraft": -0.07,
+			"echo_charge": 1.1,
+			"ion_lance": -0.01,
+			"ghostline": 0.26,
+			"slingshot": -0.63,
+			"pair_meridian": 1.1,
+			"pair_zenith": -0.16
+		}
+	},
+	"players": {
+		"note": "Three simulated players. pool: finishing places at the cap, drawn at random, by hour band (hours 1-2, 3-7, 8+). Each level below the cap costs one place (a level step is about 2% of lap time). Takedowns and drift cells per race. objective: chance of the third star when winning. Rookie opponents run 88-92% pace, so the same driver places better there.",
+		"new": {
+			"difficulty": "rookie",
+			"pool": [
+				[
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				],
+				[
+					1,
+					1,
+					2,
+					2,
+					3,
+					4
+				],
+				[
+					1,
+					1,
+					2,
+					2,
+					3,
+					3
+				]
+			],
+			"takedowns": [
+				1,
+				2
+			],
+			"cells": [
+				2,
+				4
+			],
+			"objective": 0.25,
+			"dailies": true,
+			"calendar": false,
+			"trials_per_day": 0,
+			"story_every": 3
+		},
+		"average": {
+			"difficulty": "pro",
+			"pool": [
+				[
+					1,
+					2,
+					2,
+					3,
+					3,
+					4
+				],
+				[
+					1,
+					1,
+					2,
+					2,
+					3,
+					4
+				],
+				[
+					1,
+					1,
+					1,
+					2,
+					2,
+					3
+				]
+			],
+			"takedowns": [
+				2,
+				3
+			],
+			"cells": [
+				3,
+				6
+			],
+			"objective": 0.35,
+			"dailies": true,
+			"calendar": false,
+			"trials_per_day": 0,
+			"story_every": 3
+		},
+		"skilled": {
+			"difficulty": "legend",
+			"pool": [
+				[
+					1,
+					1,
+					2,
+					2,
+					3,
+					3
+				],
+				[
+					1,
+					1,
+					1,
+					2,
+					2,
+					3
+				],
+				[
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			],
+			"takedowns": [
+				2,
+				4
+			],
+			"cells": [
+				5,
+				8
+			],
+			"objective": 0.5,
+			"dailies": true,
+			"calendar": true,
+			"trials_per_day": 2,
+			"story_every": 3,
+			"hours_per_day": 2
+		}
+	},
+	"sim": {
+		"hours": 20,
+		"events_per_hour": 12,
+		"events_per_session": 4,
+		"hours_per_day": 1,
+		"start_day": "2027-01-04",
+		"seed": 2027,
+		"runs": 3,
+		"story_pass": 0.85,
+		"place_per_level": 0.6
+	},
+	"targets": {
+		"note": "DESIGN.md section 6, a new player at Pro worked through. Coins and Embers EARNED by the end of the hour.",
+		"average": {
+			"1": {
+				"coins": 11000,
+				"embers": 230
+			},
+			"5": {
+				"coins": 65000,
+				"embers": 1250
+			},
+			"20": {
+				"coins": 300000,
+				"embers": 5600
+			}
+		},
+		"tolerance": 0.05,
+		"owns": {
+			"1": [
+				"blade",
+				"pip",
+				"ridge"
+			],
+			"5": [
+				"blade",
+				"pip",
+				"ridge",
+				"bruiser",
+				"vapor",
+				"skiff",
+				"lumen"
+			],
+			"20": [
+				"blade",
+				"pip",
+				"ridge",
+				"bruiser",
+				"vapor",
+				"arc",
+				"skiff",
+				"lumen",
+				"mantis",
+				"tempest"
+			]
+		},
+		"session_coins": [
+			3500,
+			4700
+		],
+		"session_embers": [
+			60,
+			100
+		],
+		"dead_end_minutes": 20,
+		"rookie_min_of_pro": 0.75,
+		"legend_min_over_pro": 1.1,
+		"underdog_min": 0.85,
+		"underdog_max": 1.05,
+		"loaner_min": 0.55,
+		"farm_max_of_career": 1.0,
+		"unlock_hours": {
+			"rook": 6,
+			"wraith": 12,
+			"cinder": 20,
+			"halo": 20
+		},
+		"odyssey_weeks_3_days": 28,
+		"dead_end_late_minutes": 60
+	}
+}

@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "leather"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.040, 0.034, 0.031, 1)
+shader_parameter/roughness = 0.46
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.45
+shader_parameter/pattern = 3
+shader_parameter/pattern_scale = 2600.0
+shader_parameter/pattern_strength = 0.45
+shader_parameter/pattern_roughness = 0.16
+shader_parameter/clearcoat_amount = 0.25
+shader_parameter/clearcoat_roughness = 0.25
+shader_parameter/env_amount = 0.3

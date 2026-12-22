@@ -1,0 +1,17 @@
+{
+ "format": 1,
+ "note": "Colours of the paint cosmetics (economy/data/prices.json owns names and prices). Sold paints by id; earned paints by id, or by prefix: mastery paints take the colour for their mastery level, an Odyssey paint the odyssey colour. A paint with no colour here is not shown in the garage.",
+ "sold": {
+  "paint_sunset": "#e8602c",
+  "paint_ice": "#9fd8ee",
+  "paint_graphite": "#3b4048",
+  "paint_lime": "#a6d63a",
+  "paint_pearl": "#ece6da"
+ },
+ "earned": {
+  "rival_paint_ash": "#7d7468",
+  "rival_paint_vex": "#7b1230"
+ },
+ "mastery": ["#2e6f7a", "#2e6f7a", "#7a3e8c", "#7a3e8c", "#b4772a", "#b4772a", "#1e5aa8", "#1e5aa8", "#c9b24a", "#c9b24a"],
+ "odyssey": "#d7dcf5"
+}

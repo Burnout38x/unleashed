@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/saltline/shaders/kerb.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/macro.png" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/concrete_diff.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/concrete_nor.jpg" id="4"]
+
+[resource]
+resource_name = "road_kerb"
+shader = ExtResource("1")
+shader_parameter/macro = ExtResource("2")
+shader_parameter/detail_albedo = ExtResource("3")
+shader_parameter/detail_normal = ExtResource("4")
+shader_parameter/detail_scale = 0.47619
+shader_parameter/sun_dir = Vector3(-0.256000, 0.156000, -0.954000)

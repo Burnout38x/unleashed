@@ -1,0 +1,56 @@
+{
+ "format": 1,
+ "id": "c3_m1",
+ "chapter": 3,
+ "order": 1,
+ "slot": "required",
+ "title": "Tailwind",
+ "brief": [
+  "Kite hunts by sitting in your slipstream until you tire.",
+  "Survive 90 seconds on Spire Heights with three cars on you."
+ ],
+ "type": "escape",
+ "params": {
+  "hunters": [
+   "kite",
+   "vex",
+   "brask"
+  ],
+  "survive": 90,
+  "wrecks": 2
+ },
+ "place": "spire_heights",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "epic",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "kite",
+ "field": [
+  "kite",
+  "vex",
+  "brask"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "no_wrecks"
+  },
+  {
+   "kind": "charge",
+   "cells": 4
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [],
+ "unlocks": [
+  "c3_m2",
+  "c3_boss"
+ ]
+}

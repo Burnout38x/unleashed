@@ -1,0 +1,246 @@
+{
+ "_about": "What each gfx_* settings value changes in a tier profile (render/tiers/*.json). Paths are section.field. 'all' applies everywhere, 'phone' only on the Compatibility renderer, 'desktop' only on Forward+. gfx_resolution and gfx_fps are handled in render_profile.gd.",
+ "gfx_shadows": {
+  "off": {
+   "all": {
+    "shadows.enabled": false
+   }
+  },
+  "low": {
+   "all": {
+    "shadows.enabled": true,
+    "shadows.mode": "orthogonal",
+    "shadows.distance": 45.0,
+    "shadows.atlas": 1024,
+    "shadows.filter": "soft_low",
+    "shadows.blend_splits": false,
+    "shadows.splits": [
+     0.1,
+     0.2,
+     0.5
+    ]
+   }
+  },
+  "medium": {
+   "all": {
+    "shadows.enabled": true,
+    "shadows.mode": "parallel_2",
+    "shadows.distance": 120.0,
+    "shadows.atlas": 2048,
+    "shadows.filter": "soft_low",
+    "shadows.blend_splits": false,
+    "shadows.splits": [
+     0.2,
+     0.4,
+     0.6
+    ]
+   }
+  },
+  "high": {
+   "all": {
+    "shadows.enabled": true,
+    "shadows.mode": "parallel_4",
+    "shadows.distance": 320.0,
+    "shadows.atlas": 4096,
+    "shadows.filter": "soft_high",
+    "shadows.blend_splits": true,
+    "shadows.splits": [
+     0.04,
+     0.12,
+     0.35
+    ]
+   }
+  }
+ },
+ "gfx_lighting": {
+  "baked": {
+   "all": {
+    "ao.ssao": false,
+    "ao.ssil": false,
+    "ao.sdfgi": false,
+    "fog.volumetric": false
+   }
+  },
+  "baked_plus": {
+   "all": {
+    "ao.ssao": false,
+    "ao.ssil": false,
+    "ao.sdfgi": false,
+    "fog.volumetric": false
+   },
+   "desktop": {
+    "ao.ssao": true
+   }
+  },
+  "dynamic": {
+   "all": {
+    "ao.ssao": false,
+    "ao.ssil": false,
+    "ao.sdfgi": false,
+    "fog.volumetric": false
+   },
+   "desktop": {
+    "ao.ssao": true,
+    "ao.ssil": true,
+    "ao.sdfgi": true,
+    "fog.volumetric": true
+   }
+  }
+ },
+ "gfx_reflections": {
+  "probes": {
+   "all": {
+    "reflections.probes": true,
+    "reflections.ssr": false,
+    "reflections.ssr_steps": 0
+   }
+  },
+  "screen_space": {
+   "all": {
+    "reflections.probes": true,
+    "reflections.ssr": false,
+    "reflections.ssr_steps": 0
+   },
+   "desktop": {
+    "reflections.ssr": true,
+    "reflections.ssr_steps": 64
+   }
+  },
+  "enhanced": {
+   "all": {
+    "reflections.probes": true,
+    "reflections.ssr": false,
+    "reflections.ssr_steps": 0
+   },
+   "desktop": {
+    "reflections.ssr": true,
+    "reflections.ssr_steps": 128
+   }
+  }
+ },
+ "gfx_aa": {
+  "off": {
+   "all": {
+    "viewport.msaa": 0,
+    "viewport.screen_aa": "off",
+    "viewport.taa": false
+   }
+  },
+  "fxaa": {
+   "all": {
+    "viewport.msaa": 0,
+    "viewport.screen_aa": "off",
+    "viewport.taa": false
+   },
+   "desktop": {
+    "viewport.screen_aa": "fxaa"
+   }
+  },
+  "msaa2": {
+   "all": {
+    "viewport.msaa": 2,
+    "viewport.screen_aa": "off",
+    "viewport.taa": false
+   }
+  },
+  "msaa4": {
+   "all": {
+    "viewport.msaa": 4,
+    "viewport.screen_aa": "off",
+    "viewport.taa": false
+   }
+  },
+  "taa_fsr": {
+   "all": {
+    "viewport.msaa": 4,
+    "viewport.screen_aa": "off",
+    "viewport.taa": false
+   },
+   "desktop": {
+    "viewport.msaa": 0,
+    "viewport.scaling_mode": "fsr2",
+    "viewport.fsr_sharpness": 0.2
+   }
+  }
+ },
+ "gfx_effects": {
+  "low": {
+   "all": {
+    "glow.enabled": false,
+    "viewport.debanding": false
+   }
+  },
+  "medium": {
+   "all": {
+    "glow.enabled": true,
+    "glow.threshold": 1.3,
+    "viewport.debanding": false
+   }
+  },
+  "high": {
+   "all": {
+    "glow.enabled": true,
+    "glow.threshold": 1.1,
+    "viewport.debanding": false
+   },
+   "desktop": {
+    "viewport.debanding": true
+   }
+  }
+ },
+ "gfx_textures": {
+  "half": {
+   "all": {
+    "textures.half": true
+   }
+  },
+  "full": {
+   "all": {
+    "textures.half": false
+   }
+  }
+ },
+ "gfx_draw": {
+  "near": {
+   "all": {
+    "draw.far": 250.0,
+    "viewport.lod_threshold": 2.0
+   }
+  },
+  "far": {
+   "desktop": {
+    "draw.far": 900.0,
+    "viewport.lod_threshold": 1.0
+   },
+   "phone": {
+    "draw.far": 400.0,
+    "viewport.lod_threshold": 1.5
+   }
+  },
+  "very_far": {
+   "desktop": {
+    "draw.far": 1500.0,
+    "viewport.lod_threshold": 0.5
+   },
+   "phone": {
+    "draw.far": 900.0,
+    "viewport.lod_threshold": 1.0
+   }
+  }
+ },
+ "gfx_motion_blur": {
+  "off": {
+   "all": {
+    "effects.motion_blur": false
+   }
+  },
+  "light": {
+   "all": {
+    "effects.motion_blur": false
+   },
+   "desktop": {
+    "effects.motion_blur": true
+   }
+  }
+ }
+}

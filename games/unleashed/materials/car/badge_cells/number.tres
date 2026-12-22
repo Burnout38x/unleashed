@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/badge.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/materials/car/badges.png" id="2"]
+
+[resource]
+resource_name = "badge_number"
+shader = ExtResource("1")
+shader_parameter/ink_colour = Color(0.012, 0.012, 0.014, 1)
+shader_parameter/panel_on = 1.0
+shader_parameter/ink_metallic = 0.0
+shader_parameter/ink_roughness = 0.4
+shader_parameter/cell_rect = Vector4(0.25, 0.777778, 0.375, 0.888889)
+shader_parameter/use_vertex_ink = false
+shader_parameter/fill_background = true
+shader_parameter/atlas = ExtResource("2")

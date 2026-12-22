@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/lamp.gdshader" id="1"]
+
+[resource]
+resource_name = "tail_light"
+shader = ExtResource("1")
+shader_parameter/emit_colour = Color(1, 0.42, 0.102, 1)
+shader_parameter/energy = 7.0
+shader_parameter/lit = 1.0
+shader_parameter/off_albedo = Color(0.32, 0.06, 0.03, 1)
+shader_parameter/off_roughness = 0.3
+shader_parameter/spill = 0.4
+shader_parameter/guide_falloff = 0.4

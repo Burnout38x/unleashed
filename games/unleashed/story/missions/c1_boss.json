@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "c1_boss",
+ "chapter": 1,
+ "order": 8,
+ "slot": "boss",
+ "title": "Vex",
+ "brief": [
+  "Vex holds the second seat and wants your car in the barrier.",
+  "Best of three Sprint heats. Vex will lean on you every heat."
+ ],
+ "type": "boss",
+ "params": {
+  "boss": "vex"
+ },
+ "place": "saltline",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "common",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "vex",
+ "field": [
+  "vex"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "sweep"
+  },
+  {
+   "kind": "boss_takedown"
+  }
+ ],
+ "reward": {
+  "district": 1,
+  "boss": true,
+  "chapter_final": false
+ },
+ "requires": [
+  "c1_m1",
+  "c1_m2",
+  "c1_m3",
+  "c1_m4",
+  "c1_m5"
+ ],
+ "unlocks": [],
+ "boss_moves": [
+  "Holds a Pulse Ram from the start",
+  "Takes the inside line at Brine Hook",
+  "Holds a Magnet Mine for the last straight"
+ ],
+ "boss_timing": "legend",
+ "seat": 2
+}

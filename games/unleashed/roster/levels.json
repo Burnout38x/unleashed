@@ -1,0 +1,31 @@
+{
+	"format": 1,
+	"note": "Level bands from DESIGN.md section 4A. Hover cars: grip band times hover_grip_scale, brake band times hover_brake_scale. Raised from 0.77 and 0.8333 on 2026-12-14 (lead decision, research/balance-pass.md): the lowest scales at which every hover car on Saltline lands within 1.5% of its level wheeled mean with its water lane and within 3% without it.",
+	"order": ["common", "rare", "epic", "legendary", "odyssey"],
+	"hover_grip_scale": 0.92,
+	"hover_brake_scale": 0.88,
+	"mass_kg": [1000, 1700],
+	"hover_mass_kg": [950, 1000],
+	"charge_cells": 3,
+	"levels": {
+		"common": {"name": "Common", "rank": 1, "colour": "slate", "cars": 4, "top_kmh": [200, 216], "launch": [11.0, 12.0], "grip": [1.40, 1.50], "brake": [17.0, 18.0], "lap_pct": 100.0, "lap_tol": 0.5, "skills": 0, "tuning_embers": 40, "routes": {"starter": 1, "bought": 3}},
+		"rare": {"name": "Rare", "rank": 2, "colour": "cobalt", "cars": 4, "top_kmh": [212, 226], "launch": [11.5, 12.5], "grip": [1.45, 1.55], "brake": [17.5, 18.5], "lap_pct": 98.0, "lap_tol": 0.5, "skills": 0, "tuning_embers": 70, "routes": {"bought": 3, "unlock": 1}},
+		"epic": {"name": "Epic", "rank": 3, "colour": "violet", "cars": 4, "top_kmh": [222, 236], "launch": [12.0, 13.0], "grip": [1.50, 1.60], "brake": [18.0, 19.0], "lap_pct": 96.0, "lap_tol": 0.5, "skills": 1, "tuning_embers": 110, "routes": {"bought": 2, "unlock": 2}},
+		"legendary": {"name": "Legendary", "rank": 4, "colour": "gold", "cars": 2, "top_kmh": [232, 246], "launch": [12.5, 13.5], "grip": [1.55, 1.65], "brake": [18.5, 19.5], "lap_pct": 94.5, "lap_tol": 0.5, "skills": 1, "tuning_embers": 160, "routes": {"bought": 1, "unlock": 1}},
+		"odyssey": {"name": "Odyssey", "rank": 5, "colour": "shift", "cars": 2, "top_kmh": [240, 252], "launch": [13.0, 14.0], "grip": [1.58, 1.68], "brake": [19.0, 20.0], "lap_pct": 93.5, "lap_tol": 0.5, "skills": 2, "tuning_embers": 160, "routes": {"odyssey": 2}}
+	},
+	"mastery_points": [40, 100, 180, 280, 400, 540, 700, 880, 1050, 1200],
+	"skill_catalog": {
+		"afterglow": {"kind": "passive", "family": "charge"},
+		"late_apex": {"kind": "passive", "family": "movement"},
+		"phase_step": {"kind": "triggered", "family": "movement"},
+		"bulwark": {"kind": "triggered", "family": "contact"},
+		"overdrive": {"kind": "passive", "family": "charge"},
+		"updraft": {"kind": "triggered", "family": "movement"},
+		"echo_charge": {"kind": "passive", "family": "charge"},
+		"ion_lance": {"kind": "triggered", "family": "contact"},
+		"ghostline": {"kind": "passive", "family": "charge"},
+		"slingshot": {"kind": "triggered", "family": "movement"}
+	},
+	"banned_pairs": [["overdrive", "echo_charge"], ["bulwark", "ion_lance"], ["phase_step", "updraft"], ["ghostline", "afterglow"]]
+}

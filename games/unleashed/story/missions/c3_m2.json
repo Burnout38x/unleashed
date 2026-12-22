@@ -1,0 +1,50 @@
+{
+ "format": 1,
+ "id": "c3_m2",
+ "chapter": 3,
+ "order": 2,
+ "slot": "required",
+ "title": "Deck to deck",
+ "brief": [
+  "Spire Heights races across parking decks with jumps in between.",
+  "Hover only. Eight gates, and the gaps between decks are real."
+ ],
+ "type": "time_gates",
+ "params": {
+  "gates": 8,
+  "slack": 1.2
+ },
+ "place": "spire_heights",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "epic",
+ "drive_rule": "hover",
+ "skills": "on",
+ "driver": "",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "time_left",
+   "share": 0.3
+  },
+  {
+   "kind": "time_left",
+   "share": 0.6
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m1"
+ ],
+ "unlocks": [
+  "c3_m3",
+  "c3_boss"
+ ]
+}

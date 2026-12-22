@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "gloss_black"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.008, 0.008, 0.009, 1)
+shader_parameter/roughness = 0.06
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.5
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/clearcoat_roughness = 0.03
+shader_parameter/dust_amount = 0.10
+shader_parameter/env_fallback_desktop = 0.3

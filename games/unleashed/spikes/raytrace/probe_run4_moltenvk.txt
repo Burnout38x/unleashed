@@ -1,0 +1,75 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.2.357 - Forward+ - Using Device #0: Apple - Apple M4 Pro
+PROBE engine=4.8-stable (official)
+PROBE driver=vulkan os=macOS 27.2.0
+PROBE video_adapter=Apple M4 Pro | Apple | api 1.2.357
+PROBE main_rd=<RenderingDevice#3539992758>
+PROBE[main] device=Apple M4 Pro vendor=Apple
+PROBE[main] has_feature(SUPPORTS_METALFX_SPATIAL=3) = false
+PROBE[main] has_feature(SUPPORTS_METALFX_TEMPORAL=4) = false
+PROBE[main] has_feature(SUPPORTS_BUFFER_DEVICE_ADDRESS=6) = true
+PROBE[main] has_feature(SUPPORTS_IMAGE_ATOMIC_32_BIT=7) = false
+PROBE[main] has_feature(SUPPORTS_RAY_QUERY=11) = false
+PROBE[main] has_feature(SUPPORTS_RAYTRACING_PIPELINE=12) = false
+PROBE[main] has_feature(SUPPORTS_HDR_OUTPUT=13) = true
+PROBE[main] has_feature(SUPPORTS_RASTERIZATION_RATE_MAP=14) = false
+PROBE[main] vertex_buffer valid=true index_buffer valid=true
+ERROR: The current rendering device has neither raytracing pipeline nor ray query support.
+   at: blas_create (servers/rendering/rendering_device.cpp:353)
+   GDScript backtrace (most recent call first):
+       [0] _probe (res://games/unleashed/spikes/raytrace/rt_probe.gd:87)
+       [1] _initialize (res://games/unleashed/spikes/raytrace/rt_probe.gd:55)
+PROBE[main] blas_create -> valid=false
+ERROR: The current rendering device has neither raytracing pipeline nor ray query support.
+   at: tlas_create (servers/rendering/rendering_device.cpp:474)
+   GDScript backtrace (most recent call first):
+       [0] _probe (res://games/unleashed/spikes/raytrace/rt_probe.gd:91)
+       [1] _initialize (res://games/unleashed/spikes/raytrace/rt_probe.gd:55)
+PROBE[main] tlas_create -> valid=false
+PROBE[main] compile raygen: bytes=1608 err=
+PROBE[main] compile miss: bytes=348 err=
+PROBE[main] compile closest_hit: bytes=364 err=
+PROBE[main] skipping shader_create_from_spirv(raygen+miss+chit) (crashes on Metal, see first run)
+PROBE[main] compile ray_query compute: bytes=1868 err=
+PROBE[main] skipping shader_create_from_spirv(ray query compute)
+PROBE local_rd=<RenderingDevice#40852522477>
+PROBE[local] device=Apple M4 Pro vendor=Apple
+PROBE[local] has_feature(SUPPORTS_METALFX_SPATIAL=3) = false
+PROBE[local] has_feature(SUPPORTS_METALFX_TEMPORAL=4) = false
+PROBE[local] has_feature(SUPPORTS_BUFFER_DEVICE_ADDRESS=6) = true
+PROBE[local] has_feature(SUPPORTS_IMAGE_ATOMIC_32_BIT=7) = false
+PROBE[local] has_feature(SUPPORTS_RAY_QUERY=11) = false
+PROBE[local] has_feature(SUPPORTS_RAYTRACING_PIPELINE=12) = false
+PROBE[local] has_feature(SUPPORTS_HDR_OUTPUT=13) = true
+PROBE[local] has_feature(SUPPORTS_RASTERIZATION_RATE_MAP=14) = false
+PROBE[local] vertex_buffer valid=true index_buffer valid=true
+ERROR: The current rendering device has neither raytracing pipeline nor ray query support.
+   at: blas_create (servers/rendering/rendering_device.cpp:353)
+   GDScript backtrace (most recent call first):
+       [0] _probe (res://games/unleashed/spikes/raytrace/rt_probe.gd:87)
+       [1] _initialize (res://games/unleashed/spikes/raytrace/rt_probe.gd:59)
+PROBE[local] blas_create -> valid=false
+ERROR: The current rendering device has neither raytracing pipeline nor ray query support.
+   at: tlas_create (servers/rendering/rendering_device.cpp:474)
+   GDScript backtrace (most recent call first):
+       [0] _probe (res://games/unleashed/spikes/raytrace/rt_probe.gd:91)
+       [1] _initialize (res://games/unleashed/spikes/raytrace/rt_probe.gd:59)
+PROBE[local] tlas_create -> valid=false
+PROBE[local] compile raygen: bytes=1608 err=
+PROBE[local] compile miss: bytes=348 err=
+PROBE[local] compile closest_hit: bytes=364 err=
+PROBE[local] skipping shader_create_from_spirv(raygen+miss+chit) (crashes on Metal, see first run)
+PROBE[local] compile ray_query compute: bytes=1868 err=
+PROBE[local] skipping shader_create_from_spirv(ray query compute)
+WARNING: 1 RID of type "IndexBuffer" was leaked.
+     at: _free_rids (servers/rendering/rendering_device.cpp:8956)
+     GDScript backtrace (most recent call first):
+         [0] _initialize (res://games/unleashed/spikes/raytrace/rt_probe.gd:60)
+WARNING: 1 RID of type "VertexBuffer" was leaked.
+     at: _free_rids (servers/rendering/rendering_device.cpp:8956)
+     GDScript backtrace (most recent call first):
+         [0] _initialize (res://games/unleashed/spikes/raytrace/rt_probe.gd:60)
+WARNING: 1 RID of type "IndexBuffer" was leaked.
+   at: _free_rids (servers/rendering/rendering_device.cpp:8956)
+WARNING: 1 RID of type "VertexBuffer" was leaked.
+   at: _free_rids (servers/rendering/rendering_device.cpp:8956)

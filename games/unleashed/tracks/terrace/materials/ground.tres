@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/terrace/shaders/ground.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/macro.png" id="2"]
+
+[resource]
+resource_name = "ground"
+shader = ExtResource("1")
+shader_parameter/macro = ExtResource("2")

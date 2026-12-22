@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "_about": "Numbers and words of the rivals slice (DESIGN.md section 5). The ten drivers, their styles and their signature cars live in story/drivers.json and are not copied here.",
+ "grudge": {
+  "takedown_me": 25,
+  "takedown_them": 15,
+  "finished_ahead": 5,
+  "clean_race": -10,
+  "min": 0,
+  "max": 100,
+  "rival_threshold": 50
+ },
+ "grudge_match": {
+  "sprints": 3,
+  "wins_needed": 2,
+  "laps": 1
+ },
+ "intro_seconds": 5,
+ "halo_settled": 5,
+ "lines": {
+  "vex": {
+   "intro": "You hit me once. I remember where.",
+   "offer": "Three short runs. No rules about the walls.",
+   "settled": "That one counts. Do not get comfortable."
+  },
+  "sable": {
+   "intro": "I have held this line a long time.",
+   "offer": "Three runs. Take the door if you can find it.",
+   "settled": "You found the door. Noted."
+  },
+  "kite": {
+   "intro": "Right behind you, as ever.",
+   "offer": "Three sprints, one tow. Try to lose me.",
+   "settled": "Fine. You earned some clean air."
+  },
+  "marrow": {
+   "intro": "I brought a few surprises along.",
+   "offer": "Three runs, all gadgets on. Bring a plan.",
+   "settled": "Your plan was better. Annoying."
+  },
+  "tallis": {
+   "intro": "Watch the exit, not the apex.",
+   "offer": "Three runs, slide for slide.",
+   "settled": "That was a clean slide. Again soon."
+  },
+  "dune": {
+   "intro": "The loose stuff is mine.",
+   "offer": "Three runs on whatever the road gives.",
+   "settled": "You read the dirt well."
+  },
+  "wren": {
+   "intro": "Try and catch me. Try again.",
+   "offer": "Three runs. I will be gone before you turn.",
+   "settled": "You caught me. Enjoy it."
+  },
+  "brask": {
+   "intro": "You are in my way again.",
+   "offer": "Three runs, door to door.",
+   "settled": "Hard racing. I can respect that."
+  },
+  "ilse": {
+   "intro": "Clean laps. That is all I ask.",
+   "offer": "Three runs, no contact, no excuses.",
+   "settled": "A tidy win. Well driven."
+  },
+  "corvo": {
+   "intro": "I brake last. Remember that.",
+   "offer": "Three runs. Brake later than me.",
+   "settled": "You braked later. Once."
+  }
+ },
+ "colours": {
+  "vex": "#d8321f",
+  "sable": "#6b4bd8",
+  "kite": "#18b6c9",
+  "marrow": "#9bd62c",
+  "tallis": "#e8a317",
+  "dune": "#c98a4b",
+  "wren": "#e8559a",
+  "brask": "#b02828",
+  "ilse": "#e9eef2",
+  "corvo": "#2f6fe0"
+ },
+ "intro_beats": {
+  "name_at": 1.4,
+  "record_at": 3.0,
+  "fade": 0.5
+ }
+}

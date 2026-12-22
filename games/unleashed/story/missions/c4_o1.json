@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "id": "c4_o1",
+ "chapter": 4,
+ "order": 4,
+ "slot": "optional",
+ "title": "Guideway",
+ "brief": [
+  "The tunnel sweepers under Vault Line hold a slide for a long way.",
+  "Hover only. Nine cells from drifting in one lap."
+ ],
+ "type": "drift_trial",
+ "params": {
+  "cells": 9,
+  "goal": 12
+ },
+ "place": "vault_line",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "legendary",
+ "drive_rule": "hover",
+ "skills": "on",
+ "driver": "",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "cells",
+   "cells": 12
+  },
+  {
+   "kind": "clean_exits"
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m3"
+ ],
+ "unlocks": [],
+ "script": "res://games/unleashed/story/objectives/drift_trial_long.gd"
+}

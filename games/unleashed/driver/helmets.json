@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "note": "Helmet and suit designs (driver/driver.gd). pattern: 0 centre stripe, 1 halves, 2 chevron, 3 crown ring, 4 flames, 5 chequer top, 6 twin stripes, 7 star, 8 diagonal split, 9 arrow, 10 bands, 11 dots. a: shell, b: pattern, c: fine detail and the visor frame. 'paint' means the car's own paint colour (the player's helmet and suit follow the car); 'contrast' a shell dark on light paint and light on dark paint, so the helmet stands out from the car in the chase view. Rival ids are story/drivers.json ids.",
+ "designs": {
+  "player": {"name": "You", "pattern": 6, "a": "contrast", "b": "paint", "c": "#141518", "suit": "paint", "accent": "#e9e9e6", "trim": "#16171a", "gloves": "#1a1b1e", "belts": "#8e1313", "visor": "#6a4cc2", "metal": 0.0},
+  "vex": {"name": "Vex", "pattern": 4, "a": "#121214", "b": "#c8221a", "c": "#f0a21c", "suit": "#1a1a1d", "accent": "#b51d16", "trim": "#0b0b0c", "gloves": "#b51d16", "belts": "#111111", "visor": "#c84a14", "metal": 0.0},
+  "sable": {"name": "Sable", "pattern": 1, "a": "#2b2d31", "b": "#d9d9d4", "c": "#8a8f96", "suit": "#2b2d31", "accent": "#c9c9c4", "trim": "#121315", "gloves": "#121315", "belts": "#3a3d42", "visor": "#5a6a78", "metal": 0.0},
+  "kite": {"name": "Kite", "pattern": 2, "a": "#4aa7e0", "b": "#f4f6f8", "c": "#1b3f73", "suit": "#4aa7e0", "accent": "#f4f6f8", "trim": "#1b3f73", "gloves": "#f4f6f8", "belts": "#1b3f73", "visor": "#3cc0d8", "metal": 0.0},
+  "marrow": {"name": "Marrow", "pattern": 5, "a": "#e2741c", "b": "#141414", "c": "#f2f2f2", "suit": "#e2741c", "accent": "#202020", "trim": "#141414", "gloves": "#202020", "belts": "#202020", "visor": "#d8b02a", "metal": 0.0},
+  "tallis": {"name": "Tallis", "pattern": 8, "a": "#4b2a7a", "b": "#d4a838", "c": "#f2f0e8", "suit": "#4b2a7a", "accent": "#d4a838", "trim": "#1c1030", "gloves": "#d4a838", "belts": "#1c1030", "visor": "#d4a838", "metal": 0.35},
+  "dune": {"name": "Dune", "pattern": 10, "a": "#c4a77a", "b": "#6b4a2a", "c": "#2e2a24", "suit": "#8a7350", "accent": "#c4a77a", "trim": "#3a2e20", "gloves": "#6b4a2a", "belts": "#6b4a2a", "visor": "#8a6a3a", "metal": 0.0},
+  "wren": {"name": "Wren", "pattern": 11, "a": "#2f8a4a", "b": "#f1d22a", "c": "#0f2e18", "suit": "#2f8a4a", "accent": "#f1d22a", "trim": "#0f2e18", "gloves": "#f1d22a", "belts": "#0f2e18", "visor": "#7ad040", "metal": 0.0},
+  "brask": {"name": "Brask", "pattern": 7, "a": "#53585f", "b": "#e8781c", "c": "#1a1c1f", "suit": "#3a3e44", "accent": "#e8781c", "trim": "#1a1c1f", "gloves": "#1a1c1f", "belts": "#e8781c", "visor": "#e8781c", "metal": 0.65},
+  "ilse": {"name": "Ilse", "pattern": 6, "a": "#f2f3f4", "b": "#2350a8", "c": "#c41e2a", "suit": "#f2f3f4", "accent": "#2350a8", "trim": "#1a2540", "gloves": "#2350a8", "belts": "#2350a8", "visor": "#3a62c8", "metal": 0.0},
+  "corvo": {"name": "Corvo", "pattern": 3, "a": "#0e0e10", "b": "#9e1028", "c": "#c8ccd2", "suit": "#141416", "accent": "#9e1028", "trim": "#0a0a0b", "gloves": "#9e1028", "belts": "#9e1028", "visor": "#b4b8c0", "metal": 0.2},
+  "versus_1": {"name": "Player 1", "pattern": 9, "a": "#c0262a", "b": "#f4f4f2", "c": "#151515", "suit": "#c0262a", "accent": "#f4f4f2", "trim": "#151515", "gloves": "#151515", "belts": "#151515", "visor": "#e04a2a", "metal": 0.0},
+  "versus_2": {"name": "Player 2", "pattern": 2, "a": "#1f4fbf", "b": "#f4f4f2", "c": "#f1c21a", "suit": "#1f4fbf", "accent": "#f4f4f2", "trim": "#0f1f45", "gloves": "#f4f4f2", "belts": "#0f1f45", "visor": "#3a8ae0", "metal": 0.0},
+  "versus_3": {"name": "Player 3", "pattern": 10, "a": "#2c9a52", "b": "#101010", "c": "#f4f4f2", "suit": "#2c9a52", "accent": "#101010", "trim": "#101010", "gloves": "#101010", "belts": "#101010", "visor": "#58d07a", "metal": 0.0},
+  "versus_4": {"name": "Player 4", "pattern": 1, "a": "#f0c419", "b": "#151515", "c": "#e8641a", "suit": "#f0c419", "accent": "#151515", "trim": "#151515", "gloves": "#151515", "belts": "#151515", "visor": "#e8a21a", "metal": 0.0}
+ }
+}

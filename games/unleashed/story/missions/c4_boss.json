@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "c4_boss",
+ "chapter": 4,
+ "order": 8,
+ "slot": "boss",
+ "title": "Corvo",
+ "brief": [
+  "Corvo holds the ninth seat and brakes later than anyone in the city.",
+  "Best of three Sprint heats. Corvo will dive up the inside. Leave no room."
+ ],
+ "type": "boss",
+ "params": {
+  "boss": "corvo"
+ },
+ "place": "vault_line",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "legendary",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "corvo",
+ "field": [
+  "corvo"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "sweep"
+  },
+  {
+   "kind": "boss_takedown"
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": true,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m1",
+  "c4_m2",
+  "c4_m3",
+  "c4_m4",
+  "c4_m5"
+ ],
+ "unlocks": [],
+ "boss_moves": [
+  "Brakes last into the first junction",
+  "Holds a Static Net for the long tunnel",
+  "Dives up the inside at the final junction"
+ ],
+ "boss_timing": "legend",
+ "seat": 9
+}

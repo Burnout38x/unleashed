@@ -1,0 +1,896 @@
+{
+ "about": "Every word on Saltline's signs atlas, the font it is set in and its scale (1 = not stretched).",
+ "sdf_spread_px": 8.0,
+ "words": [
+  {
+   "cell": 0,
+   "text": "TIDECREST",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 0,
+   "text": "ENERGY",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 1,
+   "text": "PELLUM",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 155.2045,
+   "scale_y": 155.2045
+  },
+  {
+   "cell": 1,
+   "text": "MOTOR OIL",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 2,
+   "text": "QUILLON",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 136.5261,
+   "scale_y": 136.5261
+  },
+  {
+   "cell": 2,
+   "text": "TYRES",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 3,
+   "text": "SALTLINE",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 3,
+   "text": "CAUSEWAY",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 4,
+   "text": "ZARVO",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 161.0056,
+   "scale_y": 161.0056
+  },
+  {
+   "cell": 5,
+   "text": "HALOKIN",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 5,
+   "text": "SALT CO.",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 6,
+   "text": "NORRAN",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 6,
+   "text": "BATTERIES",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 7,
+   "text": "BRINEWORKS",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 161.0056,
+   "scale_y": 161.0056
+  },
+  {
+   "cell": 8,
+   "text": "ORVELLA",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 8,
+   "text": "TIMING",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 9,
+   "text": "KORVA",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 9,
+   "text": "SODA",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 10,
+   "text": "UNLEASHED",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 161.0056,
+   "scale_y": 161.0056
+  },
+  {
+   "cell": 11,
+   "text": "OSPREY",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 11,
+   "text": "FREIGHT",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 12,
+   "text": "SOLMERE",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 12,
+   "text": "EYEWEAR",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 85.1,
+   "scale_y": 85.1
+  },
+  {
+   "cell": 13,
+   "text": "TORVIK",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 153.6871,
+   "scale_y": 153.6871
+  },
+  {
+   "cell": 13,
+   "text": "TOOLS",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 83.1983,
+   "scale_y": 83.1983
+  },
+  {
+   "cell": 14,
+   "text": "PEARLWATER",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 164.4508,
+   "scale_y": 164.4508
+  },
+  {
+   "cell": 15,
+   "text": "DRIFT FM",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 157.2,
+   "scale_y": 157.2
+  },
+  {
+   "cell": 15,
+   "text": "98.4",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf",
+   "scale_x": 82.7361,
+   "scale_y": 82.7361
+  },
+  {
+   "cell": 16,
+   "text": "150",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 236.5028,
+   "scale_y": 236.5028
+  },
+  {
+   "cell": 17,
+   "text": "100",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 233.6901,
+   "scale_y": 233.6901
+  },
+  {
+   "cell": 18,
+   "text": "50",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 272.1606,
+   "scale_y": 272.1606
+  },
+  {
+   "cell": 19,
+   "text": ">>>",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 212.7281,
+   "scale_y": 212.7281
+  },
+  {
+   "cell": 20,
+   "text": "<<<",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 212.7281,
+   "scale_y": 212.7281
+  },
+  {
+   "cell": 21,
+   "text": "PIT",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 245.1435,
+   "scale_y": 245.1435
+  },
+  {
+   "cell": 22,
+   "text": "1",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 280.7143,
+   "scale_y": 280.7143
+  },
+  {
+   "cell": 23,
+   "text": "2",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 277.5424,
+   "scale_y": 277.5424
+  },
+  {
+   "cell": 24,
+   "text": "3",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 277.5423,
+   "scale_y": 277.5423
+  },
+  {
+   "cell": 25,
+   "text": "4",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 280.7143,
+   "scale_y": 280.7143
+  },
+  {
+   "cell": 26,
+   "text": "5",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 277.5423,
+   "scale_y": 277.5423
+  },
+  {
+   "cell": 27,
+   "text": "6",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 274.4413,
+   "scale_y": 274.4413
+  },
+  {
+   "cell": 28,
+   "text": "7",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 280.7143,
+   "scale_y": 280.7143
+  },
+  {
+   "cell": 29,
+   "text": "8",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 272.5382,
+   "scale_y": 272.5382
+  },
+  {
+   "cell": 30,
+   "text": "9",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 274.4413,
+   "scale_y": 274.4413
+  },
+  {
+   "cell": 31,
+   "text": "10",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 272.1606,
+   "scale_y": 272.1606
+  },
+  {
+   "cell": 32,
+   "text": "S1",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 274.4413,
+   "scale_y": 274.4413
+  },
+  {
+   "cell": 33,
+   "text": "S2",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 274.4413,
+   "scale_y": 274.4413
+  },
+  {
+   "cell": 34,
+   "text": "S3",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 274.4413,
+   "scale_y": 274.4413
+  },
+  {
+   "cell": 35,
+   "text": "SALTLINE",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 79.3779,
+   "scale_y": 79.3779
+  },
+  {
+   "cell": 36,
+   "text": "TC",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 274.4413,
+   "scale_y": 274.4413
+  },
+  {
+   "cell": 37,
+   "text": "GRID",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 164.6648,
+   "scale_y": 164.6648
+  },
+  {
+   "cell": 40,
+   "text": "EXIT",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 168.4286,
+   "scale_y": 168.4286
+  },
+  {
+   "cell": 41,
+   "text": "OFFICE",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 112.217,
+   "scale_y": 112.217
+  },
+  {
+   "cell": 42,
+   "text": "MEDICAL",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 89.0983,
+   "scale_y": 89.0983
+  },
+  {
+   "cell": 43,
+   "text": "DANGER",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 96.5432,
+   "scale_y": 96.5432
+  },
+  {
+   "cell": 44,
+   "text": "KEEP CLEAR",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 104.0784,
+   "scale_y": 104.0784
+  },
+  {
+   "cell": 45,
+   "text": "SALT STORE",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 103.6939,
+   "scale_y": 103.6939
+  },
+  {
+   "cell": 46,
+   "text": "RACE CONTROL",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 82.8714,
+   "scale_y": 82.8714
+  },
+  {
+   "cell": 47,
+   "text": "GATE 2",
+   "font": "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "scale_x": 109.7109,
+   "scale_y": 109.7109
+  }
+ ],
+ "cell_ground_srgb": [
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.9098,
+   0.7529,
+   0.1255
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.0863,
+   0.0941,
+   0.1098
+  ],
+  [
+   0.9098,
+   0.3882,
+   0.102
+  ],
+  [
+   0.9333,
+   0.9176,
+   0.8863
+  ],
+  [
+   0.1137,
+   0.3529,
+   0.2353
+  ],
+  [
+   0.149,
+   0.1569,
+   0.1725
+  ],
+  [
+   0.0706,
+   0.102,
+   0.149
+  ],
+  [
+   0.7686,
+   0.1647,
+   0.1255
+  ],
+  [
+   0.0471,
+   0.0471,
+   0.0549
+  ],
+  [
+   0.8471,
+   0.8235,
+   0.7765
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.1255,
+   0.1333,
+   0.149
+  ],
+  [
+   0.949,
+   0.9647,
+   0.9725
+  ],
+  [
+   0.4157,
+   0.1647,
+   0.5412
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.7686,
+   0.1647,
+   0.1255
+  ],
+  [
+   0.7686,
+   0.1647,
+   0.1255
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.8784,
+   0.4392,
+   0.1255
+  ],
+  [
+   0.102,
+   0.6549,
+   0.6588
+  ],
+  [
+   0.102,
+   0.6549,
+   0.6588
+  ],
+  [
+   0.102,
+   0.6549,
+   0.6588
+  ],
+  [
+   0.0863,
+   0.0941,
+   0.1098
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.0863,
+   0.0941,
+   0.1098
+  ],
+  [
+   0.0863,
+   0.0941,
+   0.1098
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.1137,
+   0.4784,
+   0.2353
+  ],
+  [
+   0.9333,
+   0.9176,
+   0.8863
+  ],
+  [
+   0.7686,
+   0.1647,
+   0.1255
+  ],
+  [
+   0.9098,
+   0.7529,
+   0.1255
+  ],
+  [
+   0.9098,
+   0.7529,
+   0.1255
+  ],
+  [
+   0.9333,
+   0.9176,
+   0.8863
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ]
+ ],
+ "cell_lettering_srgb": [
+  [
+   0.102,
+   0.6549,
+   0.6588
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.9098,
+   0.3882,
+   0.102
+  ],
+  [
+   1.0,
+   1.0,
+   1.0
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.9412,
+   0.6275,
+   0.7059
+  ],
+  [
+   0.102,
+   0.6549,
+   0.6588
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.9098,
+   0.3882,
+   0.102
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.9098,
+   0.7529,
+   0.1255
+  ],
+  [
+   0.1686,
+   0.4353,
+   0.6275
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.9098,
+   0.3882,
+   0.102
+  ],
+  [
+   0.102,
+   0.6549,
+   0.6588
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.0863,
+   0.0941,
+   0.1098
+  ],
+  [
+   0.949,
+   0.9412,
+   0.9176
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.0784,
+   0.0784,
+   0.0784
+  ],
+  [
+   0.1216,
+   0.1647,
+   0.2392
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ],
+  [
+   0.9569,
+   0.9569,
+   0.9569
+  ]
+ ]
+}

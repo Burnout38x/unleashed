@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "note": "DESIGN.md section 4C surface table. Keys are the surface prefix of a collider (track import puts it in the body's meta 'surface'; else the part of the body's name before the first '_'). grip multiplies lateral grip; drag is m/s2 against the direction of travel; bump true means a wheeled car feels the kerb; wreck true wrecks that drive type on contact. 'offroad' is the row for cars with offroad true (Ridge). Unknown surfaces read as road.",
+ "default": "road",
+ "surfaces": {
+  "road":   {"wheels": {"grip": 1.0,  "drag": 0.0, "bump": false, "wreck": false}, "offroad": {"grip": 1.0,  "drag": 0.0, "bump": false, "wreck": false}, "hover": {"grip": 1.0, "drag": 0.0, "bump": false, "wreck": false}},
+  "kerb":   {"wheels": {"grip": 0.95, "drag": 0.0, "bump": true,  "wreck": false}, "offroad": {"grip": 0.95, "drag": 0.0, "bump": true,  "wreck": false}, "hover": {"grip": 1.0, "drag": 0.0, "bump": false, "wreck": false}},
+  "gravel": {"wheels": {"grip": 0.7,  "drag": 3.0, "bump": false, "wreck": false}, "offroad": {"grip": 0.85, "drag": 1.5, "bump": false, "wreck": false}, "hover": {"grip": 0.9, "drag": 0.5, "bump": false, "wreck": false}},
+  "grass":  {"wheels": {"grip": 0.6,  "drag": 4.0, "bump": false, "wreck": false}, "offroad": {"grip": 0.8,  "drag": 2.0, "bump": false, "wreck": false}, "hover": {"grip": 0.9, "drag": 1.0, "bump": false, "wreck": false}},
+  "water":  {"wheels": {"grip": 1.0,  "drag": 0.0, "bump": false, "wreck": true},  "offroad": {"grip": 1.0,  "drag": 0.0, "bump": false, "wreck": true},  "hover": {"grip": 0.8, "drag": 0.0, "bump": false, "wreck": false}}
+ }
+}

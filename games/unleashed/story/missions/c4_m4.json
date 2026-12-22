@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "id": "c4_m4",
+ "chapter": 4,
+ "order": 6,
+ "slot": "required",
+ "title": "Pass delivery",
+ "brief": [
+  "Odile is moving the crew's spares over Terrace Pass in a pod.",
+  "Keep it running to the end gate. Corvo's friends will try the crests."
+ ],
+ "type": "escort",
+ "params": {
+  "pod": "pod",
+  "hunters": [
+   "corvo",
+   "brask",
+   "vex"
+  ],
+  "hits": 3
+ },
+ "place": "terrace",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "legendary",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "corvo",
+ "field": [
+  "corvo",
+  "brask",
+  "vex"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "pod_clean"
+  },
+  {
+   "kind": "hunters_down",
+   "count": 2
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m3"
+ ],
+ "unlocks": [
+  "c4_m5",
+  "c4_boss"
+ ]
+}

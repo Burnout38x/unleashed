@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" load_steps=9 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/terrace/shaders/road.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/asphalt_diff.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/asphalt_rough.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/road2_diff.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/road2_rough.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/setts_diff.jpg" id="6"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/macro.png" id="7"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/lightmap.png" id="8"]
+
+[resource]
+resource_name = "road_asphalt"
+shader = ExtResource("1")
+shader_parameter/detail_albedo = ExtResource("2")
+shader_parameter/detail_rough = ExtResource("3")
+shader_parameter/scan2_albedo = ExtResource("4")
+shader_parameter/scan2_rough = ExtResource("5")
+shader_parameter/setts_albedo = ExtResource("6")
+shader_parameter/macro = ExtResource("7")
+shader_parameter/lightmap = ExtResource("8")
+shader_parameter/lm_rect = Vector4(-420.000, 760.000, 1920.000, 1320.000)
+shader_parameter/lm_scale = 6.000
+shader_parameter/detail_scale = 0.24752
+shader_parameter/scan2_scale = 0.45455
+shader_parameter/setts_scale = 0.50000
+shader_parameter/lm_strength = 2.0
+shader_parameter/tunnel_strength = 3.2
+shader_parameter/detail_far = 35.0

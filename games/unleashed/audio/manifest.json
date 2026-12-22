@@ -1,0 +1,4515 @@
+{
+ "about": "Every sound file of Unleashed. First pass: made from code in art_src/audio (make_sounds.py, make_music.py). Second pass (\"recorded\": true): cut from real recordings downloaded from Freesound under CC0 or CC BY, each with its licence file under art_src/audio/recorded and its source, author, licence and credit line in \"sources\"; built by art_src/audio/pass2. Loudness by ffmpeg ebur128: integrated LUFS (needs 0.4 s or more), momentary maximum LUFS (400 ms window), true peak dBTP; short sounds measured with 0.5 s of silence after them. seam_ratio: jump across the loop seam over the 99th percentile of ordinary sample steps (1 or less: the seam is no bigger than a normal step). Third pass (art_src/audio/pass3): engine sets and hover drives cut from recordings in art_src/audio/recorded3 (and two of the second pass), layer_hz the firing or whine frequency each loop holds; interface sounds cut from CC0 recordings in art_src/audio/ui_rec by launcher/tools_src/sounds/make_sounds.py --game, group interface target -31.5 LUFS.",
+ "total_bytes": 12254377,
+ "race_music_together": {
+  "note": "The race playlist as played (one song at a time): the loudest song's as played loudness and the highest true peak.",
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -1.9,
+  "target_lufs": -16.0
+ },
+ "files": [
+  {
+   "name": "chime_1",
+   "file": "res://games/unleashed/audio/sounds/chime_1.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"chime_1\"",
+   "what": "Charge cell 1: bell on E5",
+   "seconds": 0.85,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -5.6,
+   "bytes": 75014
+  },
+  {
+   "name": "chime_2",
+   "file": "res://games/unleashed/audio/sounds/chime_2.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"chime_2\"",
+   "what": "Charge cell 2: bell on G sharp 5, the leading tone",
+   "seconds": 0.85,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -5.7,
+   "bytes": 75014
+  },
+  {
+   "name": "chime_3",
+   "file": "res://games/unleashed/audio/sounds/chime_3.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"chime_3\"",
+   "what": "Charge cell 3: A5 with E6 and A6 above, the resolve",
+   "seconds": 1.4,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.8,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -5.4,
+   "bytes": 123524
+  },
+  {
+   "name": "boost_on",
+   "file": "res://games/unleashed/audio/sounds/boost_on.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"boost_on\"",
+   "what": "Boost: low thump and rising jet hiss",
+   "seconds": 0.8,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.8,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -5.0,
+   "bytes": 70604
+  },
+  {
+   "name": "unleash_drop",
+   "file": "res://games/unleashed/audio/sounds/unleash_drop.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"unleash_drop\"",
+   "what": "Unleash: short synthesized riser into earshot's deep sub boom (fall/sub) with a synthesized sub tail",
+   "seconds": 2.02,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.3,
+   "momentary_max_lufs": -16.3,
+   "true_peak_dbtp": -2.0,
+   "bytes": 178184
+  },
+  {
+   "name": "unleash_end",
+   "file": "res://games/unleashed/audio/sounds/unleash_end.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"unleash_end\"",
+   "what": "Unleash ends: falling power down",
+   "seconds": 0.7,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.4,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -3.8,
+   "bytes": 61784
+  },
+  {
+   "name": "near_miss",
+   "file": "res://games/unleashed/audio/sounds/near_miss.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"near_miss\"",
+   "what": "Near miss: fast pass by whoosh",
+   "seconds": 0.5,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -17.3,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -4.7,
+   "bytes": 44144
+  },
+  {
+   "name": "slipstream_on",
+   "file": "res://games/unleashed/audio/sounds/slipstream_on.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"slipstream_on\"",
+   "what": "Slipstream catches: soft airy swell",
+   "seconds": 0.9,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.3,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -6.4,
+   "bytes": 79424
+  },
+  {
+   "name": "contact_light",
+   "file": "res://games/unleashed/audio/sounds/contact_light.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"contact_light\"",
+   "what": "Light contact: earshot car door thud (boom/door), quieter and brighter",
+   "seconds": 0.288,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -17.4,
+   "momentary_max_lufs": -16.7,
+   "true_peak_dbtp": -2.0,
+   "bytes": 25420
+  },
+  {
+   "name": "contact_mid",
+   "file": "res://games/unleashed/audio/sounds/contact_mid.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"contact_mid\"",
+   "what": "Medium contact: earshot car impact (impact/car) with a short synthesized panel ring",
+   "seconds": 0.376,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.0,
+   "momentary_max_lufs": -17.1,
+   "true_peak_dbtp": -2.0,
+   "bytes": 33206
+  },
+  {
+   "name": "contact_heavy",
+   "file": "res://games/unleashed/audio/sounds/contact_heavy.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"contact_heavy\"",
+   "what": "Heavy contact: earshot car impact layered with the impact of earshot's car_crash recipe and a low synthesized thump",
+   "seconds": 0.72,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.6,
+   "momentary_max_lufs": -16.1,
+   "true_peak_dbtp": -2.1,
+   "bytes": 63548
+  },
+  {
+   "name": "takedown_crunch",
+   "file": "res://games/unleashed/audio/sounds/takedown_crunch.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"takedown_crunch\"",
+   "what": "Takedown: the impact and crumple of earshot's car_crash recipe with a synthesized low hit",
+   "seconds": 1.42,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.7,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -2.6,
+   "bytes": 125288
+  },
+  {
+   "name": "takedown_sting",
+   "file": "res://games/unleashed/audio/sounds/takedown_sting.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"takedown_sting\"",
+   "what": "Takedown sting: two brass like stabs, E then A minor, in the music's key",
+   "seconds": 1.9,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.3,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -4.1,
+   "bytes": 335204
+  },
+  {
+   "name": "wreck",
+   "file": "res://games/unleashed/audio/sounds/wreck.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"wreck\"",
+   "what": "Wreck: earshot car_crash impact (another take) then synthesized tumbling hits, glass and rumble",
+   "seconds": 2.4,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.0,
+   "momentary_max_lufs": -16.1,
+   "true_peak_dbtp": -2.1,
+   "bytes": 211724
+  },
+  {
+   "name": "respawn",
+   "file": "res://games/unleashed/audio/sounds/respawn.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"respawn\"",
+   "what": "Respawn: shimmering rising arpeggio, A major",
+   "seconds": 1.5,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.9,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -3.4,
+   "bytes": 132344
+  },
+  {
+   "name": "gadget_pick",
+   "file": "res://games/unleashed/audio/sounds/gadget_pick.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"gadget_pick\"",
+   "what": "Gadget picked: two quick rising blips",
+   "seconds": 0.28,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -17.7,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -4.5,
+   "bytes": 24740
+  },
+  {
+   "name": "gadget_used",
+   "file": "res://games/unleashed/audio/sounds/gadget_used.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"gadget_used\"",
+   "what": "Gadget used: launch thwip, falling tone and air",
+   "seconds": 0.4,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -3.3,
+   "bytes": 35324
+  },
+  {
+   "name": "gadget_hit",
+   "file": "res://games/unleashed/audio/sounds/gadget_hit.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"gadget_hit\"",
+   "what": "Gadget hit: electric zap and buzz",
+   "seconds": 0.55,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -6.0,
+   "bytes": 48554
+  },
+  {
+   "name": "knockout_warn",
+   "file": "res://games/unleashed/audio/sounds/knockout_warn.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"knockout_warn\"",
+   "what": "Knockout warning: two two tone alarm pulses",
+   "seconds": 0.8,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -17.0,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -14.9,
+   "bytes": 141164
+  },
+  {
+   "name": "eliminated",
+   "file": "res://games/unleashed/audio/sounds/eliminated.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"eliminated\"",
+   "what": "Eliminated: falling three notes with a power down",
+   "seconds": 1.6,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -9.0,
+   "bytes": 282284
+  },
+  {
+   "name": "count_tick",
+   "file": "res://games/unleashed/audio/sounds/count_tick.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"count_tick\"",
+   "what": "Countdown tick: short pure beep, A5",
+   "seconds": 0.2,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -7.8,
+   "bytes": 35324
+  },
+  {
+   "name": "count_go",
+   "file": "res://games/unleashed/audio/sounds/count_go.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"count_go\"",
+   "what": "Countdown go: bright A6 with octave and fifth",
+   "seconds": 0.6,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.2,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -10.4,
+   "bytes": 105884
+  },
+  {
+   "name": "lap",
+   "file": "res://games/unleashed/audio/sounds/lap.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"lap\"",
+   "what": "Lap: two bells rising a fifth",
+   "seconds": 1.1,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -9.4,
+   "bytes": 194084
+  },
+  {
+   "name": "finish",
+   "file": "res://games/unleashed/audio/sounds/finish.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"finish\"",
+   "what": "Finish: rising A major arpeggio into a held chord",
+   "seconds": 2.6,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -17.7,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -10.0,
+   "bytes": 458684
+  },
+  {
+   "name": "drift_clean",
+   "file": "res://games/unleashed/audio/sounds/drift_clean.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"drift_clean\"",
+   "what": "Clean drift exit: quick bright upward sparkle",
+   "seconds": 0.4,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.9,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -3.8,
+   "bytes": 35324
+  },
+  {
+   "name": "place_gain",
+   "file": "res://games/unleashed/audio/sounds/place_gain.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"place_gain\"",
+   "what": "Gained a place: tiny rising blip",
+   "seconds": 0.14,
+   "channels": 2,
+   "loop": false,
+   "group": "soft",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -9.0,
+   "bytes": 24740
+  },
+  {
+   "name": "rival",
+   "file": "res://games/unleashed/audio/sounds/rival.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"rival\"",
+   "what": "Rival named: low ominous half step pulse",
+   "seconds": 1.5,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -17.6,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -11.7,
+   "bytes": 264644
+  },
+  {
+   "name": "coin",
+   "file": "res://games/unleashed/audio/sounds/coin.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"coin\"",
+   "what": "Coins: one metallic ping with a short shimmer",
+   "seconds": 0.35,
+   "channels": 2,
+   "loop": false,
+   "group": "soft",
+   "target_lufs": -20.0,
+   "integrated_lufs": -22.3,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -10.8,
+   "bytes": 61784
+  },
+  {
+   "name": "skill_ready",
+   "file": "res://games/unleashed/audio/sounds/skill_ready.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"skill_ready\"",
+   "what": "Skill ready: soft ping rising a fifth",
+   "seconds": 0.35,
+   "channels": 1,
+   "loop": false,
+   "group": "soft",
+   "target_lufs": -20.0,
+   "integrated_lufs": -23.2,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -7.4,
+   "bytes": 30914
+  },
+  {
+   "name": "lance_warn",
+   "file": "res://games/unleashed/audio/sounds/lance_warn.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"lance_warn\"",
+   "what": "Marked by Ion Lance: three tense high pulses",
+   "seconds": 0.6,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.4,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -12.4,
+   "bytes": 105884
+  },
+  {
+   "name": "level_up",
+   "file": "res://games/unleashed/audio/sounds/level_up.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"level_up\"",
+   "what": "Mastery level: five note rising arpeggio",
+   "seconds": 1.7,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.7,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -8.4,
+   "bytes": 299924
+  },
+  {
+   "name": "odyssey",
+   "file": "res://games/unleashed/audio/sounds/odyssey.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"odyssey\"",
+   "what": "Odyssey window opens: chorused pad swell",
+   "seconds": 1.6,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -8.9,
+   "bytes": 282284
+  },
+  {
+   "name": "objective",
+   "file": "res://games/unleashed/audio/sounds/objective.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"objective\"",
+   "what": "Objective progress: tick and ping",
+   "seconds": 0.3,
+   "channels": 2,
+   "loop": false,
+   "group": "soft",
+   "target_lufs": -20.0,
+   "integrated_lufs": -22.4,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -10.3,
+   "bytes": 52964
+  },
+  {
+   "name": "result",
+   "file": "res://games/unleashed/audio/sounds/result.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"result\"",
+   "what": "Event result: warm chord swell, A major",
+   "seconds": 2.0,
+   "channels": 2,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.1,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -7.8,
+   "bytes": 352844
+  },
+  {
+   "name": "tell_afterglow",
+   "file": "res://games/unleashed/audio/sounds/tell_afterglow.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_afterglow\"",
+   "what": "Afterglow tell: warm glide up",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -18.3,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -7.4,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_afterglow",
+   "file": "res://games/unleashed/audio/sounds/fx_afterglow.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_afterglow\"",
+   "what": "Afterglow effect: white flare, detuned shimmer chord",
+   "seconds": 0.7,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -2.6,
+   "bytes": 61784
+  },
+  {
+   "name": "tell_late_apex",
+   "file": "res://games/unleashed/audio/sounds/tell_late_apex.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_late_apex\"",
+   "what": "Late Apex tell: two low clicks",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -17.9,
+   "momentary_max_lufs": -17.8,
+   "true_peak_dbtp": -2.0,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_late_apex",
+   "file": "res://games/unleashed/audio/sounds/fx_late_apex.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_late_apex\"",
+   "what": "Late Apex effect: hard brake chuff and pad grind",
+   "seconds": 0.55,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.6,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -3.1,
+   "bytes": 48554
+  },
+  {
+   "name": "tell_phase_step",
+   "file": "res://games/unleashed/audio/sounds/tell_phase_step.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_phase_step\"",
+   "what": "Phase Step tell: reverse swell of bright noise",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -17.5,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -3.4,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_phase_step",
+   "file": "res://games/unleashed/audio/sounds/fx_phase_step.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_phase_step\"",
+   "what": "Phase Step effect: phasey sideways zhoop",
+   "seconds": 0.45,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.3,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -2.9,
+   "bytes": 39734
+  },
+  {
+   "name": "tell_bulwark",
+   "file": "res://games/unleashed/audio/sounds/tell_bulwark.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_bulwark\"",
+   "what": "Bulwark tell: hard metallic tink",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -17.5,
+   "momentary_max_lufs": -17.5,
+   "true_peak_dbtp": -1.3,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_bulwark",
+   "file": "res://games/unleashed/audio/sounds/fx_bulwark.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_bulwark\"",
+   "what": "Bulwark effect: heavy thud and plate shing",
+   "seconds": 0.8,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.4,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -2.3,
+   "bytes": 70604
+  },
+  {
+   "name": "tell_overdrive",
+   "file": "res://games/unleashed/audio/sounds/tell_overdrive.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_overdrive\"",
+   "what": "Overdrive tell: rapid buzzing pulse",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -18.2,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -5.1,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_overdrive",
+   "file": "res://games/unleashed/audio/sounds/fx_overdrive.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_overdrive\"",
+   "what": "Overdrive effect: roaring flame boost",
+   "seconds": 0.9,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.0,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -11.8,
+   "bytes": 79424
+  },
+  {
+   "name": "tell_updraft",
+   "file": "res://games/unleashed/audio/sounds/tell_updraft.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_updraft\"",
+   "what": "Updraft tell: short upward whoosh",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -17.3,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -2.6,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_updraft",
+   "file": "res://games/unleashed/audio/sounds/fx_updraft.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_updraft\"",
+   "what": "Updraft effect: pad air blast and rising tone",
+   "seconds": 1.0,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.7,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -7.4,
+   "bytes": 88244
+  },
+  {
+   "name": "tell_echo_charge",
+   "file": "res://games/unleashed/audio/sounds/tell_echo_charge.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_echo_charge\"",
+   "what": "Echo Charge tell: blip with a quick echo",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -17.3,
+   "true_peak_dbtp": -2.1,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_echo_charge",
+   "file": "res://games/unleashed/audio/sounds/fx_echo_charge.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_echo_charge\"",
+   "what": "Echo Charge effect: echoing ember chime refill",
+   "seconds": 0.9,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.5,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -4.5,
+   "bytes": 79424
+  },
+  {
+   "name": "tell_ion_lance",
+   "file": "res://games/unleashed/audio/sounds/tell_ion_lance.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_ion_lance\"",
+   "what": "Ion Lance tell: electric charge up whine",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -17.6,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -7.0,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_ion_lance",
+   "file": "res://games/unleashed/audio/sounds/fx_ion_lance.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_ion_lance\"",
+   "what": "Ion Lance effect: laser scan sweep with buzz",
+   "seconds": 0.45,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.6,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -9.7,
+   "bytes": 39734
+  },
+  {
+   "name": "tell_ghostline",
+   "file": "res://games/unleashed/audio/sounds/tell_ghostline.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_ghostline\"",
+   "what": "Ghostline tell: breathy flutter",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -18.6,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -2.3,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_ghostline",
+   "file": "res://games/unleashed/audio/sounds/fx_ghostline.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_ghostline\"",
+   "what": "Ghostline effect: long airy draft streak",
+   "seconds": 0.8,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.0,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -5.0,
+   "bytes": 70604
+  },
+  {
+   "name": "tell_slingshot",
+   "file": "res://games/unleashed/audio/sounds/tell_slingshot.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"tell_slingshot\"",
+   "what": "Slingshot tell: elastic stretch, tone bending down",
+   "seconds": 0.2,
+   "channels": 1,
+   "loop": false,
+   "group": "tell",
+   "target_lufs": -17.0,
+   "integrated_lufs": -17.7,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -5.3,
+   "bytes": 17684
+  },
+  {
+   "name": "fx_slingshot",
+   "file": "res://games/unleashed/audio/sounds/fx_slingshot.wav",
+   "made_by": "art_src/audio/make_sounds.py, function for \"fx_slingshot\"",
+   "what": "Slingshot effect: snap and rising release whoosh",
+   "seconds": 0.55,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.9,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -3.2,
+   "bytes": 48554
+  },
+  {
+   "name": "air_shear",
+   "file": "res://games/unleashed/audio/sounds/air_shear.ogg",
+   "made_by": "art_src/audio/make_sounds.py, function for \"air_shear\"",
+   "what": "Hover slide air shear: high hiss with flutter",
+   "seconds": 1.0,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -8.9,
+   "bytes": 12926,
+   "seam_ratio": 0.403,
+   "frames": 44100,
+   "seam_ratio_raw": 0.312
+  },
+  {
+   "name": "tyre_squeal_light",
+   "file": "res://games/unleashed/audio/sounds/tyre_squeal_light.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"tyre_squeal_light\"",
+   "what": "Tyre squeal, light: a recorded Chrysler LHS squeal at its softest steady part",
+   "seconds": 3.2,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -17.4,
+   "true_peak_dbtp": -3.4,
+   "bytes": 37437,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 71736,
+     "title": "Chrysler LHS tire squeal 01 (04-25-2009).wav",
+     "author": "audible-edge",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/audible-edge/sounds/71736/",
+     "credit_line": "none needed (CC0); optional: \"Chrysler LHS tire squeal 01 (04-25-2009).wav\" by audible-edge (https://freesound.org/people/audible-edge/sounds/71736/)",
+     "licence_file": "art_src/audio/recorded/tyre/chrysler-lhs-tire-squeal-01-04-25-2009-freesound-71736.mp3.licence.json",
+     "cut_seconds": [
+      0.5,
+      3.9
+     ]
+    }
+   ],
+   "seam_ratio": 0.03,
+   "frames": 141120,
+   "seam_ratio_raw": 0.421,
+   "earshot": {
+    "words": "tires squealing",
+    "z": 2.8
+   }
+  },
+  {
+   "name": "tyre_squeal",
+   "file": "res://games/unleashed/audio/sounds/tyre_squeal.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"tyre_squeal\"",
+   "what": "Tyre squeal, mid: a recorded Chrysler LHS squeal, its steady middle",
+   "seconds": 2.5,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -15.8,
+   "true_peak_dbtp": -2.9,
+   "bytes": 29427,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 71736,
+     "title": "Chrysler LHS tire squeal 01 (04-25-2009).wav",
+     "author": "audible-edge",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/audible-edge/sounds/71736/",
+     "credit_line": "none needed (CC0); optional: \"Chrysler LHS tire squeal 01 (04-25-2009).wav\" by audible-edge (https://freesound.org/people/audible-edge/sounds/71736/)",
+     "licence_file": "art_src/audio/recorded/tyre/chrysler-lhs-tire-squeal-01-04-25-2009-freesound-71736.mp3.licence.json",
+     "cut_seconds": [
+      4.9,
+      7.6
+     ]
+    }
+   ],
+   "seam_ratio": 0.035,
+   "frames": 110250,
+   "seam_ratio_raw": 0.034,
+   "earshot": {
+    "words": "tires squealing",
+    "z": 4.6,
+    "before_z": 4.6
+   }
+  },
+  {
+   "name": "tyre_squeal_heavy",
+   "file": "res://games/unleashed/audio/sounds/tyre_squeal_heavy.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"tyre_squeal_heavy\"",
+   "what": "Tyre squeal, heavy: a recorded Chrysler LHS squeal at full lock with its loud peaks",
+   "seconds": 4.15,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.4,
+   "momentary_max_lufs": -14.3,
+   "true_peak_dbtp": -2.3,
+   "bytes": 45804,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 71737,
+     "title": "Chrysler LHS tire squeal 02 (04-25-2009).wav",
+     "author": "audible-edge",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/audible-edge/sounds/71737/",
+     "credit_line": "none needed (CC0); optional: \"Chrysler LHS tire squeal 02 (04-25-2009).wav\" by audible-edge (https://freesound.org/people/audible-edge/sounds/71737/)",
+     "licence_file": "art_src/audio/recorded/tyre/chrysler-lhs-tire-squeal-02-04-25-2009-freesound-71737.mp3.licence.json",
+     "cut_seconds": [
+      3.0,
+      7.4
+     ]
+    }
+   ],
+   "seam_ratio": 0.001,
+   "frames": 183015,
+   "seam_ratio_raw": 0.054,
+   "earshot": {
+    "words": "tires squealing",
+    "z": 5.5
+   }
+  },
+  {
+   "name": "road_tarmac",
+   "file": "res://games/unleashed/audio/sounds/road_tarmac.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"road_tarmac\"",
+   "what": "Road roll on tarmac: recorded road noise inside a moving car",
+   "seconds": 11.4,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -16.8,
+   "true_peak_dbtp": -3.4,
+   "bytes": 111977,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 439311,
+     "title": "Inside Car Noise While Driving",
+     "author": "jackthemurray",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/jackthemurray/sounds/439311/",
+     "credit_line": "none needed (CC0); optional: \"Inside Car Noise While Driving\" by jackthemurray (https://freesound.org/people/jackthemurray/sounds/439311/)",
+     "licence_file": "art_src/audio/recorded/road/inside-car-noise-while-driving-freesound-439311.mp3.licence.json",
+     "cut_seconds": [
+      10.0,
+      22.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.112,
+   "frames": 502740,
+   "seam_ratio_raw": 0.217,
+   "earshot": {
+    "words": "a car driving on a road",
+    "z": 3.2
+   }
+  },
+  {
+   "name": "road_gravel",
+   "file": "res://games/unleashed/audio/sounds/road_gravel.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"road_gravel\"",
+   "what": "Road roll on gravel: a recorded car tyre rolling on gravel, close",
+   "seconds": 11.4,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -17.0,
+   "true_peak_dbtp": -2.5,
+   "bytes": 118901,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 577504,
+     "title": "car tire on gravel rear cu blyth 21 6 12.flac",
+     "author": "TRP",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/TRP/sounds/577504/",
+     "credit_line": "none needed (CC0); optional: \"car tire on gravel rear cu blyth 21 6 12.flac\" by TRP (https://freesound.org/people/TRP/sounds/577504/)",
+     "licence_file": "art_src/audio/recorded/road/car-tire-on-gravel-rear-cu-blyth-21-6-12-freesound-577504.mp3.licence.json",
+     "cut_seconds": [
+      16.0,
+      28.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.176,
+   "frames": 502740,
+   "seam_ratio_raw": 0.071,
+   "earshot": {
+    "words": "gravel crunching under tires",
+    "z": 4.7
+   }
+  },
+  {
+   "name": "wind_rush",
+   "file": "res://games/unleashed/audio/sounds/wind_rush.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"wind_rush\"",
+   "what": "Wind rush at speed: recorded strong wind gusts over open land",
+   "seconds": 15.0,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -18.1,
+   "true_peak_dbtp": -5.2,
+   "bytes": 149486,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 487542,
+     "title": "ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav",
+     "author": "tbsound101",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/tbsound101/sounds/487542/",
+     "credit_line": "none needed (CC0); optional: \"ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav\" by tbsound101 (https://freesound.org/people/tbsound101/sounds/487542/)",
+     "licence_file": "art_src/audio/recorded/ambience/atm-ext-openfarmlanddaystrongwindgustsmidpartshelt-freesound-487542.mp3.licence.json",
+     "cut_seconds": [
+      40.0,
+      56.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.197,
+   "frames": 661500,
+   "seam_ratio_raw": 0.222,
+   "earshot": {
+    "words": "strong wind blowing",
+    "z": 2.4
+   }
+  },
+  {
+   "name": "gravel_spray",
+   "file": "res://games/unleashed/audio/sounds/gravel_spray.wav",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"gravel_spray\"",
+   "what": "Gravel spray: a burst of recorded gravel under a tyre",
+   "seconds": 1.4,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -16.3,
+   "true_peak_dbtp": -2.0,
+   "bytes": 123524,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 577504,
+     "title": "car tire on gravel rear cu blyth 21 6 12.flac",
+     "author": "TRP",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/TRP/sounds/577504/",
+     "credit_line": "none needed (CC0); optional: \"car tire on gravel rear cu blyth 21 6 12.flac\" by TRP (https://freesound.org/people/TRP/sounds/577504/)",
+     "licence_file": "art_src/audio/recorded/road/car-tire-on-gravel-rear-cu-blyth-21-6-12-freesound-577504.mp3.licence.json",
+     "cut_seconds": [
+      17.0,
+      18.4
+     ]
+    }
+   ],
+   "earshot": {
+    "words": "gravel crunching under tires",
+    "z": 4.9
+   }
+  },
+  {
+   "name": "scrape_loop",
+   "file": "res://games/unleashed/audio/sounds/scrape_loop.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"scrape_loop\"",
+   "what": "Wall slide: a recorded long metal scrape, looped",
+   "seconds": 5.4,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -15.1,
+   "true_peak_dbtp": -2.5,
+   "bytes": 58458,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 337829,
+     "title": "long-metal-scrape-03.wav",
+     "author": "newagesoup",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/newagesoup/sounds/337829/",
+     "credit_line": "none needed (CC0); optional: \"long-metal-scrape-03.wav\" by newagesoup (https://freesound.org/people/newagesoup/sounds/337829/)",
+     "licence_file": "art_src/audio/recorded/impact/long-metal-scrape-03-freesound-337829.mp3.licence.json",
+     "cut_seconds": [
+      3.3,
+      9.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.004,
+   "frames": 238140,
+   "seam_ratio_raw": 0.399,
+   "earshot": {
+    "words": "metal scraping",
+    "z": 4.0
+   }
+  },
+  {
+   "name": "crash_metal",
+   "file": "res://games/unleashed/audio/sounds/crash_metal.wav",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"crash_metal\"",
+   "what": "Metal crunch: a recorded car crash metal sweetener (craigsmith)",
+   "seconds": 3.6,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -21.9,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -6.8,
+   "bytes": 317564,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 675469,
+     "title": "S36-08 Car crash metal sweetener.wav",
+     "author": "craigsmith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/craigsmith/sounds/675469/",
+     "credit_line": "none needed (CC0); optional: \"S36-08 Car crash metal sweetener.wav\" by craigsmith (https://freesound.org/people/craigsmith/sounds/675469/)",
+     "licence_file": "art_src/audio/recorded/impact/s36-08-car-crash-metal-sweetener-freesound-675469.mp3.licence.json",
+     "cut_seconds": [
+      0.0,
+      3.6
+     ]
+    }
+   ],
+   "earshot": {
+    "words": "a car crash",
+    "z": 4.1
+   }
+  },
+  {
+   "name": "glass_break",
+   "file": "res://games/unleashed/audio/sounds/glass_break.wav",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"glass_break\"",
+   "what": "Glass break: recorded breaking glass",
+   "seconds": 1.45,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -19.5,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -5.0,
+   "bytes": 127934,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 371094,
+     "title": "Glass Break 1.wav",
+     "author": "mccormick_iain",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/mccormick_iain/sounds/371094/",
+     "credit_line": "none needed (CC0); optional: \"Glass Break 1.wav\" by mccormick_iain (https://freesound.org/people/mccormick_iain/sounds/371094/)",
+     "licence_file": "art_src/audio/recorded/impact/glass-break-1-freesound-371094.mp3.licence.json",
+     "cut_seconds": [
+      0.15,
+      1.6
+     ]
+    }
+   ],
+   "earshot": {
+    "words": "glass breaking",
+    "z": 5.2
+   }
+  },
+  {
+   "name": "bump_metal",
+   "file": "res://games/unleashed/audio/sounds/bump_metal.wav",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"bump_metal\"",
+   "what": "Light bump: a recorded impact on metal, cut short",
+   "seconds": 1.2,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -18.5,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -9.4,
+   "bytes": 105884,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 726486,
+     "title": "Impact on metal",
+     "author": "JoMungus",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/JoMungus/sounds/726486/",
+     "credit_line": "none needed (CC0); optional: \"Impact on metal\" by JoMungus (https://freesound.org/people/JoMungus/sounds/726486/)",
+     "licence_file": "art_src/audio/recorded/impact/impact-on-metal-freesound-726486.mp3.licence.json",
+     "cut_seconds": [
+      0.0,
+      1.2
+     ]
+    }
+   ],
+   "earshot": {
+    "words": "metal scraping",
+    "z": 2.6
+   }
+  },
+  {
+   "name": "amb_saltline",
+   "file": "res://games/unleashed/audio/ambience/amb_saltline.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_saltline\"",
+   "what": "Saltline bed: recorded wind over open farmland, sea and gulls, a distant compressor",
+   "seconds": 30.0,
+   "channels": 2,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -26.1,
+   "momentary_max_lufs": -23.1,
+   "true_peak_dbtp": -10.4,
+   "bytes": 305208,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 487542,
+     "title": "ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav",
+     "author": "tbsound101",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/tbsound101/sounds/487542/",
+     "credit_line": "none needed (CC0); optional: \"ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav\" by tbsound101 (https://freesound.org/people/tbsound101/sounds/487542/)",
+     "licence_file": "art_src/audio/recorded/ambience/atm-ext-openfarmlanddaystrongwindgustsmidpartshelt-freesound-487542.mp3.licence.json",
+     "cut_seconds": [
+      20.0,
+      52.0
+     ]
+    },
+    {
+     "freesound_id": 410323,
+     "title": "Sea and Seagull, wave",
+     "author": "suukadi",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/suukadi/sounds/410323/",
+     "credit_line": "none needed (CC0); optional: \"Sea and Seagull, wave\" by suukadi (https://freesound.org/people/suukadi/sounds/410323/)",
+     "licence_file": "art_src/audio/recorded/ambience/sea-and-seagull-wave-freesound-410323.mp3.licence.json",
+     "cut_seconds": [
+      8.0,
+      40.0
+     ]
+    },
+    {
+     "freesound_id": 478118,
+     "title": "Industrial-compressor.wav",
+     "author": "Astounded",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Astounded/sounds/478118/",
+     "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+     "licence_file": "art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3.licence.json",
+     "cut_seconds": [
+      18.0,
+      50.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.276,
+   "frames": 1323000,
+   "seam_ratio_raw": 0.357,
+   "earshot": {
+    "words": "wind blowing by the sea with seagulls",
+    "z": 5.0
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "amb_city",
+   "file": "res://games/unleashed/audio/ambience/amb_city.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_city\"",
+   "what": "City street bed: recorded busy city traffic, horns and people",
+   "seconds": 28.0,
+   "channels": 2,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -25.9,
+   "momentary_max_lufs": -17.4,
+   "true_peak_dbtp": -4.8,
+   "bytes": 265796,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 462494,
+     "title": "busy city 05",
+     "author": "rucisko",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/rucisko/sounds/462494/",
+     "credit_line": "none needed (CC0); optional: \"busy city 05\" by rucisko (https://freesound.org/people/rucisko/sounds/462494/)",
+     "licence_file": "art_src/audio/recorded/ambience/busy-city-05-freesound-462494.mp3.licence.json",
+     "cut_seconds": [
+      0.0,
+      30.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.24,
+   "frames": 1234800,
+   "seam_ratio_raw": 0.445,
+   "earshot": {
+    "words": "busy city street traffic",
+    "z": 3.7
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "amb_crowd",
+   "file": "res://games/unleashed/audio/ambience/amb_crowd.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_crowd\"",
+   "what": "Grandstand bed: a recorded football crowd, steady",
+   "seconds": 28.0,
+   "channels": 2,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -26.2,
+   "momentary_max_lufs": -24.1,
+   "true_peak_dbtp": -13.5,
+   "bytes": 284355,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 528799,
+     "title": "19 Football Crowd - Reaction To Goal.flac",
+     "author": "D.jones",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/D.jones/sounds/528799/",
+     "credit_line": "none needed (CC0); optional: \"19 Football Crowd - Reaction To Goal.flac\" by D.jones (https://freesound.org/people/D.jones/sounds/528799/)",
+     "licence_file": "art_src/audio/recorded/ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3.licence.json",
+     "cut_seconds": [
+      12.0,
+      42.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.108,
+   "frames": 1234800,
+   "seam_ratio_raw": 0.184,
+   "earshot": {
+    "words": "a stadium crowd",
+    "z": 3.2
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "crowd_cheer",
+   "file": "res://games/unleashed/audio/sounds/crowd_cheer.wav",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"crowd_cheer\"",
+   "what": "Cheer swell: a recorded crowd roaring up and settling",
+   "seconds": 8.0,
+   "channels": 1,
+   "loop": false,
+   "group": "effect",
+   "target_lufs": -16.0,
+   "integrated_lufs": -21.2,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -7.6,
+   "bytes": 705644,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 528799,
+     "title": "19 Football Crowd - Reaction To Goal.flac",
+     "author": "D.jones",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/D.jones/sounds/528799/",
+     "credit_line": "none needed (CC0); optional: \"19 Football Crowd - Reaction To Goal.flac\" by D.jones (https://freesound.org/people/D.jones/sounds/528799/)",
+     "licence_file": "art_src/audio/recorded/ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3.licence.json",
+     "cut_seconds": [
+      1.0,
+      9.0
+     ]
+    }
+   ],
+   "earshot": {
+    "words": "a crowd cheering",
+    "z": 3.0
+   }
+  },
+  {
+   "name": "amb_pit",
+   "file": "res://games/unleashed/audio/ambience/amb_pit.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_pit\"",
+   "what": "Pit garage bed: a recorded compressor with impact wrench bursts",
+   "seconds": 22.5,
+   "channels": 2,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -25.9,
+   "momentary_max_lufs": -22.7,
+   "true_peak_dbtp": -10.5,
+   "bytes": 248524,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 478118,
+     "title": "Industrial-compressor.wav",
+     "author": "Astounded",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Astounded/sounds/478118/",
+     "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+     "licence_file": "art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3.licence.json",
+     "cut_seconds": [
+      20.0,
+      44.0
+     ]
+    },
+    {
+     "freesound_id": 458855,
+     "title": "IMPACT WRENCH",
+     "author": "SamuelGremaud",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/SamuelGremaud/sounds/458855/",
+     "credit_line": "none needed (CC0); optional: \"IMPACT WRENCH\" by SamuelGremaud (https://freesound.org/people/SamuelGremaud/sounds/458855/)",
+     "licence_file": "art_src/audio/recorded/ambience/impact-wrench-freesound-458855.mp3.licence.json",
+     "cut_seconds": [
+      7.0,
+      12.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.046,
+   "frames": 992250,
+   "seam_ratio_raw": 0.443,
+   "earshot": {
+    "words": "a garage workshop with power tools and machinery",
+    "z": 5.7
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "amb_startline",
+   "file": "res://games/unleashed/audio/ambience/amb_startline.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_startline\"",
+   "what": "Start line bed: a recorded crowd further off, pit tools behind",
+   "seconds": 20.0,
+   "channels": 2,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -26.1,
+   "momentary_max_lufs": -20.5,
+   "true_peak_dbtp": -11.3,
+   "bytes": 168169,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 528799,
+     "title": "19 Football Crowd - Reaction To Goal.flac",
+     "author": "D.jones",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/D.jones/sounds/528799/",
+     "credit_line": "none needed (CC0); optional: \"19 Football Crowd - Reaction To Goal.flac\" by D.jones (https://freesound.org/people/D.jones/sounds/528799/)",
+     "licence_file": "art_src/audio/recorded/ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3.licence.json",
+     "cut_seconds": [
+      44.0,
+      66.0
+     ]
+    },
+    {
+     "freesound_id": 478118,
+     "title": "Industrial-compressor.wav",
+     "author": "Astounded",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Astounded/sounds/478118/",
+     "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+     "licence_file": "art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3.licence.json",
+     "cut_seconds": [
+      20.0,
+      44.0
+     ]
+    },
+    {
+     "freesound_id": 458855,
+     "title": "IMPACT WRENCH",
+     "author": "SamuelGremaud",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/SamuelGremaud/sounds/458855/",
+     "credit_line": "none needed (CC0); optional: \"IMPACT WRENCH\" by SamuelGremaud (https://freesound.org/people/SamuelGremaud/sounds/458855/)",
+     "licence_file": "art_src/audio/recorded/ambience/impact-wrench-freesound-458855.mp3.licence.json",
+     "cut_seconds": [
+      7.0,
+      12.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.319,
+   "frames": 882000,
+   "seam_ratio_raw": 0.473,
+   "earshot": {
+    "words": "a crowd cheering",
+    "z": 3.1
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "amb_machinery",
+   "file": "res://games/unleashed/audio/ambience/amb_machinery.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_machinery\"",
+   "what": "Machinery emitter: a recorded industrial compressor",
+   "seconds": 23.0,
+   "channels": 1,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -26.0,
+   "momentary_max_lufs": -25.6,
+   "true_peak_dbtp": -12.8,
+   "bytes": 171655,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 478118,
+     "title": "Industrial-compressor.wav",
+     "author": "Astounded",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Astounded/sounds/478118/",
+     "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+     "licence_file": "art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3.licence.json",
+     "cut_seconds": [
+      18.0,
+      42.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.032,
+   "frames": 1014300,
+   "seam_ratio_raw": 0.107,
+   "earshot": {
+    "words": "a garage workshop with power tools and machinery",
+    "z": 3.3
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "amb_gulls",
+   "file": "res://games/unleashed/audio/ambience/amb_gulls.ogg",
+   "made_by": "art_src/audio/pass2/make_recorded.py, sound \"amb_gulls\"",
+   "what": "Water and gulls emitter: recorded sea wash and seagulls",
+   "seconds": 24.5,
+   "channels": 1,
+   "loop": true,
+   "group": "ambience",
+   "target_lufs": -26.0,
+   "integrated_lufs": -26.1,
+   "momentary_max_lufs": -17.6,
+   "true_peak_dbtp": -2.8,
+   "bytes": 185377,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 410323,
+     "title": "Sea and Seagull, wave",
+     "author": "suukadi",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/suukadi/sounds/410323/",
+     "credit_line": "none needed (CC0); optional: \"Sea and Seagull, wave\" by suukadi (https://freesound.org/people/suukadi/sounds/410323/)",
+     "licence_file": "art_src/audio/recorded/ambience/sea-and-seagull-wave-freesound-410323.mp3.licence.json",
+     "cut_seconds": [
+      40.0,
+      66.0
+     ]
+    }
+   ],
+   "seam_ratio": 0.078,
+   "frames": 1080450,
+   "seam_ratio_raw": 0.017,
+   "earshot": {
+    "words": "wind blowing by the sea with seagulls",
+    "z": 3.7
+   },
+   "ambience_q": 0.85
+  },
+  {
+   "name": "eng_elec_high",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_high.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_high\"",
+   "what": "Hybrid drive high revs: a train's traction motor whine (about 1331 Hz) over the turbo four",
+   "seconds": 0.932,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -9.0,
+   "bytes": 14029,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      18.3,
+      19.3
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      52.0,
+      55.0
+     ]
+    }
+   ],
+   "layer_hz": 136.33,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.93,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a vacuum cleaner",
+      3.11
+     ],
+     [
+      "a phone vibration buzz",
+      3.09
+     ],
+     [
+      "a power drill",
+      3.05
+     ]
+    ]
+   },
+   "whine_hz": 1331.38,
+   "seam_ratio": 0.115,
+   "frames": 41083
+  },
+  {
+   "name": "eng_elec_idle",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_idle.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_idle\"",
+   "what": "Hybrid drive idle: a train's traction motor whine (about 271 Hz) over the turbo four",
+   "seconds": 3.472,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.6,
+   "true_peak_dbtp": -4.8,
+   "bytes": 43950,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      1.0,
+      4.6
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      1.4,
+      2.6
+     ]
+    }
+   ],
+   "layer_hz": 27.08,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.43,
+    "heard_as": "as is",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      2.73
+     ],
+     [
+      "a power drill",
+      2.72
+     ],
+     [
+      "an electrical hum",
+      2.65
+     ]
+    ]
+   },
+   "whine_hz": 270.98,
+   "seam_ratio": 0.206,
+   "frames": 153107
+  },
+  {
+   "name": "eng_elec_low",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_low\"",
+   "what": "Hybrid drive low revs: a train's traction motor whine (about 353 Hz) over the turbo four",
+   "seconds": 2.426,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.2,
+   "true_peak_dbtp": -6.7,
+   "bytes": 28476,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      5.8,
+      7.1
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      33.6,
+      36.0
+     ]
+    }
+   ],
+   "layer_hz": 34.62,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.59,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an electrical hum",
+      3.02
+     ],
+     [
+      "a computer fan hum",
+      2.88
+     ],
+     [
+      "a city street with traffic",
+      2.31
+     ]
+    ]
+   },
+   "whine_hz": 352.89,
+   "seam_ratio": 0.181,
+   "frames": 106986
+  },
+  {
+   "name": "eng_elec_mid",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_mid.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_mid\"",
+   "what": "Hybrid drive mid revs: a train's traction motor whine (about 528 Hz) over the turbo four",
+   "seconds": 2.349,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -19.6,
+   "true_peak_dbtp": -5.8,
+   "bytes": 27844,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      8.3,
+      8.75
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      52.0,
+      55.0
+     ]
+    }
+   ],
+   "layer_hz": 53.63,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.08,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      2.66
+     ],
+     [
+      "an electrical hum",
+      2.55
+     ],
+     [
+      "an error buzz",
+      2.52
+     ]
+    ]
+   },
+   "whine_hz": 527.96,
+   "seam_ratio": 0.072,
+   "frames": 103602
+  },
+  {
+   "name": "eng_elec_overrun",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_overrun.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_overrun\"",
+   "what": "Hybrid drive off load: a train's traction motor whine (about 1330 Hz) over the turbo four",
+   "seconds": 0.922,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.9,
+   "true_peak_dbtp": -7.8,
+   "bytes": 14078,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      20.0,
+      21.0
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      37.0,
+      39.5
+     ]
+    }
+   ],
+   "layer_hz": 131.8,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.81,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a power drill",
+      3.25
+     ],
+     [
+      "an error buzz",
+      3.15
+     ],
+     [
+      "a microwave beep",
+      3.15
+     ]
+    ]
+   },
+   "whine_hz": 1329.96,
+   "seam_ratio": 0.012,
+   "frames": 40652
+  },
+  {
+   "name": "eng_elec_overrun_low",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_overrun_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_overrun_low\"",
+   "what": "Hybrid drive off load, lower revs: a train's traction motor whine (about 1036 Hz) over the turbo four",
+   "seconds": 2.755,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -19.9,
+   "true_peak_dbtp": -8.5,
+   "bytes": 32707,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      22.0,
+      23.0
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      33.6,
+      36.0
+     ]
+    }
+   ],
+   "layer_hz": 104.55,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.51,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a microwave beep",
+      3.27
+     ],
+     [
+      "a car engine starting",
+      2.59
+     ],
+     [
+      "a power drill",
+      2.46
+     ]
+    ]
+   },
+   "whine_hz": 1035.98,
+   "seam_ratio": 0.118,
+   "frames": 121476
+  },
+  {
+   "name": "eng_elec_upper",
+   "file": "res://games/unleashed/audio/sounds/eng_elec_upper.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_elec_upper\"",
+   "what": "Hybrid drive upper revs: a train's traction motor whine (about 871 Hz) over the turbo four",
+   "seconds": 3.986,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.6,
+   "true_peak_dbtp": -6.8,
+   "bytes": 44484,
+   "recorded": true,
+   "licence": "CC BY 3.0 and CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      12.4,
+      13.3
+     ]
+    },
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      52.0,
+      55.0
+     ]
+    }
+   ],
+   "layer_hz": 86.56,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.95,
+    "heard_as": "as is",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      2.82
+     ],
+     [
+      "an electrical hum",
+      2.69
+     ],
+     [
+      "a motorcycle revving",
+      2.53
+     ]
+    ]
+   },
+   "whine_hz": 871.3,
+   "seam_ratio": 0.115,
+   "frames": 175775
+  },
+  {
+   "name": "eng_flat4_high",
+   "file": "res://games/unleashed/audio/sounds/eng_flat4_high.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_flat4_high\"",
+   "what": "Flat four boxer (Scion FR-S on a DynoJet), high revs, firing frequency about 120 Hz",
+   "seconds": 0.915,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -19.7,
+   "true_peak_dbtp": -10.7,
+   "bytes": 13053,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 183654,
+     "title": "DynoJet Scion FR-S",
+     "author": "dezoris",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/dezoris/sounds/183654/",
+     "credit_line": "none needed (CC0); optional: \"DynoJet Scion FR-S\" by dezoris (https://freesound.org/people/dezoris/sounds/183654/)",
+     "licence_file": "art_src/audio/recorded3/dynojet-scion-fr-s-freesound-183654.mp3.licence.json",
+     "cut_seconds": [
+      21.6,
+      22.6
+     ]
+    }
+   ],
+   "layer_hz": 120.28,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.1,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a power drill",
+      3.54
+     ],
+     [
+      "a vacuum cleaner",
+      3.24
+     ],
+     [
+      "a computer fan hum",
+      2.54
+     ]
+    ]
+   },
+   "seam_ratio": 0.234,
+   "frames": 40331
+  },
+  {
+   "name": "eng_flat4_idle",
+   "file": "res://games/unleashed/audio/sounds/eng_flat4_idle.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_flat4_idle\"",
+   "what": "Flat four boxer (Scion FR-S on a DynoJet), idle, firing frequency about 32 Hz",
+   "seconds": 1.318,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -19.7,
+   "true_peak_dbtp": -8.8,
+   "bytes": 16378,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 183654,
+     "title": "DynoJet Scion FR-S",
+     "author": "dezoris",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/dezoris/sounds/183654/",
+     "credit_line": "none needed (CC0); optional: \"DynoJet Scion FR-S\" by dezoris (https://freesound.org/people/dezoris/sounds/183654/)",
+     "licence_file": "art_src/audio/recorded3/dynojet-scion-fr-s-freesound-183654.mp3.licence.json",
+     "cut_seconds": [
+      2.1,
+      3.5
+     ]
+    }
+   ],
+   "layer_hz": 31.86,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.81,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      3.08
+     ],
+     [
+      "a vacuum cleaner",
+      2.86
+     ],
+     [
+      "an electrical hum",
+      2.49
+     ]
+    ]
+   },
+   "seam_ratio": 0.441,
+   "frames": 58132
+  },
+  {
+   "name": "eng_flat4_low",
+   "file": "res://games/unleashed/audio/sounds/eng_flat4_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_flat4_low\"",
+   "what": "Flat four boxer (Scion FR-S on a DynoJet), low revs, firing frequency about 44 Hz",
+   "seconds": 1.056,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -19.9,
+   "true_peak_dbtp": -7.4,
+   "bytes": 13983,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 183654,
+     "title": "DynoJet Scion FR-S",
+     "author": "dezoris",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/dezoris/sounds/183654/",
+     "credit_line": "none needed (CC0); optional: \"DynoJet Scion FR-S\" by dezoris (https://freesound.org/people/dezoris/sounds/183654/)",
+     "licence_file": "art_src/audio/recorded3/dynojet-scion-fr-s-freesound-183654.mp3.licence.json",
+     "cut_seconds": [
+      6.3,
+      6.9
+     ]
+    }
+   ],
+   "layer_hz": 43.56,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.1,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      3.0
+     ],
+     [
+      "an error buzz",
+      2.73
+     ],
+     [
+      "a microwave beep",
+      2.43
+     ]
+    ]
+   },
+   "seam_ratio": 0.069,
+   "frames": 46574
+  },
+  {
+   "name": "eng_flat4_mid",
+   "file": "res://games/unleashed/audio/sounds/eng_flat4_mid.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_flat4_mid\"",
+   "what": "Flat four boxer (Scion FR-S on a DynoJet), mid revs, firing frequency about 59 Hz",
+   "seconds": 1.25,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.9,
+   "true_peak_dbtp": -7.7,
+   "bytes": 16536,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 183654,
+     "title": "DynoJet Scion FR-S",
+     "author": "dezoris",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/dezoris/sounds/183654/",
+     "credit_line": "none needed (CC0); optional: \"DynoJet Scion FR-S\" by dezoris (https://freesound.org/people/dezoris/sounds/183654/)",
+     "licence_file": "art_src/audio/recorded3/dynojet-scion-fr-s-freesound-183654.mp3.licence.json",
+     "cut_seconds": [
+      9.3,
+      10.0
+     ]
+    }
+   ],
+   "layer_hz": 59.21,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.19,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      3.04
+     ],
+     [
+      "a vacuum cleaner",
+      2.66
+     ],
+     [
+      "an electrical hum",
+      2.55
+     ]
+    ]
+   },
+   "seam_ratio": 0.109,
+   "frames": 55118
+  },
+  {
+   "name": "eng_flat4_overrun",
+   "file": "res://games/unleashed/audio/sounds/eng_flat4_overrun.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_flat4_overrun\"",
+   "what": "Flat four boxer (Scion FR-S on a DynoJet), off load, firing frequency about 106 Hz",
+   "seconds": 1.134,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -10.4,
+   "bytes": 15121,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 183654,
+     "title": "DynoJet Scion FR-S",
+     "author": "dezoris",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/dezoris/sounds/183654/",
+     "credit_line": "none needed (CC0); optional: \"DynoJet Scion FR-S\" by dezoris (https://freesound.org/people/dezoris/sounds/183654/)",
+     "licence_file": "art_src/audio/recorded3/dynojet-scion-fr-s-freesound-183654.mp3.licence.json",
+     "cut_seconds": [
+      18.75,
+      19.4
+     ]
+    }
+   ],
+   "layer_hz": 105.84,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.88,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a vacuum cleaner",
+      3.6
+     ],
+     [
+      "a power drill",
+      3.22
+     ],
+     [
+      "a big braam",
+      2.54
+     ]
+    ]
+   },
+   "seam_ratio": 0.196,
+   "frames": 50002
+  },
+  {
+   "name": "eng_flat4_upper",
+   "file": "res://games/unleashed/audio/sounds/eng_flat4_upper.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_flat4_upper\"",
+   "what": "Flat four boxer (Scion FR-S on a DynoJet), upper revs, firing frequency about 83 Hz",
+   "seconds": 1.114,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.3,
+   "momentary_max_lufs": -20.1,
+   "true_peak_dbtp": -9.0,
+   "bytes": 14960,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 183654,
+     "title": "DynoJet Scion FR-S",
+     "author": "dezoris",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/dezoris/sounds/183654/",
+     "credit_line": "none needed (CC0); optional: \"DynoJet Scion FR-S\" by dezoris (https://freesound.org/people/dezoris/sounds/183654/)",
+     "licence_file": "art_src/audio/recorded3/dynojet-scion-fr-s-freesound-183654.mp3.licence.json",
+     "cut_seconds": [
+      14.3,
+      14.9
+     ]
+    }
+   ],
+   "layer_hz": 82.59,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.29,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a power drill",
+      3.3
+     ],
+     [
+      "a vacuum cleaner",
+      2.93
+     ],
+     [
+      "a computer fan hum",
+      2.41
+     ]
+    ]
+   },
+   "seam_ratio": 0.058,
+   "frames": 49124
+  },
+  {
+   "name": "eng_heavy_high",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_high.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_high\"",
+   "what": "V8 (Ford Mustang, driven in gear), high revs, firing frequency about 51 Hz",
+   "seconds": 0.895,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -9.8,
+   "bytes": 12131,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      22.8,
+      23.3
+     ]
+    }
+   ],
+   "layer_hz": 51.4,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.85,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an electrical hum",
+      3.09
+     ],
+     [
+      "a motorcycle revving",
+      2.93
+     ],
+     [
+      "a computer fan hum",
+      2.86
+     ]
+    ]
+   },
+   "seam_ratio": 0.607,
+   "frames": 39468
+  },
+  {
+   "name": "eng_heavy_idle",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_idle.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_idle\"",
+   "what": "V8 (Ford Mustang, driven in gear), idle, firing frequency about 23 Hz",
+   "seconds": 2.043,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -19.3,
+   "true_peak_dbtp": -6.9,
+   "bytes": 22577,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      27.0,
+      29.2
+     ]
+    }
+   ],
+   "layer_hz": 22.52,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 4.23,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an electrical hum",
+      3.15
+     ],
+     [
+      "a motorcycle revving",
+      3.04
+     ],
+     [
+      "a computer fan hum",
+      2.76
+     ]
+    ]
+   },
+   "seam_ratio": 0.665,
+   "frames": 90084
+  },
+  {
+   "name": "eng_heavy_low",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_low\"",
+   "what": "V8 (Ford Mustang, driven in gear), low revs, firing frequency about 28 Hz",
+   "seconds": 1.507,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -19.7,
+   "true_peak_dbtp": -10.0,
+   "bytes": 17806,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      20.2,
+      21.8
+     ]
+    }
+   ],
+   "layer_hz": 27.87,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.76,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an electrical hum",
+      3.19
+     ],
+     [
+      "a microwave beep",
+      2.72
+     ],
+     [
+      "a motorcycle revving",
+      2.62
+     ]
+    ]
+   },
+   "seam_ratio": 0.862,
+   "frames": 66452
+  },
+  {
+   "name": "eng_heavy_mid",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_mid.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_mid\"",
+   "what": "V8 (Ford Mustang, driven in gear), mid revs, firing frequency about 37 Hz",
+   "seconds": 1.13,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -19.2,
+   "true_peak_dbtp": -10.7,
+   "bytes": 13941,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      3.26,
+      3.9
+     ]
+    }
+   ],
+   "layer_hz": 37.18,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.72,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an electrical hum",
+      2.88
+     ],
+     [
+      "a motorcycle revving",
+      2.86
+     ],
+     [
+      "a phone vibration buzz",
+      2.67
+     ]
+    ]
+   },
+   "seam_ratio": 0.67,
+   "frames": 49816
+  },
+  {
+   "name": "eng_heavy_overrun",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_overrun.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_overrun\"",
+   "what": "V8 (Ford Mustang, driven in gear), off load, firing frequency about 43 Hz (the eng_heavy_upper loop, low passed at 2500 Hz)",
+   "seconds": 1.423,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.3,
+   "momentary_max_lufs": -19.4,
+   "true_peak_dbtp": -9.4,
+   "bytes": 10450,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      24.0,
+      25.5
+     ]
+    }
+   ],
+   "layer_hz": 42.85,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.76,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an airplane flying overhead",
+      2.98
+     ],
+     [
+      "a big braam",
+      2.74
+     ],
+     [
+      "an electrical hum",
+      2.58
+     ]
+    ]
+   },
+   "seam_ratio": 0.658,
+   "frames": 62776
+  },
+  {
+   "name": "eng_heavy_overrun_low",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_overrun_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_overrun_low\"",
+   "what": "V8 (Ford Mustang, driven in gear), off load, lower revs, firing frequency about 28 Hz (the eng_heavy_low loop, low passed at 2000 Hz)",
+   "seconds": 1.507,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.8,
+   "true_peak_dbtp": -9.8,
+   "bytes": 9922,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      20.2,
+      21.8
+     ]
+    }
+   ],
+   "layer_hz": 27.87,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.78,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a big braam",
+      2.67
+     ],
+     [
+      "an error buzz",
+      2.57
+     ],
+     [
+      "a motorcycle revving",
+      2.56
+     ]
+    ]
+   },
+   "seam_ratio": 0.073,
+   "frames": 66452
+  },
+  {
+   "name": "eng_heavy_upper",
+   "file": "res://games/unleashed/audio/sounds/eng_heavy_upper.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_heavy_upper\"",
+   "what": "V8 (Ford Mustang, driven in gear), upper revs, firing frequency about 43 Hz",
+   "seconds": 1.423,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.8,
+   "momentary_max_lufs": -19.1,
+   "true_peak_dbtp": -9.6,
+   "bytes": 16824,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 205511,
+     "title": "mustang 9.wav",
+     "author": "VacekH",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/VacekH/sounds/205511/",
+     "credit_line": "none needed (CC0); optional: \"mustang 9.wav\" by VacekH (https://freesound.org/people/VacekH/sounds/205511/)",
+     "licence_file": "art_src/audio/recorded3/mustang-9-freesound-205511.mp3.licence.json",
+     "cut_seconds": [
+      24.0,
+      25.5
+     ]
+    }
+   ],
+   "layer_hz": 42.85,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.93,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an electrical hum",
+      3.26
+     ],
+     [
+      "a computer fan hum",
+      2.95
+     ],
+     [
+      "a big braam",
+      2.69
+     ]
+    ]
+   },
+   "seam_ratio": 0.236,
+   "frames": 62776
+  },
+  {
+   "name": "eng_high",
+   "file": "res://games/unleashed/audio/sounds/eng_high.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_high\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), high revs, firing frequency about 136 Hz",
+   "seconds": 0.932,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -9.3,
+   "bytes": 14034,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      18.3,
+      19.3
+     ]
+    }
+   ],
+   "layer_hz": 136.33,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.79,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a power drill",
+      3.64
+     ],
+     [
+      "a vacuum cleaner",
+      3.5
+     ],
+     [
+      "a phone vibration buzz",
+      3.06
+     ]
+    ]
+   },
+   "seam_ratio": 0.064,
+   "frames": 41083
+  },
+  {
+   "name": "eng_idle",
+   "file": "res://games/unleashed/audio/sounds/eng_idle.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_idle\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), idle, firing frequency about 27 Hz",
+   "seconds": 3.472,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.5,
+   "true_peak_dbtp": -8.4,
+   "bytes": 44746,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      1.0,
+      4.6
+     ]
+    }
+   ],
+   "layer_hz": 27.08,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.79,
+    "heard_as": "as is",
+    "top_guesses": [
+     [
+      "a car engine starting",
+      2.89
+     ],
+     [
+      "a motorcycle revving",
+      2.74
+     ],
+     [
+      "an electrical hum",
+      2.73
+     ]
+    ]
+   },
+   "seam_ratio": 0.07,
+   "frames": 153107
+  },
+  {
+   "name": "eng_low",
+   "file": "res://games/unleashed/audio/sounds/eng_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_low\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), low revs, firing frequency about 35 Hz",
+   "seconds": 1.213,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -19.4,
+   "true_peak_dbtp": -10.0,
+   "bytes": 16258,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      5.8,
+      7.1
+     ]
+    }
+   ],
+   "layer_hz": 34.62,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 4.16,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a motorcycle revving",
+      3.13
+     ],
+     [
+      "an electrical hum",
+      3.05
+     ],
+     [
+      "a computer fan hum",
+      2.71
+     ]
+    ]
+   },
+   "seam_ratio": 0.088,
+   "frames": 53493
+  },
+  {
+   "name": "eng_mid",
+   "file": "res://games/unleashed/audio/sounds/eng_mid.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_mid\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), mid revs, firing frequency about 54 Hz",
+   "seconds": 1.175,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -20.1,
+   "true_peak_dbtp": -7.5,
+   "bytes": 15994,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      8.3,
+      8.75
+     ]
+    }
+   ],
+   "layer_hz": 53.63,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.15,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an error buzz",
+      2.78
+     ],
+     [
+      "a computer fan hum",
+      2.71
+     ],
+     [
+      "an electrical hum",
+      2.59
+     ]
+    ]
+   },
+   "seam_ratio": 0.092,
+   "frames": 51801
+  },
+  {
+   "name": "eng_overrun",
+   "file": "res://games/unleashed/audio/sounds/eng_overrun.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_overrun\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), off load, firing frequency about 132 Hz",
+   "seconds": 0.922,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.8,
+   "true_peak_dbtp": -9.1,
+   "bytes": 14140,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      20.0,
+      21.0
+     ]
+    }
+   ],
+   "layer_hz": 131.8,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.79,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a power drill",
+      3.7
+     ],
+     [
+      "a vacuum cleaner",
+      3.25
+     ],
+     [
+      "a microwave beep",
+      3.12
+     ]
+    ]
+   },
+   "seam_ratio": 0.21,
+   "frames": 40652
+  },
+  {
+   "name": "eng_overrun_low",
+   "file": "res://games/unleashed/audio/sounds/eng_overrun_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_overrun_low\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), off load, lower revs, firing frequency about 105 Hz",
+   "seconds": 0.918,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -20.1,
+   "true_peak_dbtp": -9.1,
+   "bytes": 13784,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      22.0,
+      23.0
+     ]
+    }
+   ],
+   "layer_hz": 104.55,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.03,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a microwave beep",
+      3.11
+     ],
+     [
+      "a power drill",
+      3.03
+     ],
+     [
+      "a car engine starting",
+      3.0
+     ]
+    ]
+   },
+   "seam_ratio": 0.006,
+   "frames": 40492
+  },
+  {
+   "name": "eng_upper",
+   "file": "res://games/unleashed/audio/sounds/eng_upper.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_upper\"",
+   "what": "Turbo four (Audi A4 2.0 TFSI, stationary rev ramp), upper revs, firing frequency about 87 Hz",
+   "seconds": 1.594,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -8.4,
+   "bytes": 20372,
+   "recorded": true,
+   "licence": "CC BY 3.0",
+   "sources": [
+    {
+     "freesound_id": 425384,
+     "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+     "author": "Soundholder",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+     "page": "https://freesound.org/people/Soundholder/sounds/425384/",
+     "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+     "licence_file": "art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3.licence.json",
+     "cut_seconds": [
+      12.4,
+      13.3
+     ]
+    }
+   ],
+   "layer_hz": 86.56,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.7,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      2.61
+     ],
+     [
+      "an electrical hum",
+      2.59
+     ],
+     [
+      "a power drill",
+      2.49
+     ]
+    ]
+   },
+   "seam_ratio": 0.071,
+   "frames": 70310
+  },
+  {
+   "name": "eng_v8hi_high",
+   "file": "res://games/unleashed/audio/sounds/eng_v8hi_high.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_v8hi_high\"",
+   "what": "High revving flat plane V8 (Ferrari 360), high revs, firing frequency about 159 Hz",
+   "seconds": 1.106,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.2,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -9.4,
+   "bytes": 15416,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 241083,
+     "title": "Ferrari 360 Spider - engine sound",
+     "author": "PritzProductions",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/PritzProductions/sounds/241083/",
+     "credit_line": "none needed (CC0); optional: \"Ferrari 360 Spider - engine sound\" by PritzProductions (https://freesound.org/people/PritzProductions/sounds/241083/)",
+     "licence_file": "art_src/audio/recorded3/ferrari-360-spider-engine-sound-freesound-241083.mp3.licence.json",
+     "cut_seconds": [
+      15.0,
+      15.6
+     ]
+    }
+   ],
+   "layer_hz": 159.07,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.53,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a phone vibration buzz",
+      3.13
+     ],
+     [
+      "a car horn honking",
+      2.51
+     ],
+     [
+      "a power drill",
+      2.46
+     ]
+    ]
+   },
+   "seam_ratio": 0.043,
+   "frames": 48794
+  },
+  {
+   "name": "eng_v8hi_idle",
+   "file": "res://games/unleashed/audio/sounds/eng_v8hi_idle.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_v8hi_idle\"",
+   "what": "High revving flat plane V8 (Ferrari 360), idle, firing frequency about 36 Hz",
+   "seconds": 6.378,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.8,
+   "momentary_max_lufs": -17.6,
+   "true_peak_dbtp": -7.5,
+   "bytes": 66307,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 241083,
+     "title": "Ferrari 360 Spider - engine sound",
+     "author": "PritzProductions",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/PritzProductions/sounds/241083/",
+     "credit_line": "none needed (CC0); optional: \"Ferrari 360 Spider - engine sound\" by PritzProductions (https://freesound.org/people/PritzProductions/sounds/241083/)",
+     "licence_file": "art_src/audio/recorded3/ferrari-360-spider-engine-sound-freesound-241083.mp3.licence.json",
+     "cut_seconds": [
+      19.0,
+      25.5
+     ]
+    }
+   ],
+   "layer_hz": 36.22,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.94,
+    "heard_as": "as is",
+    "top_guesses": [
+     [
+      "a motorcycle revving",
+      4.49
+     ],
+     [
+      "a car engine starting",
+      3.52
+     ],
+     [
+      "a phone vibration buzz",
+      3.07
+     ]
+    ]
+   },
+   "seam_ratio": 0.012,
+   "frames": 281290
+  },
+  {
+   "name": "eng_v8hi_low",
+   "file": "res://games/unleashed/audio/sounds/eng_v8hi_low.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_v8hi_low\"",
+   "what": "High revving flat plane V8 (Ferrari 360), low revs, firing frequency about 56 Hz",
+   "seconds": 1.066,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -19.7,
+   "true_peak_dbtp": -9.6,
+   "bytes": 14746,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 241083,
+     "title": "Ferrari 360 Spider - engine sound",
+     "author": "PritzProductions",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/PritzProductions/sounds/241083/",
+     "credit_line": "none needed (CC0); optional: \"Ferrari 360 Spider - engine sound\" by PritzProductions (https://freesound.org/people/PritzProductions/sounds/241083/)",
+     "licence_file": "art_src/audio/recorded3/ferrari-360-spider-engine-sound-freesound-241083.mp3.licence.json",
+     "cut_seconds": [
+      10.45,
+      10.85
+     ]
+    }
+   ],
+   "layer_hz": 56.27,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 3.47,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a motorcycle revving",
+      3.22
+     ],
+     [
+      "a phone vibration buzz",
+      2.61
+     ],
+     [
+      "a car engine starting",
+      2.56
+     ]
+    ]
+   },
+   "seam_ratio": 0.071,
+   "frames": 47028
+  },
+  {
+   "name": "eng_v8hi_mid",
+   "file": "res://games/unleashed/audio/sounds/eng_v8hi_mid.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_v8hi_mid\"",
+   "what": "High revving flat plane V8 (Ferrari 360), mid revs, firing frequency about 102 Hz",
+   "seconds": 1.056,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -20.0,
+   "true_peak_dbtp": -9.9,
+   "bytes": 14693,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 241083,
+     "title": "Ferrari 360 Spider - engine sound",
+     "author": "PritzProductions",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/PritzProductions/sounds/241083/",
+     "credit_line": "none needed (CC0); optional: \"Ferrari 360 Spider - engine sound\" by PritzProductions (https://freesound.org/people/PritzProductions/sounds/241083/)",
+     "licence_file": "art_src/audio/recorded3/ferrari-360-spider-engine-sound-freesound-241083.mp3.licence.json",
+     "cut_seconds": [
+      12.0,
+      12.4
+     ]
+    }
+   ],
+   "layer_hz": 102.29,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.52,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a vacuum cleaner",
+      3.26
+     ],
+     [
+      "a power drill",
+      3.0
+     ],
+     [
+      "an error buzz",
+      2.67
+     ]
+    ]
+   },
+   "seam_ratio": 0.054,
+   "frames": 46560
+  },
+  {
+   "name": "eng_v8hi_overrun",
+   "file": "res://games/unleashed/audio/sounds/eng_v8hi_overrun.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_v8hi_overrun\"",
+   "what": "High revving flat plane V8 (Ferrari 360), off load, firing frequency about 110 Hz (the _base_eng_v8hi_overrun loop, low passed at 4500 Hz)",
+   "seconds": 1.42,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -19.6,
+   "true_peak_dbtp": -8.6,
+   "bytes": 13870,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 241083,
+     "title": "Ferrari 360 Spider - engine sound",
+     "author": "PritzProductions",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/PritzProductions/sounds/241083/",
+     "credit_line": "none needed (CC0); optional: \"Ferrari 360 Spider - engine sound\" by PritzProductions (https://freesound.org/people/PritzProductions/sounds/241083/)",
+     "licence_file": "art_src/audio/recorded3/ferrari-360-spider-engine-sound-freesound-241083.mp3.licence.json",
+     "cut_seconds": [
+      12.4,
+      13.9
+     ]
+    }
+   ],
+   "layer_hz": 109.83,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.62,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an error buzz",
+      3.49
+     ],
+     [
+      "a phone vibration buzz",
+      3.16
+     ],
+     [
+      "an electrical hum",
+      3.05
+     ]
+    ]
+   },
+   "seam_ratio": 0.006,
+   "frames": 62640
+  },
+  {
+   "name": "eng_v8hi_upper",
+   "file": "res://games/unleashed/audio/sounds/eng_v8hi_upper.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"eng_v8hi_upper\"",
+   "what": "High revving flat plane V8 (Ferrari 360), upper revs, firing frequency about 127 Hz",
+   "seconds": 1.089,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.0,
+   "momentary_max_lufs": -19.9,
+   "true_peak_dbtp": -8.1,
+   "bytes": 15113,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 241083,
+     "title": "Ferrari 360 Spider - engine sound",
+     "author": "PritzProductions",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/PritzProductions/sounds/241083/",
+     "credit_line": "none needed (CC0); optional: \"Ferrari 360 Spider - engine sound\" by PritzProductions (https://freesound.org/people/PritzProductions/sounds/241083/)",
+     "licence_file": "art_src/audio/recorded3/ferrari-360-spider-engine-sound-freesound-241083.mp3.licence.json",
+     "cut_seconds": [
+      14.2,
+      14.6
+     ]
+    }
+   ],
+   "layer_hz": 126.73,
+   "earshot": {
+    "words": "a car engine running",
+    "z": 2.67,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "an error buzz",
+      3.12
+     ],
+     [
+      "a power drill",
+      2.73
+     ],
+     [
+      "a vacuum cleaner",
+      2.65
+     ]
+    ]
+   },
+   "seam_ratio": 0.085,
+   "frames": 48021
+  },
+  {
+   "name": "hover_halo_turbine",
+   "file": "res://games/unleashed/audio/sounds/hover_halo_turbine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_halo_turbine\"",
+   "what": "Electric drive whine: a train's traction motor at about 1104 Hz",
+   "seconds": 4.885,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.5,
+   "momentary_max_lufs": -15.0,
+   "true_peak_dbtp": -3.9,
+   "bytes": 55021,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 341202,
+     "title": "train depart fast 1",
+     "author": "Yoyodaman234",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Yoyodaman234/sounds/341202/",
+     "credit_line": "none needed (CC0); optional: \"train depart fast 1\" by Yoyodaman234 (https://freesound.org/people/Yoyodaman234/sounds/341202/)",
+     "licence_file": "art_src/audio/recorded3/train-depart-fast-1-freesound-341202.mp3.licence.json",
+     "cut_seconds": [
+      1.0,
+      6.0
+     ]
+    }
+   ],
+   "layer_hz": 1103.58,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 2.64,
+    "heard_as": "as is",
+    "top_guesses": [
+     [
+      "a train passing",
+      3.38
+     ],
+     [
+      "a kettle whistling",
+      3.17
+     ],
+     [
+      "a power drill",
+      2.31
+     ]
+    ]
+   },
+   "seam_ratio": 0.043,
+   "frames": 215436
+  },
+  {
+   "name": "hover_halo_whine",
+   "file": "res://games/unleashed/audio/sounds/hover_halo_whine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_halo_whine\"",
+   "what": "Electric drive whine: a train's traction motor at about 861 Hz",
+   "seconds": 2.88,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.4,
+   "momentary_max_lufs": -16.4,
+   "true_peak_dbtp": -2.2,
+   "bytes": 32661,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      52.0,
+      55.0
+     ]
+    }
+   ],
+   "layer_hz": 861.33,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 3.08,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a microwave beep",
+      3.17
+     ],
+     [
+      "a cash register",
+      2.85
+     ],
+     [
+      "a printer printing",
+      2.64
+     ]
+    ]
+   },
+   "seam_ratio": 0.009,
+   "frames": 127008
+  },
+  {
+   "name": "hover_hum",
+   "file": "res://games/unleashed/audio/sounds/hover_hum.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_hum\"",
+   "what": "Electric drive hum: the low band of a train's traction motor",
+   "seconds": 7.7,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -18.6,
+   "true_peak_dbtp": -4.1,
+   "bytes": 16678,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      1.0,
+      9.0
+     ]
+    }
+   ],
+   "layer_hz": null,
+   "earshot": {
+    "words": "an electric motor humming",
+    "z": 2.11,
+    "heard_as": "as is",
+    "top_guesses": [
+     [
+      "a low rumble",
+      3.18
+     ],
+     [
+      "a sub bass drop",
+      2.76
+     ],
+     [
+      "a deep cinematic boom",
+      2.4
+     ]
+    ]
+   },
+   "seam_ratio": 0.679,
+   "frames": 339570
+  },
+  {
+   "name": "hover_mantis_turbine",
+   "file": "res://games/unleashed/audio/sounds/hover_mantis_turbine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_mantis_turbine\"",
+   "what": "Electric drive whine: a train's traction motor at about 619 Hz",
+   "seconds": 2.305,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -18.8,
+   "true_peak_dbtp": -6.3,
+   "bytes": 26657,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      33.6,
+      36.0
+     ]
+    }
+   ],
+   "layer_hz": 619.08,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 3.59,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a microwave beep",
+      3.64
+     ],
+     [
+      "a computer fan hum",
+      2.78
+     ],
+     [
+      "an electrical hum",
+      2.58
+     ]
+    ]
+   },
+   "seam_ratio": 0.49,
+   "frames": 101640
+  },
+  {
+   "name": "hover_mantis_whine",
+   "file": "res://games/unleashed/audio/sounds/hover_mantis_whine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_mantis_whine\"",
+   "what": "Electric drive whine: a train's traction motor at about 571 Hz",
+   "seconds": 1.464,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -20.1,
+   "momentary_max_lufs": -18.5,
+   "true_peak_dbtp": -6.8,
+   "bytes": 17818,
+   "recorded": true,
+   "licence": "CC BY 4.0",
+   "sources": [
+    {
+     "freesound_id": 87317,
+     "title": "Skytrain Acceleration FS.wav",
+     "author": "Sailor55",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+     "page": "https://freesound.org/people/Sailor55/sounds/87317/",
+     "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+     "licence_file": "art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3.licence.json",
+     "cut_seconds": [
+      10.2,
+      11.0
+     ]
+    }
+   ],
+   "layer_hz": 570.63,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 2.95,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a kettle whistling",
+      2.6
+     ],
+     [
+      "a microwave beep",
+      2.5
+     ],
+     [
+      "a metal scrape",
+      2.29
+     ]
+    ]
+   },
+   "seam_ratio": 0.39,
+   "frames": 64560
+  },
+  {
+   "name": "hover_turbine",
+   "file": "res://games/unleashed/audio/sounds/hover_turbine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_turbine\"",
+   "what": "Electric drive whine: a train's traction motor at about 554 Hz",
+   "seconds": 1.131,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -18.9,
+   "true_peak_dbtp": -6.4,
+   "bytes": 15179,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      1.4,
+      2.6
+     ]
+    }
+   ],
+   "layer_hz": 554.48,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 3.65,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      3.08
+     ],
+     [
+      "a microwave beep",
+      2.77
+     ],
+     [
+      "an electrical hum",
+      2.53
+     ]
+    ]
+   },
+   "seam_ratio": 0.5,
+   "frames": 49884
+  },
+  {
+   "name": "hover_whine",
+   "file": "res://games/unleashed/audio/sounds/hover_whine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_whine\"",
+   "what": "Electric drive whine: a train's traction motor at about 700 Hz",
+   "seconds": 1.519,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.9,
+   "momentary_max_lufs": -19.3,
+   "true_peak_dbtp": -5.6,
+   "bytes": 18662,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      24.2,
+      25.8
+     ]
+    }
+   ],
+   "layer_hz": 699.83,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 3.16,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a train passing",
+      2.66
+     ],
+     [
+      "a microwave beep",
+      2.44
+     ],
+     [
+      "a body falling on the ground",
+      2.33
+     ]
+    ]
+   },
+   "seam_ratio": 0.231,
+   "frames": 66970
+  },
+  {
+   "name": "hover_zenith_turbine",
+   "file": "res://games/unleashed/audio/sounds/hover_zenith_turbine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_zenith_turbine\"",
+   "what": "Electric drive whine: a train's traction motor at about 786 Hz",
+   "seconds": 1.129,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.7,
+   "momentary_max_lufs": -18.8,
+   "true_peak_dbtp": -7.2,
+   "bytes": 15204,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      7.4,
+      8.6
+     ]
+    }
+   ],
+   "layer_hz": 785.96,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 2.8,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a computer fan hum",
+      3.23
+     ],
+     [
+      "a microwave beep",
+      2.79
+     ],
+     [
+      "an electrical hum",
+      2.67
+     ]
+    ]
+   },
+   "seam_ratio": 0.435,
+   "frames": 49796
+  },
+  {
+   "name": "hover_zenith_whine",
+   "file": "res://games/unleashed/audio/sounds/hover_zenith_whine.ogg",
+   "made_by": "art_src/audio/pass3/make_engines3.py, loop \"hover_zenith_whine\"",
+   "what": "Electric drive whine: a train's traction motor at about 856 Hz",
+   "seconds": 2.387,
+   "channels": 1,
+   "loop": true,
+   "group": "engine",
+   "target_lufs": -20.0,
+   "integrated_lufs": -19.6,
+   "momentary_max_lufs": -17.7,
+   "true_peak_dbtp": -6.3,
+   "bytes": 27801,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 237998,
+     "title": "Train - on-board accelerating, decelerating",
+     "author": "eaglechopper",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/eaglechopper/sounds/237998/",
+     "credit_line": "none needed (CC0); optional: \"Train - on-board accelerating, decelerating\" by eaglechopper (https://freesound.org/people/eaglechopper/sounds/237998/)",
+     "licence_file": "art_src/audio/recorded3/train-on-board-accelerating-decelerating-freesound-237998.mp3.licence.json",
+     "cut_seconds": [
+      37.0,
+      39.5
+     ]
+    }
+   ],
+   "layer_hz": 855.94,
+   "earshot": {
+    "words": "an electric motor whine",
+    "z": 3.2,
+    "heard_as": "repeated to 3 s",
+    "top_guesses": [
+     [
+      "a microwave beep",
+      3.0
+     ],
+     [
+      "a body falling on the ground",
+      2.93
+     ],
+     [
+      "a busy cafe",
+      2.23
+     ]
+    ]
+   },
+   "seam_ratio": 0.087,
+   "frames": 105276
+  },
+  {
+   "name": "ui_move",
+   "file": "res://games/unleashed/audio/sounds/ui_move.wav",
+   "made_by": "launcher/tools_src/sounds/make_sounds.py --game, sound \"ui_move\"",
+   "what": "Interface move: one soft muted switch tick",
+   "seconds": 0.06,
+   "channels": 2,
+   "loop": false,
+   "group": "interface",
+   "target_lufs": -31.5,
+   "integrated_lufs": -34.2,
+   "momentary_max_lufs": -34.2,
+   "true_peak_dbtp": -11.9,
+   "bytes": 10628,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 164549,
+     "title": "Switch click 4.wav",
+     "author": "deleted_user_2104797",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/deleted_user_2104797/sounds/164549/",
+     "credit_line": "none needed (CC0); optional: \"Switch click 4.wav\" by deleted_user_2104797 (https://freesound.org/people/deleted_user_2104797/sounds/164549/)",
+     "licence_file": "art_src/audio/ui_rec/switch-click-4-freesound-164549.mp3.licence.json"
+    }
+   ],
+   "earshot": {
+    "words": "a soft interface click",
+    "z": 2.5,
+    "top_guesses": [
+     [
+      "a snare hit",
+      3.21
+     ],
+     [
+      "a single mechanical keyboard key press",
+      2.78
+     ],
+     [
+      "an error buzz",
+      2.66
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ui_select",
+   "file": "res://games/unleashed/audio/sounds/ui_select.wav",
+   "made_by": "launcher/tools_src/sounds/make_sounds.py --game, sound \"ui_select\"",
+   "what": "Interface select: a slightly brighter double tick",
+   "seconds": 0.12,
+   "channels": 2,
+   "loop": false,
+   "group": "interface",
+   "target_lufs": -31.5,
+   "integrated_lufs": -33.3,
+   "momentary_max_lufs": -33.3,
+   "true_peak_dbtp": -11.8,
+   "bytes": 21212,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 443328,
+     "title": "Quick Clack",
+     "author": "effectator",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/effectator/sounds/443328/",
+     "credit_line": "none needed (CC0); optional: \"Quick Clack\" by effectator (https://freesound.org/people/effectator/sounds/443328/)",
+     "licence_file": "art_src/audio/ui_rec/quick-clack-freesound-443328.mp3.licence.json"
+    },
+    {
+     "freesound_id": 164549,
+     "title": "Switch click 4.wav",
+     "author": "deleted_user_2104797",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/deleted_user_2104797/sounds/164549/",
+     "credit_line": "none needed (CC0); optional: \"Switch click 4.wav\" by deleted_user_2104797 (https://freesound.org/people/deleted_user_2104797/sounds/164549/)",
+     "licence_file": "art_src/audio/ui_rec/switch-click-4-freesound-164549.mp3.licence.json"
+    }
+   ],
+   "earshot": {
+    "words": "a soft interface click",
+    "z": 2.5,
+    "top_guesses": [
+     [
+      "a single mechanical keyboard key press",
+      3.13
+     ],
+     [
+      "a soft key release click",
+      3.02
+     ],
+     [
+      "an enter key press",
+      2.5
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ui_back",
+   "file": "res://games/unleashed/audio/sounds/ui_back.wav",
+   "made_by": "launcher/tools_src/sounds/make_sounds.py --game, sound \"ui_back\"",
+   "what": "Interface back: a low soft wooden thud",
+   "seconds": 0.13,
+   "channels": 2,
+   "loop": false,
+   "group": "interface",
+   "target_lufs": -31.5,
+   "integrated_lufs": -31.3,
+   "momentary_max_lufs": -31.3,
+   "true_peak_dbtp": -12.0,
+   "bytes": 22976,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 369710,
+     "title": "Wood Knock",
+     "author": "Mrguff",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Mrguff/sounds/369710/",
+     "credit_line": "none needed (CC0); optional: \"Wood Knock\" by Mrguff (https://freesound.org/people/Mrguff/sounds/369710/)",
+     "licence_file": "art_src/audio/ui_rec/wood-knock-freesound-369710.mp3.licence.json"
+    }
+   ],
+   "earshot": {
+    "words": "a wooden knock",
+    "z": 2.16,
+    "top_guesses": [
+     [
+      "a wooden block hit",
+      4.0
+     ],
+     [
+      "a snare hit",
+      2.84
+     ],
+     [
+      "a punchy impact hit",
+      2.64
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ui_error",
+   "file": "res://games/unleashed/audio/sounds/ui_error.wav",
+   "made_by": "launcher/tools_src/sounds/make_sounds.py --game, sound \"ui_error\"",
+   "what": "Interface error: a dull short muffled knock",
+   "seconds": 0.12,
+   "channels": 2,
+   "loop": false,
+   "group": "interface",
+   "target_lufs": -31.5,
+   "integrated_lufs": -31.0,
+   "momentary_max_lufs": -31.0,
+   "true_peak_dbtp": -12.0,
+   "bytes": 21212,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 137086,
+     "title": "Wood Pat 05",
+     "author": "chaosportal",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/chaosportal/sounds/137086/",
+     "credit_line": "none needed (CC0); optional: \"Wood Pat 05\" by chaosportal (https://freesound.org/people/chaosportal/sounds/137086/)",
+     "licence_file": "art_src/audio/ui_rec/wood-pat-05-freesound-137086.mp3.licence.json"
+    }
+   ],
+   "earshot": {
+    "words": "a wooden knock",
+    "z": 2.39,
+    "top_guesses": [
+     [
+      "a wooden block hit",
+      3.59
+     ],
+     [
+      "a punchy impact hit",
+      2.9
+     ],
+     [
+      "a kick drum",
+      2.45
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ui_purchase",
+   "file": "res://games/unleashed/audio/sounds/ui_purchase.wav",
+   "made_by": "launcher/tools_src/sounds/make_sounds.py --game, sound \"ui_purchase\"",
+   "what": "Interface confirm (purchase): a soft thud, then the double tick",
+   "seconds": 0.26,
+   "channels": 2,
+   "loop": false,
+   "group": "interface",
+   "target_lufs": -31.5,
+   "integrated_lufs": -31.4,
+   "momentary_max_lufs": -29.6,
+   "true_peak_dbtp": -12.0,
+   "bytes": 45908,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 369710,
+     "title": "Wood Knock",
+     "author": "Mrguff",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/Mrguff/sounds/369710/",
+     "credit_line": "none needed (CC0); optional: \"Wood Knock\" by Mrguff (https://freesound.org/people/Mrguff/sounds/369710/)",
+     "licence_file": "art_src/audio/ui_rec/wood-knock-freesound-369710.mp3.licence.json"
+    },
+    {
+     "freesound_id": 443328,
+     "title": "Quick Clack",
+     "author": "effectator",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/effectator/sounds/443328/",
+     "credit_line": "none needed (CC0); optional: \"Quick Clack\" by effectator (https://freesound.org/people/effectator/sounds/443328/)",
+     "licence_file": "art_src/audio/ui_rec/quick-clack-freesound-443328.mp3.licence.json"
+    },
+    {
+     "freesound_id": 164549,
+     "title": "Switch click 4.wav",
+     "author": "deleted_user_2104797",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/deleted_user_2104797/sounds/164549/",
+     "credit_line": "none needed (CC0); optional: \"Switch click 4.wav\" by deleted_user_2104797 (https://freesound.org/people/deleted_user_2104797/sounds/164549/)",
+     "licence_file": "art_src/audio/ui_rec/switch-click-4-freesound-164549.mp3.licence.json"
+    }
+   ],
+   "earshot": {
+    "words": "a soft interface click",
+    "z": 2.38,
+    "top_guesses": [
+     [
+      "a wooden block hit",
+      3.92
+     ],
+     [
+      "a snare hit",
+      3.23
+     ],
+     [
+      "a crisp interface click",
+      2.61
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ui_reward",
+   "file": "res://games/unleashed/audio/sounds/ui_reward.wav",
+   "made_by": "launcher/tools_src/sounds/make_sounds.py --game, sound \"ui_reward\"",
+   "what": "Interface reward: a restrained low air swell (earshot, free for any use) with the double tick on top",
+   "seconds": 0.5,
+   "channels": 2,
+   "loop": false,
+   "group": "interface",
+   "target_lufs": -31.5,
+   "integrated_lufs": -29.9,
+   "momentary_max_lufs": -28.8,
+   "true_peak_dbtp": -15.0,
+   "bytes": 88244,
+   "recorded": true,
+   "licence": "CC0 1.0",
+   "sources": [
+    {
+     "freesound_id": 443328,
+     "title": "Quick Clack",
+     "author": "effectator",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/effectator/sounds/443328/",
+     "credit_line": "none needed (CC0); optional: \"Quick Clack\" by effectator (https://freesound.org/people/effectator/sounds/443328/)",
+     "licence_file": "art_src/audio/ui_rec/quick-clack-freesound-443328.mp3.licence.json"
+    },
+    {
+     "freesound_id": 164549,
+     "title": "Switch click 4.wav",
+     "author": "deleted_user_2104797",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://freesound.org/people/deleted_user_2104797/sounds/164549/",
+     "credit_line": "none needed (CC0); optional: \"Switch click 4.wav\" by deleted_user_2104797 (https://freesound.org/people/deleted_user_2104797/sounds/164549/)",
+     "licence_file": "art_src/audio/ui_rec/switch-click-4-freesound-164549.mp3.licence.json"
+    }
+   ],
+   "earshot": {
+    "words": "a soft air whoosh",
+    "z": 2.42,
+    "top_guesses": [
+     [
+      "a fast whoosh",
+      3.42
+     ],
+     [
+      "a short swish",
+      3.14
+     ],
+     [
+      "a deep cinematic whoosh",
+      2.64
+     ]
+    ]
+   }
+  },
+  {
+   "name": "music_afrobeats_01",
+   "file": "res://games/unleashed/audio/music/music_afrobeats_01.ogg",
+   "made_by": "art_src/audio/pass3/make_music3.py from art_src/audio/music_yue/afrobeats_01.wav (lyrics afrobeats_01.txt)",
+   "what": "Song \"Unleash am\" (Afrobeats, plays in the race): made with the local music tool (YuE) from original lyrics; mono master, about -16 LUFS as played",
+   "seconds": 89.999,
+   "channels": 1,
+   "loop": true,
+   "group": "music",
+   "target_lufs": -19.01,
+   "integrated_lufs": -19.0,
+   "momentary_max_lufs": -16.0,
+   "true_peak_dbtp": -2.9,
+   "as_played_lufs": -16.0,
+   "bytes": 620880,
+   "licence_line": "YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified.",
+   "seam_ratio": 0.001,
+   "frames": 3968938
+  },
+  {
+   "name": "music_hiphop_01",
+   "file": "res://games/unleashed/audio/music/music_hiphop_01.ogg",
+   "made_by": "art_src/audio/pass3/make_music3.py from art_src/audio/music_yue/hiphop_01.wav (lyrics hiphop_01.txt)",
+   "what": "Song \"Leaving tracks\" (Hip hop, plays in the race): made with the local music tool (YuE) from original lyrics; mono master, about -16 LUFS as played",
+   "seconds": 71.27,
+   "channels": 1,
+   "loop": true,
+   "group": "music",
+   "target_lufs": -19.01,
+   "integrated_lufs": -19.0,
+   "momentary_max_lufs": -15.3,
+   "true_peak_dbtp": -1.9,
+   "as_played_lufs": -16.0,
+   "bytes": 472263,
+   "licence_line": "YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified.",
+   "seam_ratio": 0.0,
+   "frames": 3142988
+  },
+  {
+   "name": "music_dnb_01",
+   "file": "res://games/unleashed/audio/music/music_dnb_01.ogg",
+   "made_by": "art_src/audio/pass3/make_music3.py from art_src/audio/music_yue/dnb_01.wav (lyrics dnb_01.txt)",
+   "what": "Song \"Light it up\" (Drum and bass, plays in the race): made with the local music tool (YuE) from original lyrics; mono master, about -16 LUFS as played",
+   "seconds": 89.999,
+   "channels": 1,
+   "loop": true,
+   "group": "music",
+   "target_lufs": -19.01,
+   "integrated_lufs": -19.3,
+   "momentary_max_lufs": -16.4,
+   "true_peak_dbtp": -1.9,
+   "as_played_lufs": -16.3,
+   "bytes": 615631,
+   "licence_line": "YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified.",
+   "seam_ratio": 0.0,
+   "frames": 3968942
+  },
+  {
+   "name": "music_darkpop_01",
+   "file": "res://games/unleashed/audio/music/music_darkpop_01.ogg",
+   "made_by": "art_src/audio/pass3/make_music3.py from art_src/audio/music_yue/darkpop_01.wav (lyrics darkpop_01.txt)",
+   "what": "Song \"Quiet, then I'm gone\" (Dark pop, plays in the menu): made with the local music tool (YuE) from original lyrics; mono master, about -18 LUFS as played",
+   "seconds": 89.83,
+   "channels": 1,
+   "loop": true,
+   "group": "music",
+   "target_lufs": -21.01,
+   "integrated_lufs": -21.1,
+   "momentary_max_lufs": -16.4,
+   "true_peak_dbtp": -3.4,
+   "as_played_lufs": -18.0,
+   "bytes": 581695,
+   "licence_line": "YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified.",
+   "seam_ratio": 0.0,
+   "frames": 3961486
+  }
+ ],
+ "songs": [
+  {
+   "id": "afrobeats_01",
+   "name": "music_afrobeats_01",
+   "title": "Unleash am",
+   "genre": "Afrobeats",
+   "file": "res://games/unleashed/audio/music/music_afrobeats_01.ogg",
+   "seconds": 89.999,
+   "plays": "race"
+  },
+  {
+   "id": "hiphop_01",
+   "name": "music_hiphop_01",
+   "title": "Leaving tracks",
+   "genre": "Hip hop",
+   "file": "res://games/unleashed/audio/music/music_hiphop_01.ogg",
+   "seconds": 71.27,
+   "plays": "race"
+  },
+  {
+   "id": "dnb_01",
+   "name": "music_dnb_01",
+   "title": "Light it up",
+   "genre": "Drum and bass",
+   "file": "res://games/unleashed/audio/music/music_dnb_01.ogg",
+   "seconds": 89.999,
+   "plays": "race"
+  },
+  {
+   "id": "darkpop_01",
+   "name": "music_darkpop_01",
+   "title": "Quiet, then I'm gone",
+   "genre": "Dark pop",
+   "file": "res://games/unleashed/audio/music/music_darkpop_01.ogg",
+   "seconds": 89.83,
+   "plays": "menu"
+  }
+ ],
+ "song_licence_line": "YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified."
+}

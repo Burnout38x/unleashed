@@ -1,0 +1,454 @@
+{
+ "format": 1,
+ "chapter": 5,
+ "pools": {
+  "first_overtake": [
+   [
+    "chief",
+    "Good. Hold it there."
+   ],
+   [
+    "chief",
+    "Clean pass. Now protect it."
+   ]
+  ],
+  "takedown": [
+   [
+    "chief",
+    "Good hit. Back on the line."
+   ],
+   [
+    "chief",
+    "That one's done. Next."
+   ]
+  ],
+  "last_lap": [
+   [
+    "chief",
+    "Last lap. Nothing silly."
+   ],
+   [
+    "chief",
+    "Final stretch. Keep it tidy."
+   ]
+  ],
+  "falling_behind": [
+   [
+    "chief",
+    "Breathe. Next corner, not the last one."
+   ],
+   [
+    "chief",
+    "Lost a place. Take it back on exit."
+   ]
+  ],
+  "wreck": [
+   [
+    "chief",
+    "Reset. You're fine. Drive."
+   ],
+   [
+    "chief",
+    "Shake it off. The line's still there."
+   ]
+  ]
+ },
+ "missions": {
+  "c5_m1": {
+   "before": [
+    [
+     "sable",
+     "Drive my car. Then we'll see."
+    ],
+    [
+     "chief",
+     "Odyssey car. More than you've had. Smooth inputs."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Clock's slipping. Straighter on the boardwalks."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last gate. Off the boardwalk is a wreck."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "sable",
+     "Adequate. The door is open, slightly."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Too much car. Calmer, and it comes."
+    ]
+   ]
+  },
+  "c5_m2": {
+   "before": [
+    [
+     "vex",
+     "Thought we'd forgotten? Not likely."
+    ],
+    [
+     "chief",
+     "Hover's safe over water. They're not. Use the channels."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "corvo",
+      "Out-braked? On water?"
+     ]
+    ],
+    "takedown": [
+     [
+      "vex",
+      "Again? Fine. Again."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Into the channels. Wheels can't follow."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate across the reeds. Go."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "vex",
+     "Fine. Go and beat Sable. Somebody should."
+    ]
+   ],
+   "loss": [
+    [
+     "brask",
+     "Seats come back to their owners."
+    ]
+   ]
+  },
+  "c5_m3": {
+   "before": [
+    [
+     "marrow",
+     "New tools. Same driver. Let's see."
+    ],
+    [
+     "wren",
+     "We've been practising. Mostly on each other."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "dune",
+      "That one was earned."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "kite",
+      "Leading again? I'll take the tow."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "They're working together. Split them up."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Finish the set."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "That's everyone who's lost to you. Twice."
+    ]
+   ],
+   "loss": [
+    [
+     "wren",
+     "Told you we'd practised."
+    ]
+   ]
+  },
+  "c5_o1": {
+   "before": [
+    [
+     "tallis",
+     "Water drifts. Show me what you learned."
+    ],
+    [
+     "chief",
+     "Slide over the channels. The reeds hide the exits."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "tallis",
+      "Longer. The water forgives."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last channel. Hold the slide to the boardwalk."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "tallis",
+     "There it is. Pretty."
+    ]
+   ],
+   "loss": [
+    [
+     "tallis",
+     "The water was willing. You weren't."
+    ]
+   ]
+  },
+  "c5_o2": {
+   "before": [
+    [
+     "vex",
+     "Like the first night. Only this time, no surprises."
+    ],
+    [
+     "chief",
+     "Vex still shoves. Let the shove go, then hit."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "chief",
+      "Don't pass. Hit."
+     ]
+    ],
+    "takedown": [
+     [
+      "vex",
+      "Same as the first night. Unbelievable."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "vex",
+      "Not catching me this time."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate. Now."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "vex",
+     "Fine. It was a good night, that first one."
+    ]
+   ],
+   "loss": [
+    [
+     "vex",
+     "Even. Finally."
+    ]
+   ]
+  },
+  "c5_m4": {
+   "before": [
+    [
+     "chief",
+     "Pod rides the boardwalk. Keep everyone off it."
+    ],
+    [
+     "marrow",
+     "One last tool. Shame to waste it."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "chief",
+      "Good. Water takes them, not the pod."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Pod's alone on the boardwalk. Drop back."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "chief",
+      "Too far ahead. The pod needs you."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate. Bring it home."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "We're in. Tomorrow is Sable."
+    ]
+   ],
+   "loss": [
+    [
+     "brask",
+     "Should have stayed on the boardwalk."
+    ]
+   ]
+  },
+  "c5_m5": {
+   "before": [
+    [
+     "ilse",
+     "Clean, please. It's the last one."
+    ],
+    [
+     "corvo",
+     "Last race before Sable. Brake late."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "kite",
+      "Lead? Fine. Tow me."
+     ]
+    ],
+    "takedown": [
+     [
+      "brask",
+      "Good push. Last one."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "They're all good. Be better on the spirals."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Then Sable."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "ilse",
+     "Well driven. Go and take the tenth."
+    ],
+    [
+     "chief",
+     "Nine seats. One left."
+    ]
+   ],
+   "loss": [
+    [
+     "corvo",
+     "Not tonight. Come back."
+    ]
+   ]
+  },
+  "c5_boss": {
+   "before": [
+    [
+     "sable",
+     "I've held this seat for years. Take it."
+    ],
+    [
+     "chief",
+     "Sable blocks. Show one line, take the other."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "sable",
+      "You found a door."
+     ]
+    ],
+    "takedown": [
+     [
+      "sable",
+      "Nobody's done that."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "sable",
+      "Every line is closed. Look."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Final channel. Sable has to pick a side."
+     ]
+    ]
+   },
+   "heat_won": [
+    [
+     "chief",
+     "Heat's yours. Sable is thinking now."
+    ]
+   ],
+   "heat_lost": [
+    [
+     "chief",
+     "Sable closed the door. Fake one side."
+    ]
+   ],
+   "win": [
+    [
+     "sable",
+     "The tenth seat. Choose the races well."
+    ],
+    [
+     "chief",
+     "Ten seats. The night circuit is yours."
+    ]
+   ],
+   "loss": [
+    [
+     "sable",
+     "Not yet. Come back when you're ready."
+    ]
+   ]
+  }
+ }
+}

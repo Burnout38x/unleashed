@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_paint.gdshader" id="1"]
+
+[resource]
+resource_name = "paint"
+shader = ExtResource("1")
+shader_parameter/paint_colour = Color(0.11, 0.25, 0.48, 1)
+shader_parameter/metallic = 0.40
+shader_parameter/roughness = 0.13
+shader_parameter/clearcoat_amount = 1.0
+shader_parameter/clearcoat_roughness = 0.03
+shader_parameter/flake_amount = 1.0
+shader_parameter/flake_density = 350.0
+shader_parameter/flake_fade_distance = 6.0
+shader_parameter/occlusion_strength = 1.0
+shader_parameter/texture_lod_bias = 0.0
+shader_parameter/env_fallback_desktop = 0.55
+shader_parameter/flake_sparkle = 1.0
+shader_parameter/env_ground = Color(0.05, 0.05, 0.055, 1)
+shader_parameter/flop_amount = 0.4

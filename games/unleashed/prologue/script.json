@@ -1,0 +1,88 @@
+{
+ "format": 1,
+ "_about": "The borrowed night: every word of the opening. Read by prologue/prologue_text.gd. Speakers: hale (the garage's night lead, radio), sable, vex (drivers of story/drivers.json). Radio lines are at most 12 words. Lines marked skip_only show only when the player skipped to the last scene, so it still makes sense alone. after.<band> answers the place the player earned.",
+ "title": "The borrowed night",
+ "speakers": {
+  "hale": {"name": "Hale", "mark": "chief"},
+  "sable": {"name": "Sable", "mark": "driver"},
+  "vex": {"name": "Vex", "mark": "driver"}
+ },
+ "absent": "corvo",
+ "cars": [
+  {"id": "lumen", "line": "Light and loose. It wants to slide, and sliding fills Charge."},
+  {"id": "tempest", "line": "Built for top speed. Brake early, then let it run."},
+  {"id": "meridian", "line": "Heavy and planted. The best car on the stands."}
+ ],
+ "field": ["sable", "vex", "kite", "tallis", "ilse"],
+ "own_car": "blade",
+ "handover": "c1_m1",
+ "beats": [
+  {"id": "shift", "kind": "scene", "title": "The night shift", "set": "garage", "light": "night",
+   "lines": [
+    [1.6, "hale", "Wash them, warm them, drive them to the grid."],
+    [5.6, "hale", "You park them. You never race them."],
+    [10.8, "hale", "And move your Blade out of my corner before dawn."]
+   ]},
+  {"id": "slot", "kind": "scene", "title": "The empty slot", "set": "garage", "light": "night",
+   "lines": [
+    [0.8, "hale", "Grid's calling. Corvo hasn't shown, and he isn't answering."],
+    [5.0, "hale", "An empty slot costs him his seat. He pays our bills."],
+    [9.6, "hale", "You're the only one here with a licence."],
+    [13.2, "hale", "Take one to the line. Bring it back clean."]
+   ]},
+  {"id": "pick", "kind": "pick", "title": "Take one to the line"},
+  {"id": "grid", "kind": "grid", "title": "Corvo's slot", "set": "lowtide",
+   "lines": [
+    [1.0, "hale", "Lowtide, two laps. Seat holders all round you."],
+    [5.4, "sable", "Corvo sent someone else. Stay out of my doors."]
+   ]},
+  {"id": "race", "kind": "race", "title": "Two laps of Lowtide"},
+  {"id": "after", "kind": "after", "title": "The line", "set": "lowtide",
+   "bands": {
+    "first": [
+     [0.8, "sable", "Clean line. Whoever you are."],
+     [4.6, "hale", "First, in Corvo's slot. The whole circuit saw that."]
+    ],
+    "podium": [
+     [0.8, "sable", "Not bad, for someone else's car."],
+     [4.6, "hale", "A podium, and the slot ran. Corvo keeps his seat."]
+    ],
+    "back": [
+     [0.8, "hale", "Back of the field, but the slot ran."],
+     [4.6, "hale", "Corvo keeps his seat. Bring it home slow."]
+    ]
+   },
+   "scraped": [8.4, "hale", "A few marks on it. I'll polish them out."]},
+  {"id": "stand", "kind": "scene", "title": "Before dawn", "set": "garage", "light": "dawn",
+   "lines": [
+    [0.8, "hale", "Back on its stand. Like it never left."],
+    [5.2, "hale", "Half the city watched the circuit tonight."],
+    [12.4, "vex", "A borrowed car on a borrowed night. It doesn't count."],
+    [15.2, "vex", "Do it in your own car. If you have one."]
+   ]},
+  {"id": "own", "kind": "scene", "title": "Your own car", "set": "garage", "light": "dawn", "last": true,
+   "lines": [
+    [0.6, "hale", "Vex says a borrowed car doesn't count.", "skip_only"],
+    [0.6, "hale", "You do have one. It's been in my corner for weeks."],
+    [5.0, "hale", "Vex runs the Saltline Sprint tomorrow night."],
+    [9.0, "hale", "Nobody invited you."]
+   ],
+   "card": ["Chapter 1", "Uninvited"]}
+ ],
+ "hints": {
+  "_about": "One slim line each. On keys and gamepad the key itself is lit beside the words (prologue/coach.gd CHIPS); on touch the named button is ringed.",
+  "throttle": {"keys": "Hold to drive", "pad": "Hold to drive", "touch": ""},
+  "steer": {"keys": "Steer", "pad": "Steer", "touch": "Slide your left thumb to steer"},
+  "brake": {"keys": "Corner ahead: brake", "pad": "Corner ahead: brake", "touch": "Corner ahead: hold brake"},
+  "drift": {"keys": "Drift through the turn for Charge", "pad": "Drift through the turn for Charge", "touch": "Hold drift through the turn"},
+  "boost": {"keys": "Charge is in: boost", "pad": "Charge is in: boost", "touch": "Charge is in: press boost"},
+  "fill": {"keys": "Last lap: fill all three cells", "pad": "Last lap: fill all three cells", "touch": "Last lap: fill all three cells"},
+  "unleash": {"keys": "Charge full: Unleash", "pad": "Charge full: Unleash", "touch": "Charge full: press Unleash"}
+ },
+ "race_radio": {
+  "lap2": [["hale", "Last lap. Full Charge means you can Unleash."]],
+  "passed_sable": [["sable", "Hm. Mind the door on the way out."]],
+  "unleashed": [["hale", "That's what these cars are for."]]
+ },
+ "skip": {"hold": "Hold any button to skip", "all": "Skip the prologue"}
+}

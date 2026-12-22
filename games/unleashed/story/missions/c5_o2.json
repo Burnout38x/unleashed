@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "id": "c5_o2",
+ "chapter": 5,
+ "order": 5,
+ "slot": "optional",
+ "title": "Vex wants it back",
+ "brief": [
+  "Vex never let the causeway go. One more chase, on Vex's terms.",
+  "Take Vex down before the end of the Spire Heights Sprint."
+ ],
+ "type": "chase",
+ "params": {
+  "target": "vex"
+ },
+ "place": "spire_heights",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "odyssey",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "vex",
+ "field": [
+  "vex",
+  "brask",
+  "kite"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within",
+   "share": 0.65
+  },
+  {
+   "kind": "unleash_takedown"
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c5_m3"
+ ],
+ "unlocks": []
+}

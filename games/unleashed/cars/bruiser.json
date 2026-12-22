@@ -1,0 +1,223 @@
+{
+ "format": 1,
+ "note": "Look data only for Bruiser (heavy rammer, common, wheels): models per level of detail, texture sets, material slots, paints, node names. Stats live in roster/cars.json. Read by cars/car_look.gd. Built by art_src/cars/make_bruiser.py on art_src/cars/carkit.py. Same scale as Blade (model metres x 4.2 / 4.4).",
+ "id": "bruiser",
+ "lods": [
+  "res://games/unleashed/models/bruiser/bruiser_lod0.glb",
+  "res://games/unleashed/models/bruiser/bruiser_lod1.glb",
+  "res://games/unleashed/models/bruiser/bruiser_lod2.glb",
+  "res://games/unleashed/models/bruiser/bruiser_lod3.glb"
+ ],
+ "lod_triangles": [
+  80000,
+  30000,
+  15000,
+  5000
+ ],
+ "top_models": {
+  "race_150k": "res://games/unleashed/models/bruiser/bruiser_150k.glb"
+ },
+ "top_triangles": {
+  "race_150k": 150000
+ },
+ "detail_note": "Detail steps: -3 photo_400k, -2 race_250k, -1 race_150k, 0..3 the lods. 'camera' is the camera car per tier, 'garage' the garage and photo car per tier (DESIGN.md section 10). Near cars use one step lower than the camera car, far cars the last lod. A top model that is not installed falls back to LOD0.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": -1,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": -1,
+   "ultra": -1,
+   "apex": -3
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/bruiser/bruiser_ao_2048.png",
+  "phone": "res://games/unleashed/models/bruiser/bruiser_ao_512.png",
+  "top": "res://games/unleashed/models/bruiser/bruiser_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/bruiser/bruiser_normal_2048.png",
+  "phone": "res://games/unleashed/models/bruiser/bruiser_normal_512.png",
+  "top": "res://games/unleashed/models/bruiser/bruiser_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/bruiser/bruiser_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/bruiser/bruiser_rough_metal_512.png",
+  "top": "res://games/unleashed/models/bruiser/bruiser_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#7a2c1d",
+ "paints": [
+  "#7a2c1d",
+  "#3e4a3c",
+  "#2b2f36",
+  "#b9b4a8",
+  "#1c3f7a",
+  "#c46a1c"
+ ],
+ "length_m": 4.295,
+ "model_length": 4.5,
+ "model_dimensions": [
+  2.124,
+  1.372,
+  4.643
+ ],
+ "model_wheel_radius": 0.41,
+ "model_light_mount": [
+  0.0,
+  0.64,
+  2.2
+ ],
+ "lights": {
+  "nose": "white light blade across the nose, above the ram bar",
+  "tail": "ember slit across the tail",
+  "wheels": "white lit rims"
+ },
+ "nodes": {
+  "body": "body",
+  "canopy": "canopy",
+  "cabin": "cabin",
+  "wheels": [
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ]
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "rim_light",
+  "tyre",
+  "satin",
+  "gloss_black",
+  "metal",
+  "lens",
+  "reflector",
+  "interior",
+  "stitch",
+  "screen",
+  "frit",
+  "lights_on",
+  "brake",
+  "reverse",
+  "indicator",
+  "badge_emblem",
+  "badge_wordmark",
+  "badge_model",
+  "badge_cap",
+  "badge_plate"
+ ],
+ "slot_files": {
+  "glass": "../../driver/glass_cabin.tres",
+  "tyre": "tyre.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "lens": "lens.tres",
+  "reflector": "reflector.tres",
+  "interior": "interior.tres",
+  "stitch": "stitch.tres",
+  "screen": "screen.tres",
+  "frit": "frit.tres",
+  "lights_on": "lights_on.tres",
+  "brake": "brake.tres",
+  "reverse": "reverse.tres",
+  "indicator": "indicator.tres",
+  "badge_emblem": "badge.tres",
+  "badge_wordmark": "badge.tres",
+  "badge_model": "badge.tres",
+  "badge_cap": "badge.tres",
+  "badge_plate": "badge_plate.tres"
+ },
+ "badges": {
+  "note": "Badge spots: each is its own material slot whose faces carry UV 0..1 over the spot (u to the viewer's right, v up as seen from outside), so a cell of an atlas (materials/car/badges.png when it lands) maps on by giving that slot a material with uv1_scale and uv1_offset set to the cell, without rebuilding the model. Present on LOD0 to LOD2 and the 150 k model; the far LOD3 has none.",
+  "emblem": {
+   "slot": "badge_emblem",
+   "mesh": "body",
+   "where": "raised plinth on the nose, centred above the light blade",
+   "cell": "emblem_stavek",
+   "material": "badge_cells/bruiser_emblem.tres",
+   "spot": {
+    "aspect": 1.75,
+    "flip_u": false
+   }
+  },
+  "wordmark": {
+   "slot": "badge_wordmark",
+   "mesh": "body",
+   "where": "tail, centred between the lamp units",
+   "cell": "word_stavek",
+   "material": "badge_cells/bruiser_wordmark.tres",
+   "spot": {
+    "aspect": 7.222,
+    "flip_u": true
+   }
+  },
+  "model_name": {
+   "slot": "badge_model",
+   "mesh": "body",
+   "where": "tail, centred under the wordmark",
+   "cell": "model_bruiser",
+   "material": "badge_cells/bruiser_model_name.tres",
+   "spot": {
+    "aspect": 5.833,
+    "flip_u": true
+   }
+  },
+  "wheel_caps": {
+   "slot": "badge_cap",
+   "mesh": "wheel_fl, wheel_fr, wheel_rl, wheel_rr (centre cap, LOD0 to LOD2)",
+   "where": "flat disc",
+   "cell": "emblem_stavek",
+   "material": "badge_cells/emblem_stavek.tres"
+  },
+  "plate": {
+   "slot": "badge_plate",
+   "mesh": "body",
+   "where": "licence plate recess low on the tail (left blank: no lettering)",
+   "cell": "plate_bruiser",
+   "material": "badge_cells/bruiser_plate.tres",
+   "spot": {
+    "aspect": 4.0,
+    "flip_u": true
+   }
+  },
+  "atlas": "res://games/unleashed/materials/car/badges.png",
+  "atlas_data": "res://games/unleashed/cars/badges.json",
+  "cells": {
+   "badge_emblem": "emblem_stavek",
+   "badge_wordmark": "word_stavek",
+   "badge_model": "model_bruiser",
+   "badge_cap": "emblem_stavek",
+   "badge_plate": "plate_bruiser"
+  },
+  "maker": "stavek",
+  "maker_note": "Invented marque set (cars/badges.json, art_src/cars/badges): this car's maker, its emblem, wordmark, model mark and plate cells; the loader gives each spot slot its cell material."
+ },
+ "lamps": {
+  "note": "Lamp units behind a clear outer lens (slot glass). The game drives the slots by name.",
+  "lights_on": "head unit LED emitters and guide line (white)",
+  "brake": "tail unit layered light guides (ember)",
+  "reverse": "tail unit inner lamp (white, off by default)",
+  "indicator": "turn elements at the outer end of every unit (ember amber, off by default)",
+  "running": "blade_light (nose blade) and tail_light (tail slit) stay the always on signature lights"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "note": "Car rating (DESIGN.md 4D). rating = round(100 + (pct_zero - pct) * per_pct), clamped to 100..999, where pct is the car's benchmark lap with its upgrades as a percentage of the reference car's lap (balance/balance_model.gd through versus/balanced.gd, hover cars after the water lane credit). Stock cars land on 158 (slowest Common) to 692 (Meridian); a fully upgraded car is about 3.5% faster in lap time, which is about 275 points.",
+ "pct_zero": 101.0,
+ "per_pct": 80.0,
+ "min": 100,
+ "max": 999,
+ "amber_band": 40,
+ "full_gain": 0.035,
+ "parts": ["engine", "tyres", "brakes", "body"],
+ "part_names": {"engine": "Engine", "tyres": "Tyres", "brakes": "Brakes", "body": "Body"},
+ "part_effects": {
+  "engine": "More power: higher top speed and a harder launch.",
+  "tyres": "More grip in every corner.",
+  "brakes": "Stronger brakes: brake later into corners.",
+  "body": "Lighter and cleaner shell: a little more top speed and grip."
+ },
+ "stages": 5,
+ "shape": {
+  "engine": {"top_kmh": 0.02, "launch": 0.06},
+  "tyres": {"grip": 0.04},
+  "brakes": {"brake": 0.05},
+  "body": {"top_kmh": 0.01, "grip": 0.015}
+ },
+ "shape_note": "Fraction each part adds to a stat at stage 5 BEFORE the per car scale. The scale is worked out per car so that all four parts at stage 5 take exactly full_gain off that car's benchmark lap (a car limited by corners gets more from tyres than one limited by top speed, so one fixed table cannot give every car 3.5%).",
+ "colours": {"green": "rating_green", "amber": "rating_amber", "red": "rating_red"},
+ "colours_note": "Token names from style/tokens.gd: green Ready, amber Harder in this car, red Much harder in this car. Always shown with the words and a symbol.",
+ "words": {"green": "Ready", "amber": "Harder in this car", "red": "Much harder in this car"}
+}

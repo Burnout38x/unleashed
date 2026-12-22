@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/kiln/shaders/water.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/macro.png" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/lightmap.png" id="3"]
+
+[resource]
+resource_name = "water"
+shader = ExtResource("1")
+shader_parameter/macro = ExtResource("2")
+shader_parameter/lightmap = ExtResource("3")
+shader_parameter/lm_rect = Vector4(-330.000, 990.000, 1660.000, 1320.000)
+shader_parameter/lm_scale = 6.000
+shader_parameter/detail_far = 35.0

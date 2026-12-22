@@ -1,0 +1,462 @@
+{
+ "format": 1,
+ "chapter": 1,
+ "pools": {
+  "first_overtake": [
+   [
+    "chief",
+    "Good. Hold it there."
+   ],
+   [
+    "chief",
+    "Clean pass. Now protect it."
+   ]
+  ],
+  "takedown": [
+   [
+    "chief",
+    "Good hit. Back on the line."
+   ],
+   [
+    "chief",
+    "That one's done. Next."
+   ]
+  ],
+  "last_lap": [
+   [
+    "chief",
+    "Last lap. Nothing silly."
+   ],
+   [
+    "chief",
+    "Final stretch. Keep it tidy."
+   ]
+  ],
+  "falling_behind": [
+   [
+    "chief",
+    "Breathe. Next corner, not the last one."
+   ],
+   [
+    "chief",
+    "Lost a place. Take it back on exit."
+   ]
+  ],
+  "wreck": [
+   [
+    "chief",
+    "Reset. You're fine. Drive."
+   ],
+   [
+    "chief",
+    "Shake it off. The line's still there."
+   ]
+  ]
+ },
+ "missions": {
+  "c1_m1": {
+   "before": [
+    [
+     "vex",
+     "Whose car is that? Get off my causeway."
+    ],
+    [
+     "vex",
+     "Last warning. This road is spoken for."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "vex",
+      "Fine. Pass me. See where it gets you."
+     ]
+    ],
+    "takedown": [
+     [
+      "vex",
+      "You just put a dent in the wrong car."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "vex",
+      "That's it. Go home."
+     ]
+    ],
+    "last_lap": [
+     [
+      "vex",
+      "End gate's close. So is your chance."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "vex",
+     "Enjoy it. I'll remember the car."
+    ],
+    [
+     "chief",
+     "Saw that from the pylons. You need a crew. I'm Odile."
+    ]
+   ],
+   "loss": [
+    [
+     "vex",
+     "Thought so. Stay off my road."
+    ]
+   ]
+  },
+  "c1_m2": {
+   "before": [
+    [
+     "chief",
+     "Three of them, one of you. Don't trade paint."
+    ],
+    [
+     "vex",
+     "Found you. Brought some friends this time."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "chief",
+      "Good. Keep the nose clean and the line wide."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Don't fight them. Drive away from them."
+     ]
+    ],
+    "takedown": [
+     [
+      "chief",
+      "One less. Don't go looking for the others."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate ahead. Hold it straight."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Clean exit. Vex will be in a mood."
+    ],
+    [
+     "vex",
+     "Running isn't winning. Remember that."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "They boxed you in. Next time, leave earlier."
+    ]
+   ]
+  },
+  "c1_m3": {
+   "before": [
+    [
+     "chief",
+     "Radio's yours now. Keep it on."
+    ],
+    [
+     "chief",
+     "Six gates. Beat the clock and the car gets my parts."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Clock's thin. Stop lifting in the sweepers."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last gate. Don't celebrate before it."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "That'll do. I've seen worse with better cars."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Clock won. Do it again, smoother."
+    ]
+   ]
+  },
+  "c1_o1": {
+   "before": [
+    [
+     "chief",
+     "Charge comes from sliding. Slide where the road lets you."
+    ],
+    [
+     "chief",
+     "Nine cells, one lap. The Saltbowl is the place."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Behind on cells. Hold the slides longer."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Brine Hook is your last big slide. Use it."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Good. That Charge will win you races."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Too tidy. Let the back step out."
+    ]
+   ]
+  },
+  "c1_o2": {
+   "before": [
+    [
+     "wren",
+     "Heard about the causeway. Let's see you in the tight stuff."
+    ],
+    [
+     "chief",
+     "Wren never stays where you expect. Watch the mirrors."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "wren",
+      "Nice. Now try that twice."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "wren",
+      "Gap was there. You just didn't take it."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Shut the inside at every corner."
+     ]
+    ],
+    "takedown": [
+     [
+      "chief",
+      "Contact's fine. Losing the line for it isn't."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "wren",
+     "Okay. You're quicker than the rumours."
+    ]
+   ],
+   "loss": [
+    [
+     "wren",
+     "Fun though. Come back when the corners make sense."
+    ]
+   ]
+  },
+  "c1_m4": {
+   "before": [
+    [
+     "wren",
+     "Four marks. One of them is me. Good luck with that."
+    ],
+    [
+     "chief",
+     "Wren dodges late. Commit early and close the gap."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "wren",
+      "That one doesn't count until you get me."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "chief",
+      "Good position. Pick a mark and lean on it."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Marks are pulling away. Use your Charge."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Whoever's left, go through them."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "wren",
+     "Ow. Fair. You can have the bet."
+    ]
+   ],
+   "loss": [
+    [
+     "wren",
+     "Three laps go fast, don't they?"
+    ]
+   ]
+  },
+  "c1_m5": {
+   "before": [
+    [
+     "wren",
+     "My seat, my road. Try not to blink."
+    ],
+    [
+     "chief",
+     "Wren takes gaps you can't see. Close them before they open."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "wren",
+      "Oh, you're serious now."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Wren's through. Get back on the tow."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Brine Hook decides this."
+     ]
+    ],
+    "takedown": [
+     [
+      "wren",
+      "Rude. Effective, but rude."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "wren",
+     "Take the seat. It squeaks a bit."
+    ],
+    [
+     "chief",
+     "First seat. Nine to go."
+    ]
+   ],
+   "loss": [
+    [
+     "wren",
+     "Close. Not close enough for a seat."
+    ]
+   ]
+  },
+  "c1_boss": {
+   "before": [
+    [
+     "vex",
+     "Three heats. I need two. You need a miracle."
+    ],
+    [
+     "chief",
+     "Vex shoves. Don't run side by side in the corners."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "vex",
+      "Get off my line."
+     ]
+    ],
+    "takedown": [
+     [
+      "vex",
+      "Lucky hit. Do it again."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "vex",
+      "This is where you belong. Behind."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate's coming. Keep it off the wall."
+     ]
+    ]
+   },
+   "heat_won": [
+    [
+     "chief",
+     "Heat's yours. Vex gets angrier from here."
+    ]
+   ],
+   "heat_lost": [
+    [
+     "chief",
+     "Shake it off. One heat isn't a series."
+    ]
+   ],
+   "win": [
+    [
+     "vex",
+     "Two heats. Fine. The seat's yours."
+    ],
+    [
+     "chief",
+     "Second seat. Now they know your name."
+    ]
+   ],
+   "loss": [
+    [
+     "vex",
+     "Told you. My road, my seat."
+    ]
+   ]
+  }
+ }
+}

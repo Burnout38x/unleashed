@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c1_m5",
+ "chapter": 1,
+ "order": 7,
+ "slot": "required",
+ "title": "Seat one",
+ "brief": [
+  "Wren holds the first seat. Beat Wren on Saltline and it's yours.",
+  "Three laps of the full causeway. Wren lives in the gaps."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "saltline",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "common",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "wren",
+ "field": [
+  "wren",
+  "dune",
+  "ilse",
+  "kite",
+  "marrow"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 1.0
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 1,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c1_m4"
+ ],
+ "unlocks": [
+  "c1_boss"
+ ],
+ "seat": 1
+}

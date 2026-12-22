@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/kiln/shaders/facade.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/brick_diff.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/plaster_diff.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/stone_diff.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/concrete_diff.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/macro.png" id="6"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/kiln/textures/lightmap.png" id="7"]
+
+[resource]
+resource_name = "facade"
+shader = ExtResource("1")
+shader_parameter/brick_albedo = ExtResource("2")
+shader_parameter/plaster_albedo = ExtResource("3")
+shader_parameter/stone_albedo = ExtResource("4")
+shader_parameter/concrete_albedo = ExtResource("5")
+shader_parameter/macro = ExtResource("6")
+shader_parameter/lightmap = ExtResource("7")
+shader_parameter/lm_rect = Vector4(-330.000, 990.000, 1660.000, 1320.000)
+shader_parameter/lm_scale = 6.000
+shader_parameter/brick_scale = 0.50000
+shader_parameter/plaster_scale = 0.50000
+shader_parameter/stone_scale = 0.47619
+shader_parameter/concrete_scale = 0.47619
+shader_parameter/tints = PackedVector3Array(0.47932, 0.44520, 0.39157, 0.32314, 0.10224, 0.06125, 0.19462, 0.05781, 0.03689, 0.39157, 0.19462, 0.08438, 0.64448, 0.44520, 0.19462, 0.27050, 0.29614, 0.13843, 0.21223, 0.29177, 0.36625, 0.19462, 0.04231, 0.03434, 0.68669, 0.63076, 0.52712, 0.61050, 0.49693, 0.31399, 0.48515, 0.40724, 0.27889, 0.34191, 0.36131, 0.37124, 0.15593, 0.17465, 0.19462, 0.55201, 0.57758, 0.60383, 0.06848, 0.09084, 0.11697, 0.14413, 0.04519, 0.02732, 0.04231, 0.04971, 0.05781, 0.39157, 0.37124, 0.32314, 0.57758, 0.39157, 0.24620, 0.11444, 0.14703, 0.09084, 0.02315, 0.02519, 0.02956, 0.77582, 0.74540, 0.67244, 0.26225, 0.14413, 0.07227, 0.09306, 0.09306, 0.09306)
+shader_parameter/detail_far = 35.0

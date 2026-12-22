@@ -1,0 +1,454 @@
+{
+ "format": 1,
+ "chapter": 2,
+ "pools": {
+  "first_overtake": [
+   [
+    "chief",
+    "Good. Hold it there."
+   ],
+   [
+    "chief",
+    "Clean pass. Now protect it."
+   ]
+  ],
+  "takedown": [
+   [
+    "chief",
+    "Good hit. Back on the line."
+   ],
+   [
+    "chief",
+    "That one's done. Next."
+   ]
+  ],
+  "last_lap": [
+   [
+    "chief",
+    "Last lap. Nothing silly."
+   ],
+   [
+    "chief",
+    "Final stretch. Keep it tidy."
+   ]
+  ],
+  "falling_behind": [
+   [
+    "chief",
+    "Breathe. Next corner, not the last one."
+   ],
+   [
+    "chief",
+    "Lost a place. Take it back on exit."
+   ]
+  ],
+  "wreck": [
+   [
+    "chief",
+    "Reset. You're fine. Drive."
+   ],
+   [
+    "chief",
+    "Shake it off. The line's still there."
+   ]
+  ]
+ },
+ "missions": {
+  "c2_m1": {
+   "before": [
+    [
+     "chief",
+     "That pod is your new gearbox. Keep it in one piece."
+    ],
+    [
+     "marrow",
+     "Nice pod. Shame about the route."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "chief",
+      "Good shove. Keep them off the pod."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Pod's alone back there. Drop back to it."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "marrow",
+      "Front's the wrong place to guard from."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate's close. Stay beside the pod."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Parts are in. You drive something better tomorrow."
+    ]
+   ],
+   "loss": [
+    [
+     "marrow",
+     "Thanks for the gearbox."
+    ]
+   ]
+  },
+  "c2_m2": {
+   "before": [
+    [
+     "marrow",
+     "I bring tools. You bring hope. Let's compare."
+    ],
+    [
+     "chief",
+     "Marrow drops kit at corner exits. Change your line each lap."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "marrow",
+      "Bold. Check your mirrors before the chicane."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Supply Gates are your friend. Take every one."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Keep it tidy through the chicane."
+     ]
+    ],
+    "takedown": [
+     [
+      "marrow",
+      "Fine. I've got spares."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "marrow",
+     "Good driving beats good kit. Annoying."
+    ]
+   ],
+   "loss": [
+    [
+     "marrow",
+     "Kit wins again. Come back with some."
+    ]
+   ]
+  },
+  "c2_m3": {
+   "before": [
+    [
+     "chief",
+     "New ground. Learn the crests before you trust them."
+    ],
+    [
+     "dune",
+     "Mountain's patient. You won't be."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Losing it on the switchbacks. Turn in later."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last gate's past the gondola. Keep going."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Good. The terraces like you more than I expected."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Mountain won that one. Again, calmer."
+    ]
+   ]
+  },
+  "c2_o1": {
+   "before": [
+    [
+     "chief",
+     "Four marks. Make them drop the kit."
+    ],
+    [
+     "marrow",
+     "Those parts are on loan. Be gentle."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "chief",
+      "One back. Keep counting."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "chief",
+      "Marks ahead. Pick the slowest first."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "They're splitting up. Chase one, not all."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Whoever's left, go."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "marrow",
+     "All four? I'll send you the invoice."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Too polite. Hit them before the corner, not after."
+    ]
+   ]
+  },
+  "c2_o2": {
+   "before": [
+    [
+     "chief",
+     "Wet road, square corners. Slide early and keep it."
+    ],
+    [
+     "chief",
+     "Nine cells. Twelve if you want my respect."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Behind on cells. Longer slides, fewer corrections."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last alley. One more long slide."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Tidy and sideways. Exactly what I asked for."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "You straightened up too early. Trust the rain."
+    ]
+   ]
+  },
+  "c2_m4": {
+   "before": [
+    [
+     "dune",
+     "Rough ground is mine. Follow if you can."
+    ],
+    [
+     "chief",
+     "Stay on Dune's line. The cut is quicker than it looks."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "dune",
+      "Not bad on the rough."
+     ]
+    ],
+    "takedown": [
+     [
+      "dune",
+      "Okay. That one I felt."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Dune's on the cut. Follow, don't go round."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate soon. Make your move here."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "dune",
+     "Fair. You know the terraces now."
+    ]
+   ],
+   "loss": [
+    [
+     "dune",
+     "Mountain's still mine."
+    ]
+   ]
+  },
+  "c2_m5": {
+   "before": [
+    [
+     "dune",
+     "Three laps. The crests will decide, not me."
+    ],
+    [
+     "chief",
+     "Dune is slow to the crests, fast after. Pass before them."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "dune",
+      "Early. The mountain's long."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Dune's quick over crests. Take it back in the switchbacks."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. The last switchback is yours if you want it."
+     ]
+    ],
+    "takedown": [
+     [
+      "dune",
+      "That was rough. I respect rough."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "dune",
+     "Third seat. Look after the mountain."
+    ],
+    [
+     "chief",
+     "Three. Marrow's next, and Marrow plans."
+    ]
+   ],
+   "loss": [
+    [
+     "dune",
+     "Come back at dawn. Try again."
+    ]
+   ]
+  },
+  "c2_boss": {
+   "before": [
+    [
+     "marrow",
+     "Three heats, three tools. I've tested them all."
+    ],
+    [
+     "chief",
+     "Marrow fires early. Swerve late and the kit misses."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "marrow",
+      "Interesting. Adjusting."
+     ]
+    ],
+    "takedown": [
+     [
+      "marrow",
+      "That wasn't in my notes."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "marrow",
+      "Right where I planned you."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate ahead. Nothing in the mirrors matters now."
+     ]
+    ]
+   },
+   "heat_won": [
+    [
+     "chief",
+     "Heat's yours. Marrow will change the plan."
+    ]
+   ],
+   "heat_lost": [
+    [
+     "chief",
+     "Saw the net late. Watch for the launch flash."
+    ]
+   ],
+   "win": [
+    [
+     "marrow",
+     "Fourth seat. I'll need new tools."
+    ],
+    [
+     "chief",
+     "Four seats. The city's started watching."
+    ]
+   ],
+   "loss": [
+    [
+     "marrow",
+     "Good effort. Wrong tools."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "format": 1,
+ "id": "c5_m3",
+ "chapter": 5,
+ "order": 3,
+ "slot": "required",
+ "title": "Rematch",
+ "brief": [
+  "Four former seat holders want one more go on Spire Heights.",
+  "Take all four down inside three laps. No hard feelings."
+ ],
+ "type": "takedown_targets",
+ "params": {
+  "targets": [
+   "wren",
+   "marrow",
+   "dune",
+   "kite"
+  ],
+  "count": 4,
+  "laps": 3
+ },
+ "place": "spire_heights",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "odyssey",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "marrow",
+ "field": [
+  "wren",
+  "marrow",
+  "dune",
+  "kite",
+  "tallis"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within_laps",
+   "laps": 2
+  },
+  {
+   "kind": "distinct_causes"
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c5_m2"
+ ],
+ "unlocks": [
+  "c5_o1",
+  "c5_o2",
+  "c5_m4",
+  "c5_boss"
+ ]
+}

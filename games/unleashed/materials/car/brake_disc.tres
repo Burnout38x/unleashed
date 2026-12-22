@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "brake_disc"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.26, 0.26, 0.27, 1)
+shader_parameter/roughness = 0.48
+shader_parameter/metallic = 0.85
+shader_parameter/specular = 0.5
+shader_parameter/pattern = 2
+shader_parameter/pattern_scale = 4000.0
+shader_parameter/pattern_strength = 0.25
+shader_parameter/pattern_roughness = 0.2
+shader_parameter/anisotropy_amount = 0.5
+shader_parameter/dust_colour = Color(0.20, 0.16, 0.13, 1)
+shader_parameter/dust_amount = 0.35
+shader_parameter/env_amount = 0.4

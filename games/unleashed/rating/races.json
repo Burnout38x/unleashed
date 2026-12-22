@@ -1,0 +1,287 @@
+{
+ "note": "Fixed difficulty and recommended rating for every Story mission and Career event (DESIGN.md 4D). Story: rating = 150 + 550 * t, t = position 0..1 along the 40 missions in chapter order then mission order (the boss last in its chapter). Career: rating = 150 + 450 * t over the 30 events. The player cannot change the difficulty in either; opponents are set to this rating, never to the player's car.",
+ "missions": {
+  "c1_m1": {
+   "rating": 150,
+   "difficulty": "rookie"
+  },
+  "c1_m2": {
+   "rating": 164,
+   "difficulty": "rookie"
+  },
+  "c1_m3": {
+   "rating": 178,
+   "difficulty": "rookie"
+  },
+  "c1_o1": {
+   "rating": 192,
+   "difficulty": "pro"
+  },
+  "c1_o2": {
+   "rating": 206,
+   "difficulty": "pro"
+  },
+  "c1_m4": {
+   "rating": 221,
+   "difficulty": "pro"
+  },
+  "c1_m5": {
+   "rating": 235,
+   "difficulty": "pro"
+  },
+  "c1_boss": {
+   "rating": 249,
+   "difficulty": "pro"
+  },
+  "c2_m1": {
+   "rating": 263,
+   "difficulty": "pro"
+  },
+  "c2_m2": {
+   "rating": 277,
+   "difficulty": "pro"
+  },
+  "c2_m3": {
+   "rating": 291,
+   "difficulty": "pro"
+  },
+  "c2_o1": {
+   "rating": 305,
+   "difficulty": "pro"
+  },
+  "c2_o2": {
+   "rating": 319,
+   "difficulty": "pro"
+  },
+  "c2_m4": {
+   "rating": 333,
+   "difficulty": "pro"
+  },
+  "c2_m5": {
+   "rating": 347,
+   "difficulty": "pro"
+  },
+  "c2_boss": {
+   "rating": 362,
+   "difficulty": "pro"
+  },
+  "c3_m1": {
+   "rating": 376,
+   "difficulty": "pro"
+  },
+  "c3_m2": {
+   "rating": 390,
+   "difficulty": "pro"
+  },
+  "c3_m3": {
+   "rating": 404,
+   "difficulty": "pro"
+  },
+  "c3_o1": {
+   "rating": 418,
+   "difficulty": "pro"
+  },
+  "c3_o2": {
+   "rating": 432,
+   "difficulty": "pro"
+  },
+  "c3_m4": {
+   "rating": 446,
+   "difficulty": "pro"
+  },
+  "c3_m5": {
+   "rating": 460,
+   "difficulty": "pro"
+  },
+  "c3_boss": {
+   "rating": 474,
+   "difficulty": "pro"
+  },
+  "c4_m1": {
+   "rating": 488,
+   "difficulty": "pro"
+  },
+  "c4_m2": {
+   "rating": 503,
+   "difficulty": "pro"
+  },
+  "c4_m3": {
+   "rating": 517,
+   "difficulty": "pro"
+  },
+  "c4_o1": {
+   "rating": 531,
+   "difficulty": "pro"
+  },
+  "c4_o2": {
+   "rating": 545,
+   "difficulty": "pro"
+  },
+  "c4_m4": {
+   "rating": 559,
+   "difficulty": "pro"
+  },
+  "c4_m5": {
+   "rating": 573,
+   "difficulty": "pro"
+  },
+  "c4_boss": {
+   "rating": 587,
+   "difficulty": "legend"
+  },
+  "c5_m1": {
+   "rating": 601,
+   "difficulty": "legend"
+  },
+  "c5_m2": {
+   "rating": 615,
+   "difficulty": "legend"
+  },
+  "c5_m3": {
+   "rating": 629,
+   "difficulty": "legend"
+  },
+  "c5_o1": {
+   "rating": 644,
+   "difficulty": "legend"
+  },
+  "c5_o2": {
+   "rating": 658,
+   "difficulty": "legend"
+  },
+  "c5_m4": {
+   "rating": 672,
+   "difficulty": "legend"
+  },
+  "c5_m5": {
+   "rating": 686,
+   "difficulty": "legend"
+  },
+  "c5_boss": {
+   "rating": 700,
+   "difficulty": "legend"
+  }
+ },
+ "events": {
+  "d1e1": {
+   "rating": 150,
+   "difficulty": "rookie"
+  },
+  "d1e2": {
+   "rating": 166,
+   "difficulty": "rookie"
+  },
+  "d1e3": {
+   "rating": 181,
+   "difficulty": "rookie"
+  },
+  "d1e4": {
+   "rating": 197,
+   "difficulty": "pro"
+  },
+  "d1e5": {
+   "rating": 212,
+   "difficulty": "pro"
+  },
+  "d1e6": {
+   "rating": 228,
+   "difficulty": "pro"
+  },
+  "d2e1": {
+   "rating": 243,
+   "difficulty": "pro"
+  },
+  "d2e2": {
+   "rating": 259,
+   "difficulty": "pro"
+  },
+  "d2e3": {
+   "rating": 274,
+   "difficulty": "pro"
+  },
+  "d2e4": {
+   "rating": 290,
+   "difficulty": "pro"
+  },
+  "d2e5": {
+   "rating": 305,
+   "difficulty": "pro"
+  },
+  "d2e6": {
+   "rating": 321,
+   "difficulty": "pro"
+  },
+  "d3e1": {
+   "rating": 336,
+   "difficulty": "pro"
+  },
+  "d3e2": {
+   "rating": 352,
+   "difficulty": "pro"
+  },
+  "d3e3": {
+   "rating": 367,
+   "difficulty": "pro"
+  },
+  "d3e4": {
+   "rating": 383,
+   "difficulty": "pro"
+  },
+  "d3e5": {
+   "rating": 398,
+   "difficulty": "pro"
+  },
+  "d3e6": {
+   "rating": 414,
+   "difficulty": "pro"
+  },
+  "d4e1": {
+   "rating": 429,
+   "difficulty": "pro"
+  },
+  "d4e2": {
+   "rating": 445,
+   "difficulty": "pro"
+  },
+  "d4e3": {
+   "rating": 460,
+   "difficulty": "pro"
+  },
+  "d4e4": {
+   "rating": 476,
+   "difficulty": "pro"
+  },
+  "d4e5": {
+   "rating": 491,
+   "difficulty": "pro"
+  },
+  "d4e6": {
+   "rating": 507,
+   "difficulty": "legend"
+  },
+  "d5e1": {
+   "rating": 522,
+   "difficulty": "legend"
+  },
+  "d5e2": {
+   "rating": 538,
+   "difficulty": "legend"
+  },
+  "d5e3": {
+   "rating": 553,
+   "difficulty": "legend"
+  },
+  "d5e4": {
+   "rating": 569,
+   "difficulty": "legend"
+  },
+  "d5e5": {
+   "rating": 584,
+   "difficulty": "legend"
+  },
+  "d5e6": {
+   "rating": 600,
+   "difficulty": "legend"
+  }
+ }
+}

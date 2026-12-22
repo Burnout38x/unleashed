@@ -1,0 +1,53 @@
+{
+ "format": 1,
+ "id": "c4_m2",
+ "chapter": 4,
+ "order": 2,
+ "slot": "required",
+ "title": "Seat seven",
+ "brief": [
+  "Brask holds the seventh seat and settles things with the bumper.",
+  "Take Brask down before the end. A rammer hates being rammed."
+ ],
+ "type": "chase",
+ "params": {
+  "target": "brask"
+ },
+ "place": "vault_line",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "legendary",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "brask",
+ "field": [
+  "brask",
+  "vex",
+  "corvo"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within",
+   "share": 0.7
+  },
+  {
+   "kind": "unleash_takedown"
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m1"
+ ],
+ "unlocks": [
+  "c4_m3",
+  "c4_boss"
+ ],
+ "seat": 7
+}

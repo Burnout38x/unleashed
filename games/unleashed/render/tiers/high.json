@@ -1,0 +1,101 @@
+{
+ "tier": "high",
+ "title": "High",
+ "device": "desktop",
+ "renderer": "forward_plus",
+ "budget": {
+  "frame_ms": 16.67,
+  "draw_calls": 1500,
+  "triangles": 1200000,
+  "texture_mb": 1024,
+  "car_triangles": 80000
+ },
+ "viewport": {
+  "scale": 1.0,
+  "scale_floor": 0.67,
+  "scaling_mode": "fsr",
+  "fsr_sharpness": 0.2,
+  "sharpen": 0.0,
+  "msaa": 4,
+  "screen_aa": "off",
+  "taa": false,
+  "debanding": true,
+  "anisotropy": 16,
+  "mip_bias": 0.0,
+  "lod_threshold": 1.0,
+  "roughness_limiter": true
+ },
+ "shadows": {
+  "enabled": true,
+  "mode": "parallel_4",
+  "distance": 320.0,
+  "splits": [
+   0.04,
+   0.12,
+   0.35
+  ],
+  "blend_splits": true,
+  "atlas": 4096,
+  "filter": "soft_high",
+  "blur": 1.0,
+  "bias": 0.04,
+  "normal_bias": 1.2,
+  "fade_start": 0.8,
+  "realtime": true
+ },
+ "light": {
+  "ambient_source": "sky",
+  "reflection_source": "sky",
+  "sky_radiance": 256,
+  "sky_process": "quality",
+  "ambient_scale": 1.0,
+  "ambient_tint": [
+   0.88,
+   1.0,
+   1.18
+  ]
+ },
+ "reflections": {
+  "probes": true,
+  "probe_resolution": 256,
+  "probe_every": 1,
+  "ssr": true,
+  "ssr_steps": 64
+ },
+ "ao": {
+  "ssao": true,
+  "ssil": false,
+  "sdfgi": false,
+  "contact_blobs": true
+ },
+ "glow": {
+  "enabled": true,
+  "intensity": 0.4,
+  "bloom": 0.0,
+  "threshold": 1.1
+ },
+ "fog": {
+  "enabled": true,
+  "aerial": 0.2,
+  "volumetric": false
+ },
+ "grade": {
+  "tonemap": "agx",
+  "exposure": 0.6,
+  "white": 3.0,
+  "agx_contrast": 1.2,
+  "contrast": 1.0,
+  "saturation": 1.0,
+  "brightness": 1.0
+ },
+ "draw": {
+  "far": 900.0,
+  "camera_far": 12000.0
+ },
+ "textures": {
+  "half": false
+ },
+ "effects": {
+  "motion_blur": true
+ }
+}

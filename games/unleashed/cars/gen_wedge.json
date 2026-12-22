@@ -1,0 +1,680 @@
+{
+ "format": 1,
+ "note": "Look data only for gen_wedge: the generated car body (art_src/cars/generated/wedge_01) made game ready by art_src/cars/generated/tools/make_gen_car.sh: split into parts, cleaned, badges removed, its own wheels, light bar, cabin and badge spots. A separate look id so the scripted Blade stays for comparison. Stats live in roster/cars.json. Read by cars/car_look.gd.",
+ "id": "gen_wedge",
+ "generated_from": "wedge_01",
+ "lods": [
+  "res://games/unleashed/models/gen_wedge/gen_wedge_lod0.glb",
+  "res://games/unleashed/models/gen_wedge/gen_wedge_lod1.glb",
+  "res://games/unleashed/models/gen_wedge/gen_wedge_lod2.glb",
+  "res://games/unleashed/models/gen_wedge/gen_wedge_lod3.glb"
+ ],
+ "lod_triangles": [
+  79500,
+  29800,
+  14899,
+  4977
+ ],
+ "top_models": {
+  "race_250k": "res://games/unleashed/models/gen_wedge/gen_wedge_250k.glb"
+ },
+ "top_triangles": {
+  "race_250k": 247999
+ },
+ "detail_note": "Detail steps: -2 race_250k, 0..3 the lods (no 150 k or 400 k model: those steps fall back). The camera car uses LOD0 from High up and the 250 k model at Apex; the garage car the 250 k model at Apex.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/gen_wedge/gen_wedge_ao_2048.png",
+  "phone": "res://games/unleashed/models/gen_wedge/gen_wedge_ao_512.png",
+  "top": "res://games/unleashed/models/gen_wedge/gen_wedge_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/gen_wedge/gen_wedge_normal_2048.png",
+  "phone": "res://games/unleashed/models/gen_wedge/gen_wedge_normal_512.png",
+  "top": "res://games/unleashed/models/gen_wedge/gen_wedge_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/gen_wedge/gen_wedge_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/gen_wedge/gen_wedge_rough_metal_512.png",
+  "top": "res://games/unleashed/models/gen_wedge/gen_wedge_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#e0a020",
+ "paints": [
+  "#1c3f7a",
+  "#dfe3e6",
+  "#2b2f36",
+  "#7d8a91",
+  "#8c1d24",
+  "#c46a1c"
+ ],
+ "length_m": 4.2,
+ "model_length": 4.6,
+ "model_dimensions": [
+  2.282,
+  1.268,
+  4.6
+ ],
+ "model_wheel_radius": 0.3929,
+ "model_wheels": {
+  "wheel_fl": {
+   "x": 0.8576,
+   "y": 0.3949,
+   "z": 1.084,
+   "radius": 0.3929,
+   "width": 0.2771
+  },
+  "wheel_fr": {
+   "x": -0.8576,
+   "y": 0.395,
+   "z": 1.084,
+   "radius": 0.3929,
+   "width": 0.2771
+  },
+  "wheel_rl": {
+   "x": 0.8487,
+   "y": 0.3908,
+   "z": -1.4988,
+   "radius": 0.3929,
+   "width": 0.2916
+  },
+  "wheel_rr": {
+   "x": -0.8487,
+   "y": 0.3908,
+   "z": -1.4988,
+   "radius": 0.3929,
+   "width": 0.2916
+  }
+ },
+ "model_wheel_note": "Wheel centres in model space (glTF: x left, y up, z to the nose), metres before the loader's scale to 4.2 m.",
+ "model_light_mount": [
+  0.0,
+  0.436,
+  2.262
+ ],
+ "lights": {
+  "nose": "full width light bar across the nose between the headlamps, recessed in a gloss black channel (blade_light)",
+  "tail": "thin full width strip between the tail lamps (tail_light)",
+  "head": "headlamp elements (lights_on) and chrome bowls behind a clear lens (lamp_lens)",
+  "brake": "tail lamp elements (brake) behind a red lens (tail_lens)"
+ },
+ "nodes": {
+  "body": "body",
+  "cabin": "cabin",
+  "wheels": [
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ]
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "tyre",
+  "satin",
+  "gloss_black",
+  "metal",
+  "brake_disc",
+  "interior",
+  "leather",
+  "grille",
+  "lens",
+  "lamp_lens",
+  "tail_lens",
+  "lamp_bowl",
+  "reflector",
+  "lights_on",
+  "brake",
+  "reverse",
+  "indicator",
+  "badge_emblem",
+  "badge_wordmark",
+  "badge_model",
+  "badge_cap",
+  "badge_plate"
+ ],
+ "slot_files": {
+  "glass": "../../driver/glass_cabin_flat.tres",
+  "blade_light": "lamp_blade.tres",
+  "tail_light": "lamp_tail.tres",
+  "tyre": "tyre.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "brake_disc": "brake_disc.tres",
+  "interior": "interior.tres",
+  "leather": "leather.tres",
+  "grille": "grille.tres",
+  "lens": "lens.tres",
+  "lamp_lens": "lamp_lens.tres",
+  "tail_lens": "tail_lens.tres",
+  "lamp_bowl": "lamp_bowl.tres",
+  "reflector": "reflector.tres",
+  "lights_on": "lights_on.tres",
+  "brake": "brake.tres",
+  "reverse": "reverse.tres",
+  "indicator": "indicator.tres"
+ },
+ "light_states": {
+  "note": "Light states (cars/car_look.gd set_lights): the nose bar and tail strip are lamp shader materials ('lit'); the head and tail elements are standard materials ('energy' at level 1).",
+  "blade_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "tail_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 0.9
+  },
+  "lights_on": {
+   "energy": 5.0,
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "brake": {
+   "energy": 2.0,
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 2.5
+  },
+  "reverse": {
+   "energy": 5.0,
+   "off": 0.0,
+   "reverse": 1.0
+  },
+  "indicator": {
+   "energy": 6.0,
+   "off": 0.0,
+   "indicator_left": 1.0,
+   "indicator_right": 1.0
+  }
+ },
+ "badges": {
+  "note": "Badge spots: each its own material slot whose faces carry UV 0..1 over the spot (u to the viewer's right, v up as seen from outside), projected onto the skin and lifted 1.5 mm. Spots are made at their cell's shape (emblem 1:1, wordmark, model mark and plate 2:1), so the shared cell materials map without an aspect setting. Every mark the generated mesh carried (the tail crests, the fender script, the wheel centres) was flattened and painted over; the emblem and wordmark spots sit where the tail crests were. Present on LOD0 to LOD2 and the 250 k model.",
+  "emblem": {
+   "slot": "badge_emblem",
+   "mesh": "body",
+   "where": "nose centre above the light bar, and the tail deck where the generated crest was",
+   "cell": "emblem_tarne",
+   "material": "badge_cells/emblem_tarne.tres",
+   "spot": {
+    "aspect": 1.0,
+    "flip_u": false
+   }
+  },
+  "wordmark": {
+   "slot": "badge_wordmark",
+   "mesh": "body",
+   "where": "tail centre where the generated crest was",
+   "cell": "word_tarne",
+   "material": "badge_cells/word_tarne.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "model_name": {
+   "slot": "badge_model",
+   "mesh": "body",
+   "where": "tail, right of the wordmark",
+   "cell": "model_tempest",
+   "material": "badge_cells/model_tempest.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "wheel_caps": {
+   "slot": "badge_cap",
+   "mesh": "wheel_fl, wheel_fr, wheel_rl, wheel_rr (centre cap, LOD0 to LOD2 and the 250 k model)",
+   "where": "flat disc",
+   "cell": "emblem_tarne",
+   "material": "badge_cells/emblem_tarne.tres"
+  },
+  "plate": {
+   "slot": "badge_plate",
+   "mesh": "body",
+   "where": "low on the tail (left blank: no lettering)",
+   "cell": "plate",
+   "material": "badge_cells/plate.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "atlas": "res://games/unleashed/materials/car/badges.png",
+  "atlas_data": "res://games/unleashed/cars/badges.json",
+  "cells": {
+   "badge_emblem": "emblem_tarne",
+   "badge_wordmark": "word_tarne",
+   "badge_model": "model_tempest",
+   "badge_cap": "emblem_tarne",
+   "badge_plate": "plate"
+  },
+  "maker": "tarne"
+ },
+ "removed_marks": [
+  {
+   "centre": [
+    -0.659,
+    -0.234,
+    1.165
+   ],
+   "uv": [
+    0.441142794418335,
+    0.28076107991536464,
+    0.44254279441833494,
+    0.2821610799153646
+   ]
+  },
+  {
+   "centre": [
+    -0.994,
+    0.973,
+    0.344
+   ],
+   "uv": [
+    0.7355380822499593,
+    0.8408494163831075,
+    0.7369380822499594,
+    0.8422494163831076
+   ]
+  },
+  {
+   "centre": [
+    -0.211,
+    -2.053,
+    0.61
+   ],
+   "uv": [
+    0.16105429026285806,
+    0.4322114754994711,
+    0.16245429026285807,
+    0.43361147549947104
+   ]
+  },
+  {
+   "centre": [
+    0.993,
+    0.957,
+    0.341
+   ],
+   "uv": [
+    0.5634560554504394,
+    0.8388694494247436,
+    0.5648560554504395,
+    0.8402694494247437
+   ]
+  },
+  {
+   "centre": [
+    0.389,
+    2.203,
+    0.759
+   ],
+   "uv": [
+    0.33784039510091146,
+    0.2521826395670573,
+    0.3392403951009114,
+    0.25358263956705723
+   ]
+  },
+  {
+   "centre": [
+    0.358,
+    2.2,
+    0.85
+   ],
+   "uv": [
+    0.16843771629333495,
+    0.33584296398162844,
+    0.16983771629333497,
+    0.3372429639816284
+   ]
+  },
+  {
+   "centre": [
+    0.049,
+    1.96,
+    1.044
+   ],
+   "uv": [
+    0.28730356388092043,
+    0.28057805391947427,
+    0.2887035638809204,
+    0.2819780539194742
+   ]
+  },
+  {
+   "centre": [
+    0.286,
+    2.212,
+    0.971
+   ],
+   "uv": [
+    0.9495942562103271,
+    0.6269996930440266,
+    0.9509942562103272,
+    0.6283996930440267
+   ]
+  },
+  {
+   "centre": [
+    0.974,
+    -1.511,
+    0.608
+   ],
+   "uv": [
+    0.5977939336776733,
+    0.29829628957112636,
+    0.5991939336776734,
+    0.2996962895711263
+   ]
+  },
+  {
+   "centre": [
+    0.613,
+    0.839,
+    1.047
+   ],
+   "uv": [
+    0.7587876289367675,
+    0.5527650484720866,
+    0.7601876289367676,
+    0.5541650484720867
+   ]
+  },
+  {
+   "centre": [
+    0.286,
+    -2.125,
+    0.355
+   ],
+   "uv": [
+    0.8693108528137207,
+    0.3260340660095215,
+    0.8707108528137207,
+    0.32743406600952146
+   ]
+  },
+  {
+   "centre": [
+    0.284,
+    -2.089,
+    0.241
+   ],
+   "uv": [
+    0.07785853935082752,
+    0.2447174359639486,
+    0.07925853935082754,
+    0.2461174359639486
+   ]
+  },
+  {
+   "centre": [
+    -0.287,
+    2.204,
+    0.972
+   ],
+   "uv": [
+    0.702781912612915,
+    0.0961999067942301,
+    0.7041819126129151,
+    0.09759990679423011
+   ]
+  },
+  {
+   "centre": [
+    -0.775,
+    2.042,
+    0.837
+   ],
+   "uv": [
+    0.1686971554438273,
+    0.18736584676106774,
+    0.1700971554438273,
+    0.18876584676106775
+   ]
+  },
+  {
+   "centre": [
+    -0.831,
+    2.028,
+    0.774
+   ],
+   "uv": [
+    0.470319188563029,
+    0.15852896067301428,
+    0.47171918856302897,
+    0.1599289606730143
+   ]
+  },
+  {
+   "centre": [
+    0.239,
+    -2.046,
+    0.613
+   ],
+   "uv": [
+    0.10400691323280334,
+    0.43305603357950845,
+    0.10540691323280335,
+    0.4344560335795084
+   ]
+  },
+  {
+   "centre": [
+    0.793,
+    -0.725,
+    1.008
+   ],
+   "uv": [
+    0.7764860758463541,
+    0.35202876421610513,
+    0.7778860758463542,
+    0.3534287642161051
+   ]
+  },
+  {
+   "centre": [
+    0.765,
+    -0.634,
+    1.04
+   ],
+   "uv": [
+    0.7795499135335286,
+    0.3608876833597819,
+    0.7809499135335287,
+    0.36228768335978184
+   ]
+  },
+  {
+   "centre": [
+    0.43,
+    -1.983,
+    0.624
+   ],
+   "uv": [
+    0.07734745932420094,
+    0.44367074661254885,
+    0.07874745932420095,
+    0.4450707466125488
+   ]
+  },
+  {
+   "centre": [
+    -0.321,
+    -2.008,
+    0.601
+   ],
+   "uv": [
+    0.1699860065460205,
+    0.44045916887919107,
+    0.17138600654602051,
+    0.441859168879191
+   ]
+  },
+  {
+   "centre": [
+    -0.361,
+    -1.995,
+    0.614
+   ],
+   "uv": [
+    0.17664678586324056,
+    0.44182157211303713,
+    0.17804678586324058,
+    0.4432215721130371
+   ]
+  },
+  {
+   "centre": [
+    -0.197,
+    -1.342,
+    0.846
+   ],
+   "uv": [
+    0.16067834390004476,
+    0.5293627549489338,
+    0.16207834390004477,
+    0.5307627549489339
+   ]
+  },
+  {
+   "centre": [
+    -0.306,
+    -1.334,
+    0.846
+   ],
+   "uv": [
+    0.1736874947230021,
+    0.5326828926086425,
+    0.1750874947230021,
+    0.5340828926086426
+   ]
+  },
+  {
+   "centre": [
+    -0.58,
+    0.837,
+    1.13
+   ],
+   "uv": [
+    0.3123719264348348,
+    0.15182423286437988,
+    0.31377192643483476,
+    0.1532242328643799
+   ]
+  },
+  {
+   "centre": [
+    -0.663,
+    0.989,
+    0.989
+   ],
+   "uv": [
+    0.217002587445577,
+    0.8385953475316366,
+    0.218402587445577,
+    0.8399953475316366
+   ]
+  },
+  {
+   "centre": [
+    -0.681,
+    0.718,
+    1.02
+   ],
+   "uv": [
+    0.220129168955485,
+    0.7995839883168538,
+    0.22152916895548502,
+    0.8009839883168539
+   ]
+  }
+ ],
+ "removed_marks_note": "Where the generated mesh carried badge like marks (flattened, painted over): a small UV rect on LOD0's paint per mark; the test checks the maps are flat there. The generated wheel centre marks went with the generated wheels.",
+ "pipeline": {
+  "source_triangles": 500000,
+  "wheels": "replaced: one modelled wheel in the generated spoke design (seven split spokes), real tyre, brake disc and caliper",
+  "seconds": 177.2
+ },
+ "waviness": {
+  "note": "Reflection waviness (degrees: the median angle between the normal averaged over 3 cm and over 15 cm, Blender axes, metres before the scale to 4.2 m) of the hood and the left flank: 'before' is the generated surface at LOD0's density, 'after' LOD0 as shipped. tests/car_gen_test.gd measures LOD0 again and wants it at least 'factor' times smoother than before.",
+  "factor": 1.8,
+  "hood": {
+   "before": 2.648,
+   "after": 1.554,
+   "region": {
+    "min": [
+     -0.45,
+     -2.0123149871826174,
+     0.0
+    ],
+    "max": [
+     0.45,
+     -1.4061048189798993,
+     9.0
+    ],
+    "normal_axis": 2,
+    "normal_min": 0.5
+   }
+  },
+  "flank": {
+   "before": 7.994,
+   "after": 3.717,
+   "region": {
+    "min": [
+     0.5,
+     -0.5840077102184296,
+     0.3
+    ],
+    "max": [
+     9.0,
+     0.9987818598747253,
+     0.7362765598297119
+    ],
+    "normal_axis": 0,
+    "normal_min": 0.5
+   }
+  }
+ },
+ "physics": {
+  "note": "Car space metres (the model scaled to 4.2 m): the wheel mounts on this model's axles and a body box as wide as its tyres' outer faces.",
+  "half_wheelbase": 1.179,
+  "half_track_width": 0.783,
+  "body_box": [
+   1.826,
+   0.55,
+   4.2
+  ]
+ }
+}

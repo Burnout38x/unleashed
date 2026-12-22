@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c4_m5",
+ "chapter": 4,
+ "order": 7,
+ "slot": "required",
+ "title": "Seat eight",
+ "brief": [
+  "Ilse holds the eighth seat and has never been in a wreck.",
+  "Three laps of Terrace Pass. Beat Ilse clean or not at all."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "terrace",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "legendary",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "ilse",
+ "field": [
+  "ilse",
+  "corvo",
+  "brask",
+  "tallis",
+  "kite"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 2.5
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m4"
+ ],
+ "unlocks": [
+  "c4_boss"
+ ],
+ "seat": 8
+}

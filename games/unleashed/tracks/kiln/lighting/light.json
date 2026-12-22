@@ -1,0 +1,250 @@
+{
+ "_about": "The Kiln District's two lights, for every tier: the dry dusk (late afternoon sun low in the south west, the story's default) and the night rain (the signature, stage three). render/tiers/*.json set how well it is drawn; this file sets what the light is. Read by lighting/kiln_lighting.gd; 'materials' are shader parameters set per material name for that light.",
+ "dusk": {
+  "sun": {
+   "dir": [
+    -0.66,
+    0.29,
+    0.69
+   ],
+   "color": [
+    1.0,
+    0.74,
+    0.5
+   ],
+   "energy": 3.9,
+   "indirect": 1.0
+  },
+  "sky": {
+   "panorama": "res://games/unleashed/tracks/kiln/textures/sky.hdr",
+   "sun_u": 0.5999,
+   "energy": 0.6,
+   "tint": [
+    1.05,
+    0.98,
+    0.9
+   ],
+   "radiance_clamp": 6.0,
+   "horizon_haze": [
+    0.96,
+    0.78,
+    0.62
+   ],
+   "haze_strength": 0.3,
+   "haze_height": 0.14
+  },
+  "ambient": {
+   "energy": 1.8,
+   "sky_contribution": 0.6,
+   "color": [
+    0.86,
+    0.72,
+    0.6
+   ]
+  },
+  "fog": {
+   "mode": "depth",
+   "color": [
+    0.94,
+    0.76,
+    0.6
+   ],
+   "energy": 1.0,
+   "sun_scatter": 0.5,
+   "density": 0.32,
+   "sky_affect": 0.0,
+   "depth_begin": 70.0,
+   "depth_end": 1500.0,
+   "depth_curve": 1.6,
+   "height": 6.0,
+   "height_density": 0.0,
+   "volumetric_density": 0.0015
+  },
+  "glow": {
+   "intensity": 0.45,
+   "strength": 1.0,
+   "bloom": 0.0,
+   "threshold": 1.1,
+   "cap": 6.0,
+   "mix": 0.05
+  },
+  "exposure": 1.0,
+  "materials": {
+   "*": {
+    "night_ambient": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gap_fill_strength": 0.0
+   },
+   "road_asphalt": {
+    "wetness": 0.0,
+    "sheen": 0.04,
+    "refl_strength": 0.0,
+    "sky_refl": 0.0,
+    "line_glow": 0.0,
+    "tunnel_strength": 1.6,
+    "tint": [
+     0.6,
+     0.59,
+     0.57
+    ],
+    "tar_amount": 0.3
+   },
+   "road_kerb": {
+    "tunnel_strength": 1.4
+   },
+   "road_paint": {},
+   "ground": {
+    "gap_fill_strength": 0.0
+   },
+   "wall_concrete": {
+    "tunnel_strength": 1.5
+   },
+   "facade": {
+    "window_energy": 0.35,
+    "street_scale": 1.0
+   },
+   "props": {
+    "street_scale": 1.0
+   }
+  },
+  "street_light": 0.5
+ },
+ "night_rain": {
+  "_about": "Night rain, the place's signature: an overcast night sky lit orange from below by the works, a faint moon, rain on every surface. The street lamps, lit windows, the kilns' firemouths and the kiln door light the district (the light map and emission); the road is wet and mirrors them.",
+  "sun": {
+   "dir": [
+    0.35,
+    0.42,
+    0.84
+   ],
+   "color": [
+    0.62,
+    0.7,
+    0.92
+   ],
+   "energy": 0.3,
+   "indirect": 0.6,
+   "shadows": false
+  },
+  "sky": {
+   "shader": "night",
+   "zenith": [
+    0.035,
+    0.045,
+    0.08
+   ],
+   "horizon": [
+    0.14,
+    0.12,
+    0.14
+   ],
+   "city_glow": [
+    0.5,
+    0.24,
+    0.09
+   ],
+   "harbour_glow": [
+    0.08,
+    0.12,
+    0.22
+   ],
+   "cloud_cover": 0.95,
+   "cloud_lit": [
+    0.34,
+    0.2,
+    0.13
+   ],
+   "cloud_cool": [
+    0.1,
+    0.11,
+    0.16
+   ],
+   "energy": 1.0,
+   "glow_strength": 1.2,
+   "moon_size": 0.0
+  },
+  "ambient": {
+   "energy": 0.62,
+   "sky_contribution": 0.5,
+   "color": [
+    0.22,
+    0.24,
+    0.3
+   ]
+  },
+  "fog": {
+   "mode": "depth",
+   "color": [
+    0.2,
+    0.19,
+    0.22
+   ],
+   "energy": 1.0,
+   "sun_scatter": 0.0,
+   "density": 0.45,
+   "sky_affect": 0.2,
+   "depth_begin": 40.0,
+   "depth_end": 900.0,
+   "depth_curve": 1.4,
+   "height": 4.0,
+   "height_density": 0.0,
+   "volumetric_density": 0.006
+  },
+  "glow": {
+   "intensity": 0.75,
+   "strength": 1.0,
+   "bloom": 0.03,
+   "threshold": 1.0,
+   "cap": 6.0,
+   "mix": 0.05
+  },
+  "exposure": 1.4,
+  "rain": true,
+  "door_energy": 70.0,
+  "materials": {
+   "*": {
+    "night_ambient": [
+     0.012,
+     0.014,
+     0.02
+    ],
+    "gap_fill_strength": 0.9
+   },
+   "road_asphalt": {
+    "wetness": 1.0,
+    "sheen": 0.6,
+    "refl_strength": 0.26,
+    "sky_refl": 1.0,
+    "line_glow": 0.2,
+    "tunnel_strength": 3.2,
+    "tint": [
+     0.43,
+     0.425,
+     0.42
+    ],
+    "tar_amount": 0.3
+   },
+   "road_kerb": {
+    "tunnel_strength": 2.5
+   },
+   "road_paint": {},
+   "ground": {
+    "gap_fill_strength": 0.5
+   },
+   "wall_concrete": {
+    "tunnel_strength": 2.3
+   },
+   "facade": {
+    "window_energy": 1.25,
+    "street_scale": 0.8
+   },
+   "props": {
+    "street_scale": 0.35
+   }
+  },
+  "street_light": 1.7
+ }
+}

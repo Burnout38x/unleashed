@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/terrace/shaders/wall.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/concrete_diff.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/concrete_nor.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/macro.png" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/terrace/textures/lightmap.png" id="5"]
+
+[resource]
+resource_name = "wall_concrete"
+shader = ExtResource("1")
+shader_parameter/detail_albedo = ExtResource("2")
+shader_parameter/detail_normal = ExtResource("3")
+shader_parameter/macro = ExtResource("4")
+shader_parameter/lightmap = ExtResource("5")
+shader_parameter/lm_rect = Vector4(-420.000, 760.000, 1920.000, 1320.000)
+shader_parameter/lm_scale = 6.000
+shader_parameter/detail_scale = 0.47619

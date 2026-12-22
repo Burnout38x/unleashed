@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "id": "c3_o1",
+ "chapter": 3,
+ "order": 4,
+ "slot": "optional",
+ "title": "Spiral",
+ "brief": [
+  "Four drivers who lost to you are running the spirals tonight.",
+  "Take all four down inside three laps. They remember you."
+ ],
+ "type": "takedown_targets",
+ "params": {
+  "targets": [
+   "wren",
+   "marrow",
+   "dune",
+   "kite"
+  ],
+  "count": 4,
+  "laps": 3
+ },
+ "place": "spire_heights",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "epic",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "wren",
+ "field": [
+  "wren",
+  "marrow",
+  "dune",
+  "kite",
+  "vex"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within_laps",
+   "laps": 2
+  },
+  {
+   "kind": "distinct_causes"
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m3"
+ ],
+ "unlocks": []
+}

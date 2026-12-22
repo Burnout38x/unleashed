@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/saltline/shaders/ground.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/macro.png" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/salt_crust_n.png" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/gravel_diff.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/ground_diff_1k.jpg" id="5"]
+
+[resource]
+resource_name = "ground_salt"
+shader = ExtResource("1")
+shader_parameter/macro = ExtResource("2")
+shader_parameter/crust = ExtResource("3")
+shader_parameter/rock_albedo = ExtResource("4")
+shader_parameter/scan_albedo = ExtResource("5")
+shader_parameter/scan_metres = 4.0
+shader_parameter/sun_dir = Vector3(-0.256000, 0.156000, -0.954000)
+shader_parameter/baked_sun = true
+shader_parameter/detail_far = 30.0

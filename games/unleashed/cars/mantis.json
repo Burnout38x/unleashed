@@ -1,0 +1,420 @@
+{
+ "format": 1,
+ "note": "Look data for mantis: a ready made model (see source) made game ready by art_src/cars/sketchfab/tools/sf_make.sh. Stats live in roster/cars.json. Read by cars/car_look.gd.",
+ "id": "mantis",
+ "lods": [
+  "res://games/unleashed/models/sf_mantis/sf_mantis_lod0.glb",
+  "res://games/unleashed/models/sf_mantis/sf_mantis_lod1.glb",
+  "res://games/unleashed/models/sf_mantis/sf_mantis_lod2.glb",
+  "res://games/unleashed/models/sf_mantis/sf_mantis_lod3.glb"
+ ],
+ "lod_triangles": [
+  79476,
+  29774,
+  14876,
+  4742
+ ],
+ "top_models": {
+  "race_250k": "res://games/unleashed/models/sf_mantis/sf_mantis_250k.glb"
+ },
+ "top_triangles": {
+  "race_250k": 229235
+ },
+ "detail_note": "Detail steps: -2 race_250k, 0..3 the lods (no 150 k or 400 k model: those steps fall back). The camera car uses LOD0 from High up and the 250 k model at Apex; the garage car the 250 k model at Apex.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/sf_mantis/sf_mantis_ao_2048.png",
+  "phone": "res://games/unleashed/models/sf_mantis/sf_mantis_ao_512.png",
+  "top": "res://games/unleashed/models/sf_mantis/sf_mantis_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/sf_mantis/sf_mantis_normal_2048.png",
+  "phone": "res://games/unleashed/models/sf_mantis/sf_mantis_normal_512.png",
+  "top": "res://games/unleashed/models/sf_mantis/sf_mantis_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/sf_mantis/sf_mantis_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/sf_mantis/sf_mantis_rough_metal_512.png",
+  "top": "res://games/unleashed/models/sf_mantis/sf_mantis_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#8c1d24",
+ "paints": [
+  "#1c3f7a",
+  "#dfe3e6",
+  "#2b2f36",
+  "#7d8a91",
+  "#8c1d24",
+  "#c46a1c"
+ ],
+ "length_m": 4.2,
+ "model_length": 4.2,
+ "model_dimensions": [
+  2.139,
+  0.991,
+  4.2
+ ],
+ "model_wheel_radius": 0.0,
+ "model_wheels": {},
+ "model_wheel_note": "No wheels: a hover car. Each pad node's origin is the centre of its pad face, on the car code's mounts (half_track_width 0.82, half_wheelbase 1.35) at the pads' rest height (0.545 m above the ground); the hull floats just above.",
+ "model_light_mount": [
+  0.0,
+  0.85,
+  2.05
+ ],
+ "lights": {
+  "nose": "white light seam low across the nose (blade_light) and head lamp units (lights_on behind a clear lens)",
+  "tail": "ember slit across the tail (tail_light) with brake lamp units (brake behind a red lens)",
+  "pads": "the author's round pads: white light dots round each rim (rim_light), the underside the emitter (hover_glow)"
+ },
+ "nodes": {
+  "body": "body",
+  "cabin": "cabin",
+  "wheels": [],
+  "pads": [
+   "pad_fl",
+   "pad_fr",
+   "pad_rl",
+   "pad_rr"
+  ]
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "rim_light",
+  "satin",
+  "gloss_black",
+  "metal",
+  "interior",
+  "leather",
+  "grille",
+  "lens",
+  "lamp_lens",
+  "tail_lens",
+  "lamp_bowl",
+  "reflector",
+  "hover_glow",
+  "lights_on",
+  "brake",
+  "reverse",
+  "indicator",
+  "badge_emblem",
+  "badge_wordmark",
+  "badge_model",
+  "badge_cap",
+  "badge_plate"
+ ],
+ "slot_files": {
+  "glass": "../../models/sf_mantis/sf_mantis_glass.tres",
+  "blade_light": "lamp_blade.tres",
+  "tail_light": "lamp_tail.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "interior": "interior.tres",
+  "leather": "leather.tres",
+  "grille": "grille.tres",
+  "lens": "lens.tres",
+  "lamp_lens": "lamp_lens.tres",
+  "tail_lens": "tail_lens.tres",
+  "lamp_bowl": "lamp_bowl.tres",
+  "reflector": "reflector.tres",
+  "hover_glow": "hover_glow.tres",
+  "rim_light": "rim_light.tres",
+  "wheel_cover": "wheel_cover.tres",
+  "lights_on": "lights_on.tres",
+  "brake": "brake.tres",
+  "reverse": "reverse.tres",
+  "indicator": "indicator.tres"
+ },
+ "light_states": {
+  "note": "Light states (cars/car_look.gd set_lights): the nose bar and tail strip are lamp shader materials ('lit'); the head and tail elements are standard materials ('energy' at level 1).",
+  "blade_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "tail_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 0.9
+  },
+  "lights_on": {
+   "energy": 5.0,
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "brake": {
+   "energy": 2.0,
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 2.5
+  },
+  "reverse": {
+   "energy": 5.0,
+   "off": 0.0,
+   "reverse": 1.0
+  },
+  "indicator": {
+   "energy": 6.0,
+   "off": 0.0,
+   "indicator_left": 1.0,
+   "indicator_right": 1.0
+  }
+ },
+ "badges": {
+  "note": "Badge spots: each its own material slot whose faces carry UV 0..1 over the spot, lifted 3 mm off the skin. Every logo and plate of the source was left out; these are the game's own invented marks.",
+  "emblem": {
+   "slot": "badge_emblem",
+   "mesh": "body",
+   "where": "nose centre above the light bar, and the tail deck where the generated crest was",
+   "cell": "emblem_skard",
+   "material": "badge_cells/emblem_skard.tres",
+   "spot": {
+    "aspect": 1.0,
+    "flip_u": false
+   }
+  },
+  "wordmark": {
+   "slot": "badge_wordmark",
+   "mesh": "body",
+   "where": "tail centre where the generated crest was",
+   "cell": "word_skard",
+   "material": "badge_cells/word_skard.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "model_name": {
+   "slot": "badge_model",
+   "mesh": "body",
+   "where": "tail, right of the wordmark",
+   "cell": "model_mantis",
+   "material": "badge_cells/model_mantis.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "wheel_caps": {
+   "slot": "badge_cap",
+   "mesh": "wheel_fl, wheel_fr, wheel_rl, wheel_rr (centre cap, LOD0 to LOD2 and the 250 k model)",
+   "where": "flat disc",
+   "cell": "emblem_skard",
+   "material": "badge_cells/emblem_skard.tres"
+  },
+  "plate": {
+   "slot": "badge_plate",
+   "mesh": "body",
+   "where": "low on the tail (left blank: no lettering)",
+   "cell": "plate",
+   "material": "badge_cells/plate.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "atlas": "res://games/unleashed/materials/car/badges.png",
+  "atlas_data": "res://games/unleashed/cars/badges.json",
+  "cells": {
+   "badge_emblem": "emblem_skard",
+   "badge_wordmark": "word_skard",
+   "badge_model": "model_mantis",
+   "badge_cap": "emblem_skard",
+   "badge_plate": "plate"
+  },
+  "maker": "skard"
+ },
+ "removed_marks": [
+  {
+   "centre": [
+    -0.398,
+    -1.37,
+    0.98
+   ],
+   "uv": [
+    0.9194673467954,
+    0.9081853249947229,
+    0.9208673467954,
+    0.909585324994723
+   ]
+  },
+  {
+   "centre": [
+    -0.435,
+    -0.007,
+    0.953
+   ],
+   "uv": [
+    0.9213792452494303,
+    0.7240120638688404,
+    0.9227792452494303,
+    0.7254120638688405
+   ]
+  },
+  {
+   "centre": [
+    -0.436,
+    -0.143,
+    0.948
+   ],
+   "uv": [
+    0.922148641872406,
+    0.7424159913539886,
+    0.923548641872406,
+    0.7438159913539887
+   ]
+  },
+  {
+   "centre": [
+    -0.435,
+    0.021,
+    0.95
+   ],
+   "uv": [
+    0.9217639137585958,
+    0.7201809355894725,
+    0.9231639137585959,
+    0.7215809355894726
+   ]
+  },
+  {
+   "centre": [
+    -0.447,
+    -0.16,
+    0.959
+   ],
+   "uv": [
+    0.8105420439720153,
+    0.3859125345230103,
+    0.8119420439720154,
+    0.38731253452301023
+   ]
+  },
+  {
+   "centre": [
+    0.07,
+    -0.766,
+    0.568
+   ],
+   "uv": [
+    0.1018691603620847,
+    0.6099475691000621,
+    0.10326916036208471,
+    0.6113475691000622
+   ]
+  },
+  {
+   "centre": [
+    0.002,
+    -1.974,
+    0.553
+   ],
+   "uv": [
+    0.4540639588514964,
+    0.3808446496009827,
+    0.4554639588514964,
+    0.38224464960098264
+   ]
+  }
+ ],
+ "removed_marks_note": "Where logos and plates of the source were left out: the maps are flat there.",
+ "pipeline": {
+  "source_triangles": 45443,
+  "wheels": "replaced by the game's modelled wheel in the recipe's spoke design",
+  "seconds": 68.4
+ },
+ "waviness": {
+  "note": "Reflection waviness of the hood and left flank as authored (before) and as shipped (after).",
+  "factor": 1.8,
+  "hood": {
+   "before": null,
+   "after": null,
+   "region": {
+    "min": [
+     -0.45,
+     -1.7999999046325683,
+     0.0
+    ],
+    "max": [
+     0.45,
+     -2.03,
+     9.0
+    ],
+    "normal_axis": 2,
+    "normal_min": 0.5
+   }
+  },
+  "flank": {
+   "before": 9.665,
+   "after": 6.949,
+   "region": {
+    "min": [
+     0.5,
+     -0.8899999856948853,
+     0.3
+    ],
+    "max": [
+     9.0,
+     0.8899999856948853,
+     1.0999999999999999
+    ],
+    "normal_axis": 0,
+    "normal_min": 0.5
+   }
+  }
+ },
+ "drive_type": "hover",
+ "pad_face_height": 0.545,
+ "pad_mounts": [
+  0.82,
+  1.35
+ ],
+ "physics": {
+  "note": "Car space metres (the model scaled to 4.2 m): the wheel mounts on this model's axles and a body box as wide as its tyres' outer faces.",
+  "half_wheelbase": 1.39,
+  "half_track_width": 0.8,
+  "body_box": [
+   1.9,
+   0.55,
+   4.2
+  ]
+ },
+ "look_of": "sf_mantis",
+ "source": {
+  "title": "AIR BUBBLE Hover Vehicle",
+  "author": "VertaScan",
+  "url": "https://sketchfab.com/3d-models/air-bubble-hover-vehicle-6253e35a96e34bd58a4e4caae90fa4c4",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"AIR BUBBLE Hover Vehicle\" by VertaScan, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed for this game",
+  "downloaded": "2026-12-15",
+  "no_ai": "The author asks that this model not be used with generative AI: never feed it to a model generator."
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "sun_dir": [
+  -0.256,
+  0.156,
+  -0.954
+ ],
+ "sun_azimuth_deg": 105.0,
+ "sun_elevation_deg": 9.0,
+ "sky_sun_u": 0.5999,
+ "shadow_turbines": [
+  {
+   "hub": [
+    -118.31,
+    74,
+    -535.574
+   ],
+   "base_y": 0.51,
+   "radius": 40.0,
+   "rotor": "turbine_rotor_00",
+   "phase": 0.0
+  },
+  {
+   "hub": [
+    181.178,
+    78,
+    -786.066
+   ],
+   "base_y": -2.6,
+   "radius": 40.0,
+   "rotor": "turbine_rotor_01",
+   "phase": 0.7
+  },
+  {
+   "hub": [
+    498.204,
+    72,
+    -807.375
+   ],
+   "base_y": -2.6,
+   "radius": 40.0,
+   "rotor": "turbine_rotor_02",
+   "phase": 1.4
+  },
+  {
+   "hub": [
+    719.694,
+    70,
+    -616.611
+   ],
+   "base_y": -2.6,
+   "radius": 40.0,
+   "rotor": "turbine_rotor_03",
+   "phase": 2.1
+  },
+  {
+   "hub": [
+    201.392,
+    84,
+    -442.78
+   ],
+   "base_y": -2.6,
+   "radius": 40.0,
+   "rotor": "turbine_rotor_04",
+   "phase": 2.8
+  },
+  {
+   "hub": [
+    -178.964,
+    68,
+    -299.316
+   ],
+   "base_y": 0.5,
+   "radius": 40.0,
+   "rotor": "turbine_rotor_05",
+   "phase": 3.5
+  }
+ ],
+ "sections": [
+  [
+   "Start straight",
+   2432.88,
+   102.67
+  ],
+  [
+   "T1 Gantry",
+   102.67,
+   184.35
+  ],
+  [
+   "Causeway entry",
+   184.35,
+   254.35
+  ],
+  [
+   "Causeway bend",
+   254.35,
+   395.73
+  ],
+  [
+   "Causeway",
+   395.73,
+   656.08
+  ],
+  [
+   "Causeway exit",
+   656.08,
+   797.45
+  ],
+  [
+   "T2 Saltbowl",
+   797.45,
+   1315.81
+  ],
+  [
+   "Island run",
+   1315.81,
+   1485.81
+  ],
+  [
+   "T3 Kink",
+   1485.81,
+   1569.59
+  ],
+  [
+   "Pan Crest",
+   1569.59,
+   1909.59
+  ],
+  [
+   "T4 Brine S",
+   1909.59,
+   1966.56
+  ],
+  [
+   "Brine S link",
+   1966.56,
+   1984.56
+  ],
+  [
+   "T5 Brine S",
+   1984.56,
+   2041.53
+  ],
+  [
+   "Hook approach",
+   2041.53,
+   2166.53
+  ],
+  [
+   "T6 Brine Hook",
+   2166.53,
+   2214.59
+  ],
+  [
+   "Works run",
+   2214.59,
+   2389.59
+  ],
+  [
+   "T7 Pipeline",
+   2389.59,
+   2432.88
+  ]
+ ],
+ "bridge": [
+  374.52,
+  677.29
+ ],
+ "line_offset_m": 168.06
+}

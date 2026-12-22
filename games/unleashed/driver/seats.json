@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "note": "Where the driver sits in each car look (driver/driver.gd), in look space: metres, nose -Z, ground y = 0, the car 4.2 m long; the driver on the left (-X). hip: the hip point. size: the figure's scale. recline: extra lean back in degrees (the figure is modelled at 23 degrees). wheel: the steering wheel moved by this much (the hands follow). seat: true draws the stand in bucket seat (cars whose cabin has none). driver: false for a car with no cabin. Fit a new car with driver/FITTING.md.",
+ "cars": {
+  "blade_gt": {"hip": [-0.33, 0.47, 0.17], "size": 0.92, "recline": 0, "wheel": [0, 0, 0], "seat": false},
+  "gen_coupe": {"hip": [-0.32, 0.46, 0.24], "size": 0.92, "recline": 0, "wheel": [0, 0, 0], "seat": false},
+  "gen_wedge": {"hip": [-0.32, 0.34, -0.28], "size": 0.92, "recline": 8, "wheel": [0, 0, 0], "seat": false},
+  "gen_rosso": {"hip": [-0.32, 0.34, -0.12], "size": 0.94, "recline": 12, "wheel": [0, 0, 0], "seat": false},
+  "gen_volt": {"hip": [-0.31, 0.4, -0.26], "size": 0.9, "recline": 4, "wheel": [0, 0, 0], "seat": false},
+  "bruiser": {"hip": [-0.29, 0.52, 0.49], "size": 0.9, "recline": 0, "wheel": [0, -0.02, -0.06], "seat": false},
+  "pip": {"hip": [-0.27, 0.39, 0.3], "size": 0.9, "recline": 0, "wheel": [0, -0.02, -0.06], "seat": false},
+  "skiff": {"hip": [-0.29, 0.72, 0.09], "size": 0.8, "recline": 32, "wheel": [0, 0, 0], "seat": false},
+  "blade": {"hip": [-0.3, 0.42, 0.14], "size": 0.8, "recline": 28, "wheel": [0, 0, -0.05], "seat": false},
+  "sf_wraith": {"hip": [-0.45, 0.22, -0.2], "size": 0.9, "recline": 16, "wheel": [0, 0, 0], "seat": false},
+  "sf_zenith": {"hip": [0, 0.9, -0.1], "size": 0.86, "recline": 24, "wheel": [0, 0, 0], "seat": false},
+  "sf_ridge": {"hip": [-0.48, 0.47, -0.29], "size": 0.88, "recline": 0, "wheel": [0, 0, 0], "seat": false},
+  "sf_halo": {"hip": [0, 0.76, -0.1], "size": 0.86, "recline": 24, "wheel": [0, 0, 0], "seat": false},
+  "sf_rook": {"hip": [-0.36, 0.56, -0.23], "size": 0.8, "recline": 16, "wheel": [0, 0, 0], "seat": false},
+  "sf_cinder": {"hip": [-0.32, 0.39, -0.35], "size": 0.9, "recline": 8, "wheel": [0, 0, 0], "seat": true},
+  "sf_vapor": {"hip": [-0.51, 0.19, -0.16], "size": 0.84, "recline": 20, "wheel": [0, 0, 0], "seat": false},
+  "sf_mantis": {"hip": [0, 0.76, -0.2], "size": 0.86, "recline": 32, "wheel": [0, 0, 0], "seat": false}
+ }
+}

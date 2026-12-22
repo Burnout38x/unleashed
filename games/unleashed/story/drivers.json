@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "levels": [
+  "common",
+  "rare",
+  "epic",
+  "legendary",
+  "odyssey"
+ ],
+ "chief": {
+  "id": "chief",
+  "name": "Odile",
+  "role": "Crew chief",
+  "voice": "Plain, practical, dry. Gives one instruction at a time. Rarely praises."
+ },
+ "drivers": [
+  {
+   "id": "vex",
+   "name": "Vex",
+   "style": "Rammer",
+   "ai_style": "rammer",
+   "cars": {
+    "common": "bruiser",
+    "rare": "rook",
+    "epic": "cinder",
+    "legendary": "tempest",
+    "odyssey": "meridian"
+   },
+   "home": "saltline",
+   "voice": "Blunt and physical. Short threats, never a joke. Respects a hard hit."
+  },
+  {
+   "id": "sable",
+   "name": "Sable",
+   "style": "Blocker",
+   "ai_style": "blocker",
+   "cars": {
+    "common": "blade",
+    "rare": "arc",
+    "epic": "wraith",
+    "legendary": "tempest",
+    "odyssey": "meridian"
+   },
+   "home": "mirefield",
+   "voice": "Calm, sparing, certain. Speaks of doors and lines. Has nothing to prove."
+  },
+  {
+   "id": "kite",
+   "name": "Kite",
+   "style": "Slipstreamer",
+   "ai_style": "slipstreamer",
+   "cars": {
+    "common": "pip",
+    "rare": "vapor",
+    "epic": "lumen",
+    "legendary": "tempest",
+    "odyssey": "zenith"
+   },
+   "home": "spire_heights",
+   "voice": "Easy and teasing. Talks about air, tows and being right behind you."
+  },
+  {
+   "id": "marrow",
+   "name": "Marrow",
+   "style": "Gadget user",
+   "ai_style": "gadget_user",
+   "cars": {
+    "common": "pip",
+    "rare": "skiff",
+    "epic": "mantis",
+    "legendary": "halo",
+    "odyssey": "zenith"
+   },
+   "home": "kiln",
+   "voice": "Precise planner. Talks about tools, notes and tests. Dry, a little smug."
+  },
+  {
+   "id": "tallis",
+   "name": "Tallis",
+   "style": "Drifter",
+   "ai_style": "drifter",
+   "cars": {
+    "common": "blade",
+    "rare": "arc",
+    "epic": "lumen",
+    "legendary": "tempest",
+    "odyssey": "meridian"
+   },
+   "home": "saltline",
+   "voice": "Judges style as much as speed. Lines, angles, commitment."
+  },
+  {
+   "id": "dune",
+   "name": "Dune",
+   "style": "Dirt specialist",
+   "ai_style": "dirt",
+   "cars": {
+    "common": "ridge",
+    "rare": "skiff",
+    "epic": "mantis",
+    "legendary": "halo",
+    "odyssey": "zenith"
+   },
+   "home": "terrace",
+   "voice": "Unhurried, few words. The mountain and the rough ground do the talking."
+  },
+  {
+   "id": "wren",
+   "name": "Wren",
+   "style": "Dodger",
+   "ai_style": "dodger",
+   "cars": {
+    "common": "pip",
+    "rare": "skiff",
+    "epic": "mantis",
+    "legendary": "halo",
+    "odyssey": "zenith"
+   },
+   "home": "saltline",
+   "voice": "Quick and light. Teases, never stays put, takes every gap."
+  },
+  {
+   "id": "brask",
+   "name": "Brask",
+   "style": "Rammer",
+   "ai_style": "rammer",
+   "cars": {
+    "common": "bruiser",
+    "rare": "rook",
+    "epic": "cinder",
+    "legendary": "tempest",
+    "odyssey": "meridian"
+   },
+   "home": "vault_line",
+   "voice": "Heavier than Vex. Deadpan, patient, talks about pushing."
+  },
+  {
+   "id": "ilse",
+   "name": "Ilse",
+   "style": "Clean racer",
+   "ai_style": "clean",
+   "cars": {
+    "common": "blade",
+    "rare": "arc",
+    "epic": "wraith",
+    "legendary": "tempest",
+    "odyssey": "meridian"
+   },
+   "home": "terrace",
+   "voice": "Formal and exact. Clean racing, no contact, fair to a fault."
+  },
+  {
+   "id": "corvo",
+   "name": "Corvo",
+   "style": "Late braker",
+   "ai_style": "late_braker",
+   "cars": {
+    "common": "blade",
+    "rare": "vapor",
+    "epic": "wraith",
+    "legendary": "tempest",
+    "odyssey": "meridian"
+   },
+   "home": "vault_line",
+   "voice": "Nerve and swagger. Everything is about who brakes last."
+  }
+ ]
+}

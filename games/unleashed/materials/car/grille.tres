@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "grille"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.035, 0.036, 0.04, 1)
+shader_parameter/roughness = 0.38
+shader_parameter/metallic = 0.7
+shader_parameter/specular = 0.5
+shader_parameter/pattern = 5
+shader_parameter/pattern_scale = 2500.0
+shader_parameter/pattern_strength = 0.1
+shader_parameter/pattern_roughness = 0.1
+shader_parameter/env_fallback_desktop = 0.2

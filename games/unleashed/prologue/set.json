@@ -1,0 +1,191 @@
+{
+ "_about": "World colours (linear RGB) of the garage set and its two lights, read by prologue/garage_set.gd. Not interface colours: those come from style/tokens.gd.",
+ "palette": {
+  "floor": [
+   0.075,
+   0.078,
+   0.085
+  ],
+  "bay_paint": [
+   0.55,
+   0.5,
+   0.36
+  ],
+  "drain": [
+   0.03,
+   0.03,
+   0.035
+  ],
+  "wall": [
+   0.13,
+   0.135,
+   0.15
+  ],
+  "roof": [
+   0.06,
+   0.062,
+   0.07
+  ],
+  "door_roll": [
+   0.22,
+   0.23,
+   0.25
+  ],
+  "steel": [
+   0.2,
+   0.21,
+   0.23
+  ],
+  "cabinet": [
+   0.32,
+   0.08,
+   0.06
+  ],
+  "tool_screen": [
+   0.12,
+   0.55,
+   0.5
+  ],
+  "strip": [
+   0.86,
+   0.92,
+   1.0
+  ],
+  "work_lamp": [
+   1.0,
+   0.78,
+   0.5
+  ],
+  "work_lamp_light": [
+   1.0,
+   0.78,
+   0.52
+  ],
+  "stand_deck": [
+   0.16,
+   0.165,
+   0.18
+  ],
+  "wall_wash": [
+   1.0,
+   0.9,
+   0.8
+  ],
+  "road": [
+   0.05,
+   0.05,
+   0.055
+  ],
+  "kerb": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "facade": [
+   0.09,
+   0.09,
+   0.1
+  ],
+  "window_warm": [
+   1.0,
+   0.7,
+   0.4
+  ],
+  "window_cold": [
+   0.55,
+   0.7,
+   0.95
+  ],
+  "window_dark": [
+   0.03,
+   0.035,
+   0.045
+  ],
+  "floor_line": [
+   0.16,
+   0.16,
+   0.17
+  ],
+  "shop_front": [
+   0.95,
+   0.55,
+   0.3
+  ],
+  "street_lamp": [
+   1.0,
+   0.62,
+   0.32
+  ],
+  "lamp_post": [
+   0.15,
+   0.15,
+   0.16
+  ],
+  "headlamp": [
+   1.0,
+   0.95,
+   0.85
+  ],
+  "rim": [
+   0.6,
+   0.75,
+   1.0
+  ]
+ },
+ "lights": {
+  "night": {
+   "ambient": [
+    0.1,
+    0.11,
+    0.14
+   ],
+   "ambient_energy": 0.5,
+   "strip": 1.0,
+   "door": [
+    1.0,
+    0.62,
+    0.32
+   ],
+   "door_energy": 2.6,
+   "fog": [
+    0.05,
+    0.055,
+    0.07
+   ],
+   "fog_density": 0.012,
+   "sky": [
+    0.02,
+    0.022,
+    0.035
+   ],
+   "exposure": 1.0
+  },
+  "dawn": {
+   "ambient": [
+    0.16,
+    0.19,
+    0.25
+   ],
+   "ambient_energy": 0.7,
+   "strip": 0.25,
+   "door": [
+    0.55,
+    0.68,
+    0.95
+   ],
+   "door_energy": 3.2,
+   "fog": [
+    0.2,
+    0.24,
+    0.32
+   ],
+   "fog_density": 0.016,
+   "sky": [
+    0.32,
+    0.4,
+    0.56
+   ],
+   "exposure": 1.05
+  }
+ }
+}

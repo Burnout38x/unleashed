@@ -1,0 +1,824 @@
+{
+ "format": 1,
+ "note": "The invented marque set of Unleashed (Blade's third detail pass): six makers, each with an emblem and a wordmark in Barlow Condensed, a model mark for every roster car, and the race trim. Every name and mark is original; checked against the well known marques (see each emblem's 'depicts'). Atlas: R the mark's distance field (0.5 on the edge), G its backing panel. Cells: px [x, y, w, h] from the image's top left, uv [u0, v0, u1, v1] in Godot's UV (top left origin). Built by art_src/cars/badges/make_badges.py from marks.py.",
+ "atlas": {
+  "path": "res://games/unleashed/materials/car/badges.png",
+  "size": [
+   2048,
+   2304
+  ],
+  "cell": 256,
+  "cell_materials": "res://games/unleashed/materials/car/badge_cells/<cell>.tres: one material per cell for a car's badge spot slot (UV 0..1 over the spot), ink and backing set for the kind of mark",
+  "spread_px": 12.0,
+  "channels": {
+   "r": "mark",
+   "g": "panel"
+  },
+  "fonts": [
+   "res://games/unleashed/style/fonts/BarlowCondensed-Bold.ttf",
+   "res://games/unleashed/style/fonts/BarlowCondensed-SemiBold.ttf"
+  ]
+ },
+ "makers": [
+  {
+   "id": "kelvane",
+   "name": "KELVANE",
+   "cars": [
+    "blade",
+    "lumen",
+    "meridian"
+   ],
+   "character": "grand touring coupes built round a light blade; Blade's maker, the brand known for the full width nose blade",
+   "depicts": "two stacked bars leaning forward, the upper one long, the lower one short: the nose blade and its reflection on the road. Kept away from stripes in threes and from any wing or arrow shape.",
+   "inlay": "#0B0D11",
+   "emblem": "emblem_kelvane",
+   "wordmark": "word_kelvane"
+  },
+  {
+   "id": "stavek",
+   "name": "STAVEK",
+   "cars": [
+    "bruiser",
+    "rook",
+    "cinder"
+   ],
+   "character": "armoured heavy machines: rammers, shuttles and tanks",
+   "depicts": "a square armour plate with chamfered corners and three rivets across its middle. Kept away from shields, crests and diamonds: plain square, no outline frame round a letter.",
+   "inlay": "#2A2D33",
+   "emblem": "emblem_stavek",
+   "wordmark": "word_stavek"
+  },
+  {
+   "id": "nimway",
+   "name": "NIMWAY",
+   "cars": [
+    "pip",
+    "ridge"
+   ],
+   "character": "small, light and practical: city two seaters and the all terrain wedge",
+   "depicts": "a short, square backed wedge with a dot riding low ahead of it: a small car and its headlight. Kept away from circles round symbols, from arrows in a ring and from a play triangle (the wedge has a flat back and a sloped roof).",
+   "inlay": "#1FE0CF",
+   "emblem": "emblem_nimway",
+   "wordmark": "word_nimway"
+  },
+  {
+   "id": "tarne",
+   "name": "TARNE",
+   "cars": [
+    "vapor",
+    "arc",
+    "wraith",
+    "tempest"
+   ],
+   "character": "speed and track: long darts, open cockpits, late braking hypercars",
+   "depicts": "a long needle split along its length by one slit, pointing forward: speed. Kept away from tridents and swords: one point, no cross guard.",
+   "inlay": "#FF6B1A",
+   "emblem": "emblem_tarne",
+   "wordmark": "word_tarne"
+  },
+  {
+   "id": "skard",
+   "name": "SKARD",
+   "cars": [
+    "skiff",
+    "mantis"
+   ],
+   "character": "hover cars for the road: the entry hover and the agile pad arm hover",
+   "depicts": "a flat bar over three shorter lines that shrink downward: a hull lifting off its pads. Kept away from wings: nothing spreads or curves, all lines are straight and level.",
+   "inlay": "#F4F2ED",
+   "emblem": "emblem_skard",
+   "wordmark": "word_skard"
+  },
+  {
+   "id": "orrel",
+   "name": "ORREL",
+   "cars": [
+    "halo",
+    "zenith"
+   ],
+   "character": "high hover: the flying ring tail and the drafting fin",
+   "depicts": "two thin fins of unequal height leaning back from a flat hull bar: hover fins over a glass hull. Kept away from sails, flames and letters: straight parallel blades, no triangle.",
+   "inlay": "#1FE0CF",
+   "emblem": "emblem_orrel",
+   "wordmark": "word_orrel"
+  }
+ ],
+ "cars": {
+  "blade": {
+   "maker": "kelvane",
+   "model_mark": "model_blade",
+   "model_name": "BLADE",
+   "emblem": "emblem_kelvane",
+   "wordmark": "word_kelvane"
+  },
+  "pip": {
+   "maker": "nimway",
+   "model_mark": "model_pip",
+   "model_name": "PIP",
+   "emblem": "emblem_nimway",
+   "wordmark": "word_nimway"
+  },
+  "bruiser": {
+   "maker": "stavek",
+   "model_mark": "model_bruiser",
+   "model_name": "BRUISER",
+   "emblem": "emblem_stavek",
+   "wordmark": "word_stavek"
+  },
+  "ridge": {
+   "maker": "nimway",
+   "model_mark": "model_ridge",
+   "model_name": "RIDGE",
+   "emblem": "emblem_nimway",
+   "wordmark": "word_nimway"
+  },
+  "vapor": {
+   "maker": "tarne",
+   "model_mark": "model_vapor",
+   "model_name": "VAPOR",
+   "emblem": "emblem_tarne",
+   "wordmark": "word_tarne"
+  },
+  "arc": {
+   "maker": "tarne",
+   "model_mark": "model_arc",
+   "model_name": "ARC",
+   "emblem": "emblem_tarne",
+   "wordmark": "word_tarne"
+  },
+  "skiff": {
+   "maker": "skard",
+   "model_mark": "model_skiff",
+   "model_name": "SKIFF",
+   "emblem": "emblem_skard",
+   "wordmark": "word_skard"
+  },
+  "rook": {
+   "maker": "stavek",
+   "model_mark": "model_rook",
+   "model_name": "ROOK",
+   "emblem": "emblem_stavek",
+   "wordmark": "word_stavek"
+  },
+  "lumen": {
+   "maker": "kelvane",
+   "model_mark": "model_lumen",
+   "model_name": "LUMEN",
+   "emblem": "emblem_kelvane",
+   "wordmark": "word_kelvane"
+  },
+  "mantis": {
+   "maker": "skard",
+   "model_mark": "model_mantis",
+   "model_name": "MANTIS",
+   "emblem": "emblem_skard",
+   "wordmark": "word_skard"
+  },
+  "wraith": {
+   "maker": "tarne",
+   "model_mark": "model_wraith",
+   "model_name": "WRAITH",
+   "emblem": "emblem_tarne",
+   "wordmark": "word_tarne"
+  },
+  "cinder": {
+   "maker": "stavek",
+   "model_mark": "model_cinder",
+   "model_name": "CINDER",
+   "emblem": "emblem_stavek",
+   "wordmark": "word_stavek"
+  },
+  "tempest": {
+   "maker": "tarne",
+   "model_mark": "model_tempest",
+   "model_name": "TEMPEST",
+   "emblem": "emblem_tarne",
+   "wordmark": "word_tarne"
+  },
+  "halo": {
+   "maker": "orrel",
+   "model_mark": "model_halo",
+   "model_name": "HALO",
+   "emblem": "emblem_orrel",
+   "wordmark": "word_orrel"
+  },
+  "meridian": {
+   "maker": "kelvane",
+   "model_mark": "model_meridian",
+   "model_name": "MERIDIAN",
+   "emblem": "emblem_kelvane",
+   "wordmark": "word_kelvane"
+  },
+  "zenith": {
+   "maker": "orrel",
+   "model_mark": "model_zenith",
+   "model_name": "ZENITH",
+   "emblem": "emblem_orrel",
+   "wordmark": "word_orrel"
+  }
+ },
+ "trim": {
+  "note": "Race trim (decal layer): a number panel and three sponsor plates using the game's trackside brands; look data says where. Off for the showroom (garage role), on for race cars.",
+  "number": {
+   "cell": "number",
+   "text": "07"
+  },
+  "sponsors": [
+   {
+    "id": "tidecrest",
+    "cell": "sponsor_tidecrest",
+    "text": "TIDECREST ENERGY"
+   },
+   {
+    "id": "pellum",
+    "cell": "sponsor_pellum",
+    "text": "PELLUM MOTOR OIL"
+   },
+   {
+    "id": "quillon",
+    "cell": "sponsor_quillon",
+    "text": "QUILLON TYRES"
+   }
+  ],
+  "plate": {
+   "cell": "plate",
+   "text": "UNL 0001"
+  },
+  "tyre": {
+   "cell": "tyre_brand",
+   "text": "QUILLON ARCLINE  245/35 R19"
+  }
+ },
+ "cells": {
+  "emblem_kelvane": {
+   "px": [
+    0,
+    0,
+    256,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.0,
+    0.125,
+    0.111111
+   ],
+   "material": "badge_cells/emblem_kelvane.tres"
+  },
+  "emblem_stavek": {
+   "px": [
+    256,
+    0,
+    256,
+    256
+   ],
+   "uv": [
+    0.125,
+    0.0,
+    0.25,
+    0.111111
+   ],
+   "material": "badge_cells/emblem_stavek.tres"
+  },
+  "emblem_nimway": {
+   "px": [
+    512,
+    0,
+    256,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.0,
+    0.375,
+    0.111111
+   ],
+   "material": "badge_cells/emblem_nimway.tres"
+  },
+  "emblem_tarne": {
+   "px": [
+    768,
+    0,
+    256,
+    256
+   ],
+   "uv": [
+    0.375,
+    0.0,
+    0.5,
+    0.111111
+   ],
+   "material": "badge_cells/emblem_tarne.tres"
+  },
+  "emblem_skard": {
+   "px": [
+    1024,
+    0,
+    256,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.0,
+    0.625,
+    0.111111
+   ],
+   "material": "badge_cells/emblem_skard.tres"
+  },
+  "emblem_orrel": {
+   "px": [
+    1280,
+    0,
+    256,
+    256
+   ],
+   "uv": [
+    0.625,
+    0.0,
+    0.75,
+    0.111111
+   ],
+   "material": "badge_cells/emblem_orrel.tres"
+  },
+  "word_kelvane": {
+   "px": [
+    1536,
+    0,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.0,
+    1.0,
+    0.111111
+   ],
+   "material": "badge_cells/word_kelvane.tres"
+  },
+  "word_stavek": {
+   "px": [
+    0,
+    256,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.111111,
+    0.25,
+    0.222222
+   ],
+   "material": "badge_cells/word_stavek.tres"
+  },
+  "word_nimway": {
+   "px": [
+    512,
+    256,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.111111,
+    0.5,
+    0.222222
+   ],
+   "material": "badge_cells/word_nimway.tres"
+  },
+  "word_tarne": {
+   "px": [
+    1024,
+    256,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.111111,
+    0.75,
+    0.222222
+   ],
+   "material": "badge_cells/word_tarne.tres"
+  },
+  "word_skard": {
+   "px": [
+    1536,
+    256,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.111111,
+    1.0,
+    0.222222
+   ],
+   "material": "badge_cells/word_skard.tres"
+  },
+  "word_orrel": {
+   "px": [
+    0,
+    512,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.222222,
+    0.25,
+    0.333333
+   ],
+   "material": "badge_cells/word_orrel.tres"
+  },
+  "model_blade": {
+   "px": [
+    512,
+    512,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.222222,
+    0.5,
+    0.333333
+   ],
+   "material": "badge_cells/model_blade.tres"
+  },
+  "model_pip": {
+   "px": [
+    1024,
+    512,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.222222,
+    0.75,
+    0.333333
+   ],
+   "material": "badge_cells/model_pip.tres"
+  },
+  "model_bruiser": {
+   "px": [
+    1536,
+    512,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.222222,
+    1.0,
+    0.333333
+   ],
+   "material": "badge_cells/model_bruiser.tres"
+  },
+  "model_ridge": {
+   "px": [
+    0,
+    768,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.333333,
+    0.25,
+    0.444444
+   ],
+   "material": "badge_cells/model_ridge.tres"
+  },
+  "model_vapor": {
+   "px": [
+    512,
+    768,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.333333,
+    0.5,
+    0.444444
+   ],
+   "material": "badge_cells/model_vapor.tres"
+  },
+  "model_arc": {
+   "px": [
+    1024,
+    768,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.333333,
+    0.75,
+    0.444444
+   ],
+   "material": "badge_cells/model_arc.tres"
+  },
+  "model_skiff": {
+   "px": [
+    1536,
+    768,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.333333,
+    1.0,
+    0.444444
+   ],
+   "material": "badge_cells/model_skiff.tres"
+  },
+  "model_rook": {
+   "px": [
+    0,
+    1024,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.444444,
+    0.25,
+    0.555556
+   ],
+   "material": "badge_cells/model_rook.tres"
+  },
+  "model_lumen": {
+   "px": [
+    512,
+    1024,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.444444,
+    0.5,
+    0.555556
+   ],
+   "material": "badge_cells/model_lumen.tres"
+  },
+  "model_mantis": {
+   "px": [
+    1024,
+    1024,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.444444,
+    0.75,
+    0.555556
+   ],
+   "material": "badge_cells/model_mantis.tres"
+  },
+  "model_wraith": {
+   "px": [
+    1536,
+    1024,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.444444,
+    1.0,
+    0.555556
+   ],
+   "material": "badge_cells/model_wraith.tres"
+  },
+  "model_cinder": {
+   "px": [
+    0,
+    1280,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.555556,
+    0.25,
+    0.666667
+   ],
+   "material": "badge_cells/model_cinder.tres"
+  },
+  "model_tempest": {
+   "px": [
+    512,
+    1280,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.555556,
+    0.5,
+    0.666667
+   ],
+   "material": "badge_cells/model_tempest.tres"
+  },
+  "model_halo": {
+   "px": [
+    1024,
+    1280,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.555556,
+    0.75,
+    0.666667
+   ],
+   "material": "badge_cells/model_halo.tres"
+  },
+  "model_meridian": {
+   "px": [
+    1536,
+    1280,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.555556,
+    1.0,
+    0.666667
+   ],
+   "material": "badge_cells/model_meridian.tres"
+  },
+  "model_zenith": {
+   "px": [
+    0,
+    1536,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.666667,
+    0.25,
+    0.777778
+   ],
+   "material": "badge_cells/model_zenith.tres"
+  },
+  "plate": {
+   "px": [
+    512,
+    1536,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.666667,
+    0.5,
+    0.777778
+   ],
+   "material": "badge_cells/plate.tres"
+  },
+  "plate_pip": {
+   "px": [
+    1024,
+    1536,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.666667,
+    0.75,
+    0.777778
+   ],
+   "material": "badge_cells/plate_pip.tres"
+  },
+  "plate_bruiser": {
+   "px": [
+    1536,
+    1536,
+    512,
+    256
+   ],
+   "uv": [
+    0.75,
+    0.666667,
+    1.0,
+    0.777778
+   ],
+   "material": "badge_cells/plate_bruiser.tres"
+  },
+  "plate_skiff": {
+   "px": [
+    0,
+    1792,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.777778,
+    0.25,
+    0.888889
+   ],
+   "material": "badge_cells/plate_skiff.tres"
+  },
+  "number": {
+   "px": [
+    512,
+    1792,
+    256,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.777778,
+    0.375,
+    0.888889
+   ],
+   "material": "badge_cells/number.tres"
+  },
+  "sponsor_tidecrest": {
+   "px": [
+    768,
+    1792,
+    512,
+    256
+   ],
+   "uv": [
+    0.375,
+    0.777778,
+    0.625,
+    0.888889
+   ],
+   "material": "badge_cells/sponsor_tidecrest.tres"
+  },
+  "sponsor_pellum": {
+   "px": [
+    1280,
+    1792,
+    512,
+    256
+   ],
+   "uv": [
+    0.625,
+    0.777778,
+    0.875,
+    0.888889
+   ],
+   "material": "badge_cells/sponsor_pellum.tres"
+  },
+  "sponsor_quillon": {
+   "px": [
+    0,
+    2048,
+    512,
+    256
+   ],
+   "uv": [
+    0.0,
+    0.888889,
+    0.25,
+    1.0
+   ],
+   "material": "badge_cells/sponsor_quillon.tres"
+  },
+  "etch_kelvane": {
+   "px": [
+    512,
+    2048,
+    512,
+    256
+   ],
+   "uv": [
+    0.25,
+    0.888889,
+    0.5,
+    1.0
+   ],
+   "material": "badge_cells/etch_kelvane.tres"
+  },
+  "tyre_brand": {
+   "px": [
+    1024,
+    2048,
+    512,
+    256
+   ],
+   "uv": [
+    0.5,
+    0.888889,
+    0.75,
+    1.0
+   ],
+   "material": "badge_cells/tyre_brand.tres"
+  }
+ }
+}

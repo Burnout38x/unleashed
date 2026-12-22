@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "stitch"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.55, 0.30, 0.16, 1)
+shader_parameter/roughness = 0.8
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.3
+shader_parameter/env_amount = 0.0

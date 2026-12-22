@@ -1,0 +1,406 @@
+{
+ "format": 1,
+ "note": "Look data for sf_zenith: a ready made model (see source) made game ready by art_src/cars/sketchfab/tools/sf_make.sh. Stats live in roster/cars.json. Read by cars/car_look.gd.",
+ "id": "sf_zenith",
+ "lods": [
+  "res://games/unleashed/models/sf_zenith/sf_zenith_lod0.glb",
+  "res://games/unleashed/models/sf_zenith/sf_zenith_lod1.glb",
+  "res://games/unleashed/models/sf_zenith/sf_zenith_lod2.glb",
+  "res://games/unleashed/models/sf_zenith/sf_zenith_lod3.glb"
+ ],
+ "lod_triangles": [
+  79493,
+  29797,
+  14892,
+  4569
+ ],
+ "top_models": {
+  "race_250k": "res://games/unleashed/models/sf_zenith/sf_zenith_250k.glb"
+ },
+ "top_triangles": {
+  "race_250k": 216871
+ },
+ "detail_note": "Detail steps: -2 race_250k, 0..3 the lods (no 150 k or 400 k model: those steps fall back). The camera car uses LOD0 from High up and the 250 k model at Apex; the garage car the 250 k model at Apex.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/sf_zenith/sf_zenith_ao_2048.png",
+  "phone": "res://games/unleashed/models/sf_zenith/sf_zenith_ao_512.png",
+  "top": "res://games/unleashed/models/sf_zenith/sf_zenith_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/sf_zenith/sf_zenith_normal_2048.png",
+  "phone": "res://games/unleashed/models/sf_zenith/sf_zenith_normal_512.png",
+  "top": "res://games/unleashed/models/sf_zenith/sf_zenith_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/sf_zenith/sf_zenith_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/sf_zenith/sf_zenith_rough_metal_512.png",
+  "top": "res://games/unleashed/models/sf_zenith/sf_zenith_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#dfe3e6",
+ "paints": [
+  "#1c3f7a",
+  "#dfe3e6",
+  "#2b2f36",
+  "#7d8a91",
+  "#8c1d24",
+  "#c46a1c"
+ ],
+ "length_m": 4.2,
+ "model_length": 4.2,
+ "model_dimensions": [
+  2.08,
+  0.981,
+  4.2
+ ],
+ "model_wheel_radius": 0.0,
+ "model_wheels": {},
+ "model_wheel_note": "No wheels: a hover car. Each pad node's origin is the centre of its pad face, on the car code's mounts (half_track_width 0.82, half_wheelbase 1.35) at the pads' rest height (0.545 m above the ground); the hull floats just above.",
+ "model_light_mount": [
+  0.0,
+  1.02,
+  2.05
+ ],
+ "lights": {
+  "nose": "white light seam across the nose lip (blade_light) over two head lamp units (lights_on behind a clear lens)",
+  "tail": "ember strip across each tail fork end (tail_light) with brake lamp units below (brake behind a red lens)",
+  "pads": "white lip ring round each open ring pad (rim_light)",
+  "lift": "teal glow from each pad's emitter face, inner wall and hub (hover_glow)"
+ },
+ "nodes": {
+  "body": "body",
+  "cabin": "cabin",
+  "wheels": [],
+  "pads": [
+   "pad_fl",
+   "pad_fr",
+   "pad_rl",
+   "pad_rr"
+  ]
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "rim_light",
+  "satin",
+  "gloss_black",
+  "metal",
+  "interior",
+  "leather",
+  "grille",
+  "lens",
+  "lamp_lens",
+  "tail_lens",
+  "lamp_bowl",
+  "reflector",
+  "hover_glow",
+  "lights_on",
+  "brake",
+  "reverse",
+  "indicator",
+  "badge_emblem",
+  "badge_wordmark",
+  "badge_model",
+  "badge_cap",
+  "badge_plate"
+ ],
+ "slot_files": {
+  "glass": "glass.tres",
+  "blade_light": "lamp_blade.tres",
+  "tail_light": "lamp_tail.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "interior": "interior.tres",
+  "leather": "../../models/sf_zenith/sf_zenith_lower.tres",
+  "grille": "grille.tres",
+  "lens": "lens.tres",
+  "lamp_lens": "lamp_lens.tres",
+  "tail_lens": "tail_lens.tres",
+  "lamp_bowl": "lamp_bowl.tres",
+  "reflector": "reflector.tres",
+  "hover_glow": "hover_glow.tres",
+  "rim_light": "rim_light.tres",
+  "wheel_cover": "wheel_cover.tres",
+  "lights_on": "lights_on.tres",
+  "brake": "brake.tres",
+  "reverse": "reverse.tres",
+  "indicator": "indicator.tres"
+ },
+ "light_states": {
+  "note": "Light states (cars/car_look.gd set_lights): the nose bar and tail strip are lamp shader materials ('lit'); the head and tail elements are standard materials ('energy' at level 1).",
+  "blade_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "tail_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 0.9
+  },
+  "lights_on": {
+   "energy": 5.0,
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "brake": {
+   "energy": 2.0,
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 2.5
+  },
+  "reverse": {
+   "energy": 5.0,
+   "off": 0.0,
+   "reverse": 1.0
+  },
+  "indicator": {
+   "energy": 6.0,
+   "off": 0.0,
+   "indicator_left": 1.0,
+   "indicator_right": 1.0
+  }
+ },
+ "badges": {
+  "note": "Badge spots: each its own material slot whose faces carry UV 0..1 over the spot, lifted 3 mm off the skin. Every logo and plate of the source was left out; these are the game's own invented marks.",
+  "emblem": {
+   "slot": "badge_emblem",
+   "mesh": "body",
+   "where": "nose centre above the light bar, and the tail deck where the generated crest was",
+   "cell": "emblem_orrel",
+   "material": "badge_cells/emblem_orrel.tres",
+   "spot": {
+    "aspect": 1.0,
+    "flip_u": false
+   }
+  },
+  "wordmark": {
+   "slot": "badge_wordmark",
+   "mesh": "body",
+   "where": "tail centre where the generated crest was",
+   "cell": "word_orrel",
+   "material": "badge_cells/word_orrel.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "model_name": {
+   "slot": "badge_model",
+   "mesh": "body",
+   "where": "tail, right of the wordmark",
+   "cell": "model_zenith",
+   "material": "badge_cells/model_zenith.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "wheel_caps": {
+   "slot": "badge_cap",
+   "mesh": "wheel_fl, wheel_fr, wheel_rl, wheel_rr (centre cap, LOD0 to LOD2 and the 250 k model)",
+   "where": "flat disc",
+   "cell": "emblem_orrel",
+   "material": "badge_cells/emblem_orrel.tres"
+  },
+  "plate": {
+   "slot": "badge_plate",
+   "mesh": "body",
+   "where": "low on the tail (left blank: no lettering)",
+   "cell": "plate",
+   "material": "badge_cells/plate.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "atlas": "res://games/unleashed/materials/car/badges.png",
+  "atlas_data": "res://games/unleashed/cars/badges.json",
+  "cells": {
+   "badge_emblem": "emblem_orrel",
+   "badge_wordmark": "word_orrel",
+   "badge_model": "model_zenith",
+   "badge_cap": "emblem_orrel",
+   "badge_plate": "plate"
+  },
+  "maker": "orrel"
+ },
+ "removed_marks": [
+  {
+   "centre": [
+    0.53,
+    0.049,
+    1.156
+   ],
+   "uv": [
+    0.6940901646296183,
+    0.41719976755777993,
+    0.6954901646296183,
+    0.4185997675577799
+   ]
+  },
+  {
+   "centre": [
+    -0.003,
+    1.064,
+    1.278
+   ],
+   "uv": [
+    0.26975202255249026,
+    0.30365834328333535,
+    0.2711520225524902,
+    0.3050583432833353
+   ]
+  },
+  {
+   "centre": [
+    0.0,
+    0.923,
+    1.181
+   ],
+   "uv": [
+    0.78475210758845,
+    0.7695503105004629,
+    0.7861521075884501,
+    0.7709503105004629
+   ]
+  },
+  {
+   "centre": [
+    0.295,
+    0.017,
+    1.371
+   ],
+   "uv": [
+    0.026548573179046315,
+    0.2824999858220419,
+    0.027948573179046313,
+    0.28389998582204184
+   ]
+  },
+  {
+   "centre": [
+    -0.446,
+    1.841,
+    1.32
+   ],
+   "uv": [
+    0.5857235560099283,
+    0.15368002347946166,
+    0.5871235560099284,
+    0.15508002347946168
+   ]
+  },
+  {
+   "centre": [
+    0.051,
+    -2.039,
+    0.721
+   ],
+   "uv": [
+    0.29934313588142397,
+    0.40622247947057094,
+    0.30074313588142393,
+    0.4076224794705709
+   ]
+  }
+ ],
+ "removed_marks_note": "Where logos and plates of the source were left out: the maps are flat there.",
+ "pipeline": {
+  "source_triangles": 158528,
+  "wheels": "replaced by the game's modelled wheel in the recipe's spoke design",
+  "seconds": 64.1
+ },
+ "waviness": {
+  "note": "Reflection waviness of the hood and left flank as authored (before) and as shipped (after).",
+  "factor": 1.8,
+  "hood": {
+   "before": 1.819,
+   "after": 2.184,
+   "region": {
+    "min": [
+     -0.45,
+     -1.7999999046325683,
+     0.0
+    ],
+    "max": [
+     0.45,
+     -0.55,
+     9.0
+    ],
+    "normal_axis": 2,
+    "normal_min": 0.5
+   }
+  },
+  "flank": {
+   "before": 10.738,
+   "after": 11.302,
+   "region": {
+    "min": [
+     0.5,
+     -0.8500001430511475,
+     0.3
+    ],
+    "max": [
+     9.0,
+     0.8500000238418579,
+     1.05
+    ],
+    "normal_axis": 0,
+    "normal_min": 0.5
+   }
+  }
+ },
+ "drive_type": "hover",
+ "pad_face_height": 0.545,
+ "pad_mounts": [
+  0.82,
+  1.35
+ ],
+ "physics": {
+  "note": "Car space metres (the model scaled to 4.2 m): the wheel mounts on this model's axles and a body box as wide as its tyres' outer faces.",
+  "half_wheelbase": 1.35,
+  "half_track_width": 0.82,
+  "body_box": [
+   1.94,
+   0.55,
+   4.2
+  ]
+ },
+ "source": {
+  "title": "Synthracer 01",
+  "author": "radekstepan",
+  "url": "https://sketchfab.com/3d-models/synthracer-01-50465ea33d244560be15951785ea96fe",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Synthracer 01\" by radekstepan, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed for this game",
+  "downloaded": "2026-12-15"
+ }
+}

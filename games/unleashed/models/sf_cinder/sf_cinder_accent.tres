@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "sf_cinder_accent"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.722, 0.282, 0.102, 1)
+shader_parameter/roughness = 0.4
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.45
+shader_parameter/pattern = 3
+shader_parameter/pattern_scale = 1400.0
+shader_parameter/pattern_strength = 0.10
+shader_parameter/pattern_roughness = 0.06
+shader_parameter/dust_amount = 0.10
+shader_parameter/env_amount = 0.55

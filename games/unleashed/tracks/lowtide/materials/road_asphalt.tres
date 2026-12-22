@@ -1,0 +1,35 @@
+[gd_resource type="ShaderMaterial" load_steps=12 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/lowtide/shaders/road.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/asphalt_diff.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/asphalt_nor.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/asphalt_rough.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/road2_diff.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/road2_nor.jpg" id="6"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/road2_rough.jpg" id="7"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/setts_diff.jpg" id="8"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/setts_nor.jpg" id="9"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/macro.png" id="10"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/lowtide/textures/lightmap.png" id="11"]
+
+[resource]
+resource_name = "road_asphalt"
+shader = ExtResource("1")
+shader_parameter/detail_albedo = ExtResource("2")
+shader_parameter/detail_normal = ExtResource("3")
+shader_parameter/detail_rough = ExtResource("4")
+shader_parameter/scan2_albedo = ExtResource("5")
+shader_parameter/scan2_normal = ExtResource("6")
+shader_parameter/scan2_rough = ExtResource("7")
+shader_parameter/setts_albedo = ExtResource("8")
+shader_parameter/setts_normal = ExtResource("9")
+shader_parameter/macro = ExtResource("10")
+shader_parameter/lightmap = ExtResource("11")
+shader_parameter/lm_rect = Vector4(-330.000, 900.000, 1660.000, 1200.000)
+shader_parameter/lm_scale = 6.000
+shader_parameter/detail_scale = 0.24752
+shader_parameter/scan2_scale = 0.45455
+shader_parameter/setts_scale = 0.50000
+shader_parameter/lm_strength = 1.9
+shader_parameter/tunnel_strength = 3.2
+shader_parameter/road_phone_lift = 0.6

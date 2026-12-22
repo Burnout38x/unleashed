@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c3_m3",
+ "chapter": 3,
+ "order": 3,
+ "slot": "required",
+ "title": "Tallis's line",
+ "brief": [
+  "Tallis drifts the Saltline sweepers as if they were built for it.",
+  "Match Tallis: nine cells from drifting in one lap. Twelve impresses."
+ ],
+ "type": "drift_trial",
+ "params": {
+  "cells": 9,
+  "goal": 12
+ },
+ "place": "saltline",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "epic",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "tallis",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "cells",
+   "cells": 12
+  },
+  {
+   "kind": "clean_exits"
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m2"
+ ],
+ "unlocks": [
+  "c3_o1",
+  "c3_o2",
+  "c3_m4",
+  "c3_boss"
+ ],
+ "script": "res://games/unleashed/story/objectives/drift_trial_long.gd"
+}

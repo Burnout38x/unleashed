@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c3_m5",
+ "chapter": 3,
+ "order": 7,
+ "slot": "required",
+ "title": "Seat five",
+ "brief": [
+  "Kite holds the fifth seat. Three laps on Spire Heights, wheels only.",
+  "Don't tow Kite to the line. Lead early and break the draft."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "spire_heights",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "epic",
+ "drive_rule": "wheels",
+ "skills": "on",
+ "driver": "kite",
+ "field": [
+  "kite",
+  "tallis",
+  "marrow",
+  "dune",
+  "wren"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 2.0
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m4"
+ ],
+ "unlocks": [
+  "c3_boss"
+ ],
+ "seat": 5
+}

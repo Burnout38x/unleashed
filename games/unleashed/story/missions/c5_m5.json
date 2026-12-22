@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "c5_m5",
+ "chapter": 5,
+ "order": 7,
+ "slot": "required",
+ "title": "Nine seats",
+ "brief": [
+  "Everyone you beat for a seat gets one last race against you.",
+  "Three laps of Spire Heights, wheels only. Win and Sable has to answer."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "spire_heights",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "odyssey",
+ "drive_rule": "wheels",
+ "skills": "on",
+ "driver": "ilse",
+ "field": [
+  "corvo",
+  "ilse",
+  "brask",
+  "tallis",
+  "kite"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 3.0
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c5_m4"
+ ],
+ "unlocks": [
+  "c5_boss"
+ ]
+}

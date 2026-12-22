@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c3_m4",
+ "chapter": 3,
+ "order": 6,
+ "slot": "required",
+ "title": "Draft",
+ "brief": [
+  "Kite never leads. Today Kite has to, with you behind.",
+  "Take Kite down before the end. Kite will try to slip in behind you."
+ ],
+ "type": "chase",
+ "params": {
+  "target": "kite"
+ },
+ "place": "spire_heights",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "epic",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "kite",
+ "field": [
+  "kite",
+  "tallis",
+  "marrow"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within",
+   "share": 0.75
+  },
+  {
+   "kind": "unleash_takedown"
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m3"
+ ],
+ "unlocks": [
+  "c3_m5",
+  "c3_boss"
+ ]
+}

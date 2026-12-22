@@ -1,0 +1,105 @@
+{
+ "groups": [
+  {
+   "title": "Car models",
+   "rows": [
+    {
+     "text": "Wraith: \"Selva Hypercar concept by Max Hordin 2019\" by Max Hordin. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/selva-hypercar-concept-by-max-hordin-2019-e426a6e57b364b3fa6c29775c72cac05",
+     "look": "sf_wraith"
+    },
+    {
+     "text": "Ridge: \"Sci - Fi Buggy\" by TiyaMakes. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/sci-fi-buggy-085bd97876a64eacbc041299ac945e9c",
+     "look": "sf_ridge"
+    },
+    {
+     "text": "Rook: \"Predator LTA Military Vehicle\" by Vijaysarathi. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/predator-lta-military-vehicle-93e430f5279e4139ab82e6aa791f2157",
+     "look": "sf_rook"
+    },
+    {
+     "text": "Vapor: \"Fictional supercar - V12 Goblin\" by ollitei. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/fictional-supercar-v12-goblin-0a20e49ad5774d778567cb5c3f345786",
+     "look": "sf_vapor"
+    },
+    {
+     "text": "Cinder: \"Futuristic Muscle car (Launch Control Ready)\" by Jungle Jim. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/futuristic-muscle-car-launch-control-ready-47d7ffa796d84d1bbdebe9a007028e0e",
+     "look": "sf_cinder"
+    },
+    {
+     "text": "Mantis: \"AIR BUBBLE Hover Vehicle\" by VertaScan. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/air-bubble-hover-vehicle-6253e35a96e34bd58a4e4caae90fa4c4",
+     "look": "sf_mantis"
+    },
+    {
+     "text": "Halo: \"(Free) sci-fi flying car cyberpunk edition\" by NIXO. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/free-sci-fi-flying-car-cyberpunk-edition-283ea33db694496e9709752843bae9f8",
+     "look": "sf_halo"
+    },
+    {
+     "text": "Zenith: \"Synthracer 01\" by radekstepan. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed for this game.",
+     "url": "https://sketchfab.com/3d-models/synthracer-01-50465ea33d244560be15951785ea96fe",
+     "look": "sf_zenith"
+    }
+   ]
+  },
+  {
+   "title": "Recorded sounds",
+   "rows": [
+    {
+     "text": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Cut, levelled and looped for this game.",
+     "url": "https://freesound.org/people/Soundholder/sounds/425384/"
+    },
+    {
+     "text": "\"Skytrain Acceleration FS.wav\" by Sailor55. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cut, levelled and looped for this game.",
+     "url": "https://freesound.org/people/Sailor55/sounds/87317/"
+    },
+    {
+     "text": "\"tractor Case II CX90 engine rpm ramps engine off mono.wav\" by Soundholder. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Cut, levelled and looped for this game.",
+     "url": "https://freesound.org/people/Soundholder/sounds/425859/"
+    }
+   ]
+  },
+  {
+   "title": "Songs",
+   "rows": [
+    {
+     "text": "\"Unleash am\" (Afrobeats). Made with YuE from original lyrics. YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified."
+    },
+    {
+     "text": "\"Leaving tracks\" (Hip hop). Made with YuE from original lyrics. YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified."
+    },
+    {
+     "text": "\"Light it up\" (Drum and bass). Made with YuE from original lyrics. YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified."
+    },
+    {
+     "text": "\"Quiet, then I'm gone\" (Dark pop). Made with YuE from original lyrics. YuE weights are CC BY NC (non commercial). Personal use needs the creator's permission. Which licence governs is unverified."
+    }
+   ]
+  },
+  {
+   "title": "Typefaces",
+   "rows": [
+    {
+     "text": "Inter by The Inter Project Authors. SIL Open Font Licence 1.1.",
+     "url": "https://github.com/rsms/inter"
+    },
+    {
+     "text": "Barlow Condensed by The Barlow Project Authors. SIL Open Font Licence 1.1.",
+     "url": "https://github.com/jpt/barlow"
+    }
+   ]
+  },
+  {
+   "title": "Engine",
+   "rows": [
+    {
+     "text": "Made with Godot Engine by its contributors. MIT licence.",
+     "url": "https://godotengine.org/license"
+    }
+   ]
+  }
+ ]
+}

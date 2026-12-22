@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/materials/car/tyre_detail.png" id="2"]
+
+[resource]
+resource_name = "tyre"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.030, 0.030, 0.031, 1)
+shader_parameter/roughness = 0.92
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.30
+shader_parameter/pattern = 3
+shader_parameter/pattern_scale = 2200.0
+shader_parameter/pattern_strength = 0.35
+shader_parameter/pattern_roughness = 0.06
+shader_parameter/use_detail = true
+shader_parameter/detail_map = ExtResource("2")
+shader_parameter/detail_strength = 1.0
+shader_parameter/detail_gloss = 0.55
+shader_parameter/dust_colour = Color(0.36, 0.33, 0.29, 1)
+shader_parameter/dust_amount = 0.10
+shader_parameter/env_amount = 0.25

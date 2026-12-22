@@ -1,0 +1,50 @@
+{
+ "format": 1,
+ "id": "c1_m1",
+ "chapter": 1,
+ "order": 1,
+ "slot": "required",
+ "title": "Uninvited",
+ "brief": [
+  "Vex runs the Saltline Sprint every week. Nobody invited you.",
+  "Catch Vex's Bruiser and take it down before the end gate."
+ ],
+ "type": "chase",
+ "params": {
+  "target": "vex"
+ },
+ "place": "saltline",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "common",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "vex",
+ "field": [
+  "vex",
+  "brask",
+  "dune"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within",
+   "share": 0.85
+  },
+  {
+   "kind": "unleash_takedown"
+  }
+ ],
+ "reward": {
+  "district": 1,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [],
+ "unlocks": [
+  "c1_m2",
+  "c1_boss"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c2_m2",
+ "chapter": 2,
+ "order": 2,
+ "slot": "required",
+ "title": "Kit check",
+ "brief": [
+  "Marrow runs the Kiln race with a gadget ready for every corner.",
+  "Win three laps in the alleys. Expect something on the road."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "kiln",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "rare",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "marrow",
+ "field": [
+  "marrow",
+  "dune",
+  "kite",
+  "tallis",
+  "vex"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 1.5
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c2_m1"
+ ],
+ "unlocks": [
+  "c2_m3",
+  "c2_boss"
+ ]
+}

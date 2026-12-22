@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "c5_m2",
+ "chapter": 5,
+ "order": 2,
+ "slot": "required",
+ "title": "Old debts",
+ "brief": [
+  "Vex, Brask and Corvo want their seats back before you face Sable.",
+  "Hover only. Reach the end of the Mirefield Sprint ahead of all three."
+ ],
+ "type": "escape",
+ "params": {
+  "hunters": [
+   "vex",
+   "brask",
+   "corvo"
+  ],
+  "wrecks": 2
+ },
+ "place": "mirefield",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "odyssey",
+ "drive_rule": "hover",
+ "skills": "on",
+ "driver": "vex",
+ "field": [
+  "vex",
+  "brask",
+  "corvo"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "no_wrecks"
+  },
+  {
+   "kind": "charge",
+   "cells": 6
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c5_m1"
+ ],
+ "unlocks": [
+  "c5_m3",
+  "c5_boss"
+ ]
+}

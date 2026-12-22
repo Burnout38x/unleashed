@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c2_m5",
+ "chapter": 2,
+ "order": 7,
+ "slot": "required",
+ "title": "Seat three",
+ "brief": [
+  "Dune holds the third seat and has never lost on Terrace Pass.",
+  "Three laps of switchbacks and blind crests. Win it."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "terrace",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "rare",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "dune",
+ "field": [
+  "dune",
+  "marrow",
+  "kite",
+  "tallis",
+  "vex"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 1.5
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c2_m4"
+ ],
+ "unlocks": [
+  "c2_boss"
+ ],
+ "seat": 3
+}

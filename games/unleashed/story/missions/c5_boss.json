@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "c5_boss",
+ "chapter": 5,
+ "order": 8,
+ "slot": "boss",
+ "title": "Sable",
+ "brief": [
+  "Sable has held the tenth seat longer than anyone has raced here.",
+  "Best of three Sprint heats on Mirefield. Sable closes every door."
+ ],
+ "type": "boss",
+ "params": {
+  "boss": "sable"
+ },
+ "place": "mirefield",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "odyssey",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "sable",
+ "field": [
+  "sable"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "sweep"
+  },
+  {
+   "kind": "boss_takedown"
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": true,
+  "chapter_final": true
+ },
+ "requires": [
+  "c5_m1",
+  "c5_m2",
+  "c5_m3",
+  "c5_m4",
+  "c5_m5"
+ ],
+ "unlocks": [],
+ "boss_moves": [
+  "Holds the boardwalk centre and never leaves it",
+  "Holds a Static Net for the reed straight",
+  "Holds a Decoy for the final channel"
+ ],
+ "boss_timing": "legend",
+ "seat": 10
+}

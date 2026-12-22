@@ -1,0 +1,208 @@
+{
+ "format": 1,
+ "note": "Look data only for Blade (S12): models per level of detail, the top tier models, texture sets, material slots, default paint, node names. Stats live in roster/cars.json. Read by cars/car_look.gd. Built by art_src/cars/make_blade.py.",
+ "id": "blade",
+ "lods": [
+  "res://games/unleashed/models/blade/blade_lod0.glb",
+  "res://games/unleashed/models/blade/blade_lod1.glb",
+  "res://games/unleashed/models/blade/blade_lod2.glb",
+  "res://games/unleashed/models/blade/blade_lod3.glb"
+ ],
+ "lod_triangles": [
+  80000,
+  30000,
+  15000,
+  5000
+ ],
+ "top_models": {
+  "race_150k": "res://games/unleashed/models/blade/blade_150k.glb",
+  "race_250k": "res://games/unleashed/models/blade/blade_250k.glb",
+  "photo_400k": "res://games/unleashed/models/blade/blade_400k.glb"
+ },
+ "top_triangles": {
+  "race_150k": 150000,
+  "race_250k": 250000,
+  "photo_400k": 400000
+ },
+ "detail_note": "Detail steps: -3 photo_400k, -2 race_250k, -1 race_150k, 0..3 the lods. 'camera' is the camera car per tier, 'garage' the garage and photo car per tier (DESIGN.md section 10). Near cars use one step lower than the camera car, far cars the last lod.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": -1,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": -1,
+   "ultra": -1,
+   "apex": -3
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/blade/blade_ao_2048.png",
+  "phone": "res://games/unleashed/models/blade/blade_ao_512.png",
+  "top": "res://games/unleashed/models/blade/blade_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/blade/blade_normal_2048.png",
+  "phone": "res://games/unleashed/models/blade/blade_normal_512.png",
+  "top": "res://games/unleashed/models/blade/blade_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/blade/blade_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/blade/blade_rough_metal_512.png",
+  "top": "res://games/unleashed/models/blade/blade_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#1c3f7a",
+ "length_m": 4.2,
+ "model_length": 4.4,
+ "model_wheel_radius": 0.36,
+ "model_light_mount": [
+  0.0,
+  0.52,
+  2.16
+ ],
+ "nodes": {
+  "body": "body",
+  "canopy": "canopy",
+  "cabin": "cabin",
+  "wheels": [
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ],
+  "lamps": "lamps",
+  "badges": "badges",
+  "decals": "decals",
+  "cabin_marks": "cabin_marks"
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "rim_light",
+  "tyre",
+  "satin",
+  "gloss_black",
+  "metal",
+  "lens",
+  "reflector",
+  "interior",
+  "stitch",
+  "screen",
+  "frit",
+  "headlamp",
+  "brake_light",
+  "reverse_light",
+  "indicator_left",
+  "indicator_right",
+  "lamp_lens",
+  "tail_lens",
+  "lamp_bowl",
+  "badge_metal",
+  "badge_inlay",
+  "badge",
+  "etch",
+  "frame_metal",
+  "grille",
+  "glass_edge",
+  "leather",
+  "brake_disc"
+ ],
+ "slot_files": {
+  "tyre": "tyre.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "lens": "lens.tres",
+  "reflector": "reflector.tres",
+  "interior": "interior.tres",
+  "stitch": "stitch.tres",
+  "screen": "screen.tres",
+  "frit": "frit.tres",
+  "glass": "../../driver/glass_cabin_blade.tres",
+  "blade_light": "lamp_blade.tres",
+  "tail_light": "lamp_tail.tres",
+  "headlamp": "lamp_head.tres",
+  "brake_light": "lamp_brake.tres",
+  "reverse_light": "lamp_reverse.tres",
+  "indicator_left": "lamp_indicator.tres",
+  "indicator_right": "lamp_indicator.tres",
+  "lamp_lens": "lamp_lens.tres",
+  "tail_lens": "tail_lens.tres",
+  "lamp_bowl": "lamp_bowl.tres",
+  "badge_metal": "badge_metal.tres",
+  "badge_inlay": "badge_inlay.tres",
+  "badge": "badge.tres",
+  "etch": "badge_etch.tres",
+  "frame_metal": "frame_metal.tres",
+  "grille": "grille.tres",
+  "glass_edge": "glass_edge.tres",
+  "leather": "leather.tres",
+  "brake_disc": "brake_disc.tres"
+ },
+ "light_states": {
+  "note": "Light states (cars/car_look.gd set_lights): for each lamp material, the shader parameter set and its level: 'off' plus the level of every state that is on. Lamp internals exist on LOD0, LOD1 and the top models; on LOD2 and LOD3 the band itself glows and the tail band brightens under braking.",
+  "blade_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "headlamp": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "tail_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 0.9
+  },
+  "brake_light": {
+   "param": "lit",
+   "off": 0.0,
+   "brake": 1.0
+  },
+  "reverse_light": {
+   "param": "lit",
+   "off": 0.0,
+   "reverse": 1.0
+  },
+  "indicator_left": {
+   "param": "lit",
+   "off": 0.0,
+   "indicator_left": 1.0
+  },
+  "indicator_right": {
+   "param": "lit",
+   "off": 0.0,
+   "indicator_right": 1.0
+  },
+  "screen": {
+   "param": "power",
+   "off": 0.0,
+   "lights_on": 1.0
+  }
+ },
+ "badges": {
+  "note": "Blade's marks are modelled (raised emblem and letters, printed quads on the atlas cells); see cars/badges.json.",
+  "maker": "kelvane",
+  "model_mark": "model_blade"
+ },
+ "decals_default": "race roles on (camera, near, far), garage off"
+}

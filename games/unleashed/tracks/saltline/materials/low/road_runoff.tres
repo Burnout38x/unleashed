@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/saltline/shaders/road_low.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/road_a_diff_1k.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/road_b_diff_1k.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/road_rough_1k.png" id="4"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/macro.png" id="5"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/road_lap.png" id="6"]
+
+[resource]
+resource_name = "road_runoff"
+shader = ExtResource("1")
+shader_parameter/detail_albedo = ExtResource("2")
+shader_parameter/detail_albedo_b = ExtResource("3")
+shader_parameter/rough_pack = ExtResource("4")
+shader_parameter/macro = ExtResource("5")
+shader_parameter/lap = ExtResource("6")
+shader_parameter/detail_scale = 0.25
+shader_parameter/detail_scale_b = 0.25
+shader_parameter/lap_length = 2601.453
+shader_parameter/grid_slots = PackedVector2Array(3.400, 2593.451, -3.400, 2581.445, 3.400, 2577.444, -3.400, 2565.441, 3.400, 2561.438, -3.400, 2549.435, 3.400, 2545.433, -3.400, 2533.428, 3.400, 2529.427, -3.400, 2517.423, 3.400, 2513.421, -3.400, 2501.417)
+shader_parameter/rubber = 0.0
+shader_parameter/runoff = 1.0
+shader_parameter/tone = Color(0.42, 0.41, 0.395, 1)
+shader_parameter/sun_dir = Vector3(-0.256000, 0.156000, -0.954000)
+shader_parameter/baked_sun = true
+shader_parameter/detail_far = 30.0

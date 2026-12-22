@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "hover_glow"
+albedo_color = Color(0.35, 0.9, 1, 1)
+roughness = 0.45
+emission_enabled = true
+emission = Color(0.35, 0.9, 1, 1)
+emission_energy_multiplier = 3.5

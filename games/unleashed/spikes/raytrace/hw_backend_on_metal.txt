@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M4 Pro (Apple9)
+RT_SCENE start cfg={ "res": "1080", "look": "base", "rt": "hw", "debug": "0", "out": "1080_base_hw_attempt.png", "frames": "30", "warmup": "30", "repeat": "1", "drop": "" } device=Apple M4 Pro (Apple9) api=4.0
+RT_RESULT res=1080 look=base drop= rt=hw repeat=1 gpu_ms_median=4.04 gpu_ms_mean=3.38 cpu_ms_median=0.13 wall_ms_median=8.34 samples=30 frames_drawn=30 triangles=638 status=hw: has_feature(SUPPORTS_RAY_QUERY) is false on 'Apple M4 Pro (Apple9)'; pass disabled
+RT_SHOT res://games/unleashed/spikes/raytrace/shots/1080_base_hw_attempt.png

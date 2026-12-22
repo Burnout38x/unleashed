@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "c2_boss",
+ "chapter": 2,
+ "order": 8,
+ "slot": "boss",
+ "title": "Marrow",
+ "brief": [
+  "Marrow holds the fourth seat and has a plan for every heat.",
+  "Best of three Sprint heats through the Kiln. Read the kit before it lands."
+ ],
+ "type": "boss",
+ "params": {
+  "boss": "marrow"
+ },
+ "place": "kiln",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "rare",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "marrow",
+ "field": [
+  "marrow"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "sweep"
+  },
+  {
+   "kind": "boss_takedown"
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": true,
+  "chapter_final": false
+ },
+ "requires": [
+  "c2_m1",
+  "c2_m2",
+  "c2_m3",
+  "c2_m4",
+  "c2_m5"
+ ],
+ "unlocks": [],
+ "boss_moves": [
+  "Holds a Static Net from the start",
+  "Drops a Cold Patch at the chicane",
+  "Holds a Magnet Mine for the alleys"
+ ],
+ "boss_timing": "legend",
+ "seat": 4
+}

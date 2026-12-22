@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "metal"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.62, 0.62, 0.63, 1)
+shader_parameter/roughness = 0.20
+shader_parameter/metallic = 1.0
+shader_parameter/specular = 0.5
+shader_parameter/pattern = 2
+shader_parameter/pattern_scale = 5000.0
+shader_parameter/pattern_strength = 0.2
+shader_parameter/pattern_roughness = 0.25
+shader_parameter/anisotropy_amount = 0.6
+shader_parameter/dust_colour = Color(0.22, 0.19, 0.17, 1)
+shader_parameter/dust_amount = 0.15
+shader_parameter/env_fallback_desktop = 0.3

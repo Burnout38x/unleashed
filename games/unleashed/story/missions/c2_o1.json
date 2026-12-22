@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "id": "c2_o1",
+ "chapter": 2,
+ "order": 4,
+ "slot": "optional",
+ "title": "Spare parts",
+ "brief": [
+  "Marrow lent his spare kit to four drivers. Take it back the hard way.",
+  "Wheels only. Four marked cars, three laps."
+ ],
+ "type": "takedown_targets",
+ "params": {
+  "targets": [
+   "kite",
+   "tallis",
+   "brask",
+   "corvo"
+  ],
+  "count": 4,
+  "laps": 3
+ },
+ "place": "kiln",
+ "layout": "laps",
+ "laps": 3,
+ "level_cap": "rare",
+ "drive_rule": "wheels",
+ "skills": "on",
+ "driver": "marrow",
+ "field": [
+  "kite",
+  "tallis",
+  "brask",
+  "corvo",
+  "marrow"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "within_laps",
+   "laps": 2
+  },
+  {
+   "kind": "distinct_causes"
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c2_m3"
+ ],
+ "unlocks": []
+}

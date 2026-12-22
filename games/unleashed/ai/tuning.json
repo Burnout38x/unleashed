@@ -1,0 +1,52 @@
+{
+	"format": 1,
+	"reference": {
+		"note": "pace knob 1.0 = the clean reference lap: the AI line at 12 m/s² sideways and 13 m/s² braking planned, drifting the tightest bends, boosting with Charge. A difficulty's pace knob scales corner speed (sideways and braking by pace²); pace (band centre) and pace_top (a Rival, band top) are calibrated by tests/ai_test.gd against band, which is in lap time terms (reference lap time / lap time).",
+		"corner_accel": 12.0,
+		"brake_accel": 13.0
+	},
+	"limits": {
+		"note": "share of the car's own grip and brakes a driver may ever plan with, catch up included",
+		"corner_grip_share": 0.95,
+		"brake_share": 0.92
+	},
+	"difficulty_note": "catch_up is a fraction of pace, + for a driver behind the player and - ahead, reaching its full size at catch_up_full_gap_s seconds of gap (6 when absent); Pro's 3% is reached at 3 s so a Pro field bunches without slowing near the player. boost_from is the share of the Charge meter a driver wants before it boosts: Rookie .8, Pro .68, Legend .25 (a Pro field boosts less on long straights, where boost is most of its pace). Rookie pace 89.6%, Pro 97.6%, Legend 103% of the clean lap, measured by tests/ai_test.gd.",
+	"difficulties": {
+		"rookie": {
+			"band": [0.88, 0.92],
+			"pace": 0.89,
+			"pace_top": 0.902,
+			"mistake_every_s": 40.0,
+			"aggression": "none",
+			"catch_up": 0.06,
+			"catch_up_ahead_only_s": -1.0,
+			"boost_from": 0.8
+		},
+		"pro": {
+			"band": [0.97, 1.0],
+			"pace": 0.967,
+			"pace_top": 0.9760,
+			"mistake_every_s": 90.0,
+			"aggression": "side_check",
+			"catch_up": 0.03,
+			"catch_up_full_gap_s": 3.0,
+			"catch_up_ahead_only_s": -1.0,
+			"boost_from": 0.68
+		},
+		"legend": {
+			"band": [1.02, 1.04],
+			"pace": 1.04,
+			"pace_top": 1.042,
+			"mistake_every_s": 180.0,
+			"aggression": "hunt",
+			"catch_up": 0.03,
+			"catch_up_ahead_only_s": 8.0,
+			"boost_from": 0.25
+		}
+	},
+	"cheap_mode": {
+		"note": "rails beyond rail_beyond_m from the player, full physics again within physics_within_m",
+		"rail_beyond_m": 150.0,
+		"physics_within_m": 110.0
+	}
+}

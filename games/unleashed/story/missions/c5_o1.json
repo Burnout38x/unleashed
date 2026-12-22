@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "id": "c5_o1",
+ "chapter": 5,
+ "order": 4,
+ "slot": "optional",
+ "title": "Still water",
+ "brief": [
+  "At dawn the Mirefield channels are flat enough to slide on.",
+  "Hover only. Nine cells from drifting in one lap, twelve if you can."
+ ],
+ "type": "drift_trial",
+ "params": {
+  "cells": 9,
+  "goal": 12
+ },
+ "place": "mirefield",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "odyssey",
+ "drive_rule": "hover",
+ "skills": "on",
+ "driver": "tallis",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "cells",
+   "cells": 12
+  },
+  {
+   "kind": "clean_exits"
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c5_m3"
+ ],
+ "unlocks": [],
+ "script": "res://games/unleashed/story/objectives/drift_trial_long.gd"
+}

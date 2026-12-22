@@ -1,0 +1,454 @@
+{
+ "format": 1,
+ "chapter": 3,
+ "pools": {
+  "first_overtake": [
+   [
+    "chief",
+    "Good. Hold it there."
+   ],
+   [
+    "chief",
+    "Clean pass. Now protect it."
+   ]
+  ],
+  "takedown": [
+   [
+    "chief",
+    "Good hit. Back on the line."
+   ],
+   [
+    "chief",
+    "That one's done. Next."
+   ]
+  ],
+  "last_lap": [
+   [
+    "chief",
+    "Last lap. Nothing silly."
+   ],
+   [
+    "chief",
+    "Final stretch. Keep it tidy."
+   ]
+  ],
+  "falling_behind": [
+   [
+    "chief",
+    "Breathe. Next corner, not the last one."
+   ],
+   [
+    "chief",
+    "Lost a place. Take it back on exit."
+   ]
+  ],
+  "wreck": [
+   [
+    "chief",
+    "Reset. You're fine. Drive."
+   ],
+   [
+    "chief",
+    "Shake it off. The line's still there."
+   ]
+  ]
+ },
+ "missions": {
+  "c3_m1": {
+   "before": [
+    [
+     "kite",
+     "Don't mind me. I'll just ride along."
+    ],
+    [
+     "chief",
+     "Kite lives in your draft. Break the tow on the spirals."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "kite",
+      "Ahead again? I'll be back in your wake."
+     ]
+    ],
+    "takedown": [
+     [
+      "chief",
+      "Good. One less shadow."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "kite",
+      "Lovely tow. Nice and steady."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Nearly there. Keep them in the mirrors."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "kite",
+     "Fine. Your draft's too messy to ride."
+    ]
+   ],
+   "loss": [
+    [
+     "kite",
+     "Easy ride. Thanks."
+    ]
+   ]
+  },
+  "c3_m2": {
+   "before": [
+    [
+     "chief",
+     "Hover floats on the jumps. Land straight, then accelerate."
+    ],
+    [
+     "chief",
+     "Eight gates. Land clean and the clock stays kind."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "chief",
+      "Behind. Fewer corrections on the spirals."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last deck. Go straight off the ramp."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Good landings. That's most of Spire Heights."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "Too much air, not enough road. Again."
+    ]
+   ]
+  },
+  "c3_m3": {
+   "before": [
+    [
+     "tallis",
+     "Show me a line worth watching."
+    ],
+    [
+     "chief",
+     "Tallis is watching from the pylons. Don't straighten up."
+    ]
+   ],
+   "during": {
+    "falling_behind": [
+     [
+      "tallis",
+      "Lift less. Commit more."
+     ]
+    ],
+    "last_lap": [
+     [
+      "tallis",
+      "Brine Hook. Make it pretty."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "tallis",
+     "Better than most. Not better than me."
+    ]
+   ],
+   "loss": [
+    [
+     "tallis",
+     "You flinched in the Saltbowl. I saw."
+    ]
+   ]
+  },
+  "c3_o1": {
+   "before": [
+    [
+     "wren",
+     "Back for more? We were just warming up."
+    ],
+    [
+     "chief",
+     "Four marks on the spirals. Hit them on the way down."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "wren",
+      "Again? Some of us are trying to race."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "chief",
+      "Good. Pick the next mark."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Marks are pulling out. Use the decks."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Clean up whoever's left."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Four down. They'll stop asking soon."
+    ]
+   ],
+   "loss": [
+    [
+     "chief",
+     "They spread out on the decks. Close faster."
+    ]
+   ]
+  },
+  "c3_o2": {
+   "before": [
+    [
+     "chief",
+     "New engine in that pod. Treat it like your own."
+    ],
+    [
+     "tallis",
+     "Pods are dull. Let's make it interesting."
+    ]
+   ],
+   "during": {
+    "takedown": [
+     [
+      "chief",
+      "Good. Keep them off it."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Pod's exposed. Drop back."
+     ]
+    ],
+    "first_overtake": [
+     [
+      "kite",
+      "Lovely tow off that pod. Thanks."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End gate. Stay level with the pod."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "chief",
+     "Engine's home. You'll feel it next race."
+    ]
+   ],
+   "loss": [
+    [
+     "tallis",
+     "Shame. It was a nice engine."
+    ]
+   ]
+  },
+  "c3_m4": {
+   "before": [
+    [
+     "kite",
+     "Me, in front? This feels wrong."
+    ],
+    [
+     "chief",
+     "Don't let Kite drop behind you. Stay on the tail."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "chief",
+      "Don't pass. Kite wants you ahead."
+     ]
+    ],
+    "takedown": [
+     [
+      "kite",
+      "Rude. Very rude."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Kite's gone up the spiral. Use your Charge."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "End's close. Hit now."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "kite",
+     "Fine. I'll find another tail."
+    ]
+   ],
+   "loss": [
+    [
+     "kite",
+     "Never chase a slipstreamer. You just help."
+    ]
+   ]
+  },
+  "c3_m5": {
+   "before": [
+    [
+     "kite",
+     "Lead if you like. I'll be right behind."
+    ],
+    [
+     "chief",
+     "Weave on the straights. Kite can't draft a moving line."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "kite",
+      "Ahead? Enjoy it while it lasts."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "chief",
+      "Kite's through on the draft. Take the inside back."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last lap. Weave on the final straight."
+     ]
+    ],
+    "takedown": [
+     [
+      "kite",
+      "Ow. Fine. Point taken."
+     ]
+    ]
+   },
+   "win": [
+    [
+     "kite",
+     "Fifth seat's yours. Draft's still mine."
+    ],
+    [
+     "chief",
+     "Five. Tallis next, on your old causeway."
+    ]
+   ],
+   "loss": [
+    [
+     "kite",
+     "Told you. Right behind."
+    ]
+   ]
+  },
+  "c3_boss": {
+   "before": [
+    [
+     "tallis",
+     "Your road, my lines. Let's see whose matter."
+    ],
+    [
+     "chief",
+     "Tallis gets Charge from every slide. Make the slides short."
+    ]
+   ],
+   "during": {
+    "first_overtake": [
+     [
+      "tallis",
+      "Graceless, but quick."
+     ]
+    ],
+    "takedown": [
+     [
+      "tallis",
+      "Clumsy. It worked, but clumsy."
+     ]
+    ],
+    "falling_behind": [
+     [
+      "tallis",
+      "Watch closely. This is how it's done."
+     ]
+    ],
+    "last_lap": [
+     [
+      "chief",
+      "Last sweeper. Don't give Tallis the outside."
+     ]
+    ]
+   },
+   "heat_won": [
+    [
+     "chief",
+     "Heat's yours. Tallis will drift wider now."
+    ]
+   ],
+   "heat_lost": [
+    [
+     "chief",
+     "Tallis got the Unleash. Take the Charge first."
+    ]
+   ],
+   "win": [
+    [
+     "tallis",
+     "Sixth seat. Drive it with some style."
+    ],
+    [
+     "chief",
+     "Six. Four left, and they're the serious ones."
+    ]
+   ],
+   "loss": [
+    [
+     "tallis",
+     "Lovely try. Wrong line."
+    ]
+   ]
+  }
+ }
+}

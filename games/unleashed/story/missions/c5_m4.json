@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "id": "c5_m4",
+ "chapter": 5,
+ "order": 6,
+ "slot": "required",
+ "title": "Moving day",
+ "brief": [
+  "The crew is moving to Mirefield for the final. Everything is in one pod.",
+  "Keep the pod on the boardwalks. Off the edge is a wreck."
+ ],
+ "type": "escort",
+ "params": {
+  "pod": "pod",
+  "hunters": [
+   "brask",
+   "corvo",
+   "marrow"
+  ],
+  "hits": 3
+ },
+ "place": "mirefield",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "odyssey",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "marrow",
+ "field": [
+  "brask",
+  "corvo",
+  "marrow"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "pod_clean"
+  },
+  {
+   "kind": "hunters_down",
+   "count": 3
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c5_m3"
+ ],
+ "unlocks": [
+  "c5_m5",
+  "c5_boss"
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/tracks/saltline/shaders/marks.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://games/unleashed/tracks/saltline/textures/road_decals.png" id="2"]
+
+[resource]
+resource_name = "road_marks"
+shader = ExtResource("1")
+shader_parameter/decals = ExtResource("2")
+shader_parameter/sun_dir = Vector3(-0.256000, 0.156000, -0.954000)
+shader_parameter/baked_sun = true
+shader_parameter/detail_far = 30.0
+shader_parameter/decal_far = 130.0

@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "_about": "Every gadget number of DESIGN.md section 5. Keys marked est in notes are values the design leaves open; each is named in WIRING.md.",
+ "gates": {
+  "per_lap": 2,
+  "canisters": 4,
+  "canister_respawn": 8.0,
+  "pickup_radius": 2.4,
+  "spread": 0.56,
+  "fallback_fractions": [0.3, 0.72],
+  "note": "canister_respawn, pickup_radius and spread are est."
+ },
+ "ai": {
+  "rookie": {"chance": 0.5, "delay": 1.0, "at_human": false},
+  "pro": {"chance": 0.8, "delay": 0.4, "at_human": true},
+  "legend": {"chance": 1.0, "delay": 0.2, "at_human": true}
+ },
+ "kinds": {
+  "cold_patch": {
+   "name": "Cold patch", "role": "defence", "odds_from": 0.0, "odds_to": 0.40,
+   "length": 6.0, "width": 6.0, "grip_loss": 0.60, "hover_grip_loss": 0.40, "effect_time": 1.2,
+   "lifetime": 25.0, "drop_back": 7.0, "owner_grace": 1.5,
+   "counter": "Cross without steering"
+  },
+  "magnet_mine": {
+   "name": "Magnet mine", "role": "defence", "odds_from": 0.0, "odds_to": 0.50,
+   "arm_time": 1.0, "spin_delay": 2.0, "trigger_radius": 3.0, "lifetime": 25.0, "drop_back": 7.0,
+   "owner_grace": 3.0, "shake_count": 3, "shake_threshold": 0.7,
+   "spin_rate": 9.0, "pass_on_gap": 0.15, "pass_on_grace": 1.5,
+   "counter": "Steer sharply 3 times, or touch a car to pass it on"
+  },
+  "static_net": {
+   "name": "Static net", "role": "attack", "odds_from": 0.35, "odds_to": 0.75,
+   "range": 120.0, "speed": 110.0, "width": 3.0, "speed_loss": 0.35, "boost_factor": 0.5, "duration": 2.0,
+   "counter": "Swerve; boosting through halves it"
+  },
+  "pulse_ram": {
+   "name": "Pulse ram", "role": "attack", "odds_from": 0.35, "odds_to": 0.90,
+   "radius": 8.0, "shove": 7.5, "falloff": 0.4, "brake_factor": 0.5, "brake_threshold": 0.5, "hover_shove": 1.15,
+   "counter": "Hold brake to take half"
+  },
+  "tow_line": {
+   "name": "Tow line", "role": "catch_up", "odds_from": 0.50, "odds_to": 1.0,
+   "range": 40.0, "half_width": 6.0, "pull_time": 1.5, "target_slow": 0.10, "pull_accel": 14.0,
+   "speed_over_target": 1.12, "snap_angle": 25.0, "snap_range": 60.0,
+   "counter": "Drift past 25 degrees"
+  },
+  "decoy": {
+   "name": "Decoy", "role": "defence", "odds_from": 0.25, "odds_to": 0.75,
+   "duration": 4.0, "fade": 0.4, "side": 2.6, "pull_range": 12.0,
+   "counter": "It shimmers and casts no shadow"
+  },
+  "spare_cell": {
+   "name": "Spare cell", "role": "catch_up", "odds_from": 0.60, "odds_to": 1.0,
+   "cells": 1.0,
+   "counter": "none"
+  }
+ }
+}

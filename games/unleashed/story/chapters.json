@@ -1,0 +1,248 @@
+{
+ "format": 1,
+ "title": "The Ten Seats",
+ "premise": "The city's night circuit is run by ten drivers, each holding a seat: the right to choose where and when the circuit races. Take a seat by beating its holder on their own ground.",
+ "places": {
+  "saltline": {
+   "name": "Saltline Causeway",
+   "track": "saltline"
+  },
+  "kiln": {
+   "name": "Kiln District",
+   "track": "kiln"
+  },
+  "terrace": {
+   "name": "Terrace Pass",
+   "track": "terrace"
+  },
+  "spire_heights": {
+   "name": "Spire Heights",
+   "track": "spire_heights"
+  },
+  "vault_line": {
+   "name": "Vault Line",
+   "track": "vault_line"
+  },
+  "mirefield": {
+   "name": "Mirefield",
+   "track": "mirefield"
+  }
+ },
+ "pod": {
+  "id": "pod",
+  "name": "Crew pod",
+  "car": "ridge",
+  "pace": 0.8
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "id": "c1",
+   "title": "Uninvited",
+   "district": 1,
+   "cap": "common",
+   "places": [
+    "saltline",
+    "kiln"
+   ],
+   "drivers": [
+    "vex",
+    "wren"
+   ],
+   "boss": "vex",
+   "intro": "The night circuit has ten seats. You were never invited to race for one.",
+   "missions": [
+    "c1_m1",
+    "c1_m2",
+    "c1_m3",
+    "c1_o1",
+    "c1_o2",
+    "c1_m4",
+    "c1_m5",
+    "c1_boss"
+   ],
+   "radio": "radio/c1.json",
+   "loaners": {}
+  },
+  {
+   "n": 2,
+   "id": "c2",
+   "title": "Crew",
+   "district": 2,
+   "cap": "rare",
+   "places": [
+    "kiln",
+    "terrace"
+   ],
+   "drivers": [
+    "marrow",
+    "dune"
+   ],
+   "boss": "marrow",
+   "intro": "Two seats, a crew chief and a car held together by her parts.",
+   "missions": [
+    "c2_m1",
+    "c2_m2",
+    "c2_m3",
+    "c2_o1",
+    "c2_o2",
+    "c2_m4",
+    "c2_m5",
+    "c2_boss"
+   ],
+   "radio": "radio/c2.json",
+   "loaners": {}
+  },
+  {
+   "n": 3,
+   "id": "c3",
+   "title": "Heat",
+   "district": 3,
+   "cap": "epic",
+   "places": [
+    "spire_heights",
+    "saltline"
+   ],
+   "drivers": [
+    "kite",
+    "tallis"
+   ],
+   "boss": "tallis",
+   "intro": "Four seats in and the city watches every race you start.",
+   "missions": [
+    "c3_m1",
+    "c3_m2",
+    "c3_m3",
+    "c3_o1",
+    "c3_o2",
+    "c3_m4",
+    "c3_m5",
+    "c3_boss"
+   ],
+   "radio": "radio/c3.json",
+   "loaners": {}
+  },
+  {
+   "n": 4,
+   "id": "c4",
+   "title": "Seats",
+   "district": 4,
+   "cap": "legendary",
+   "places": [
+    "vault_line",
+    "terrace"
+   ],
+   "drivers": [
+    "brask",
+    "corvo",
+    "ilse"
+   ],
+   "boss": "corvo",
+   "intro": "The last holders below the tenth do not race for fun.",
+   "missions": [
+    "c4_m1",
+    "c4_m2",
+    "c4_m3",
+    "c4_o1",
+    "c4_o2",
+    "c4_m4",
+    "c4_m5",
+    "c4_boss"
+   ],
+   "radio": "radio/c4.json",
+   "loaners": {}
+  },
+  {
+   "n": 5,
+   "id": "c5",
+   "title": "The Tenth",
+   "district": 5,
+   "cap": "odyssey",
+   "places": [
+    "mirefield",
+    "spire_heights"
+   ],
+   "drivers": [
+    "sable",
+    "vex",
+    "wren",
+    "marrow",
+    "dune",
+    "kite",
+    "tallis",
+    "brask",
+    "ilse",
+    "corvo"
+   ],
+   "boss": "sable",
+   "intro": "Nine seats taken. Sable has held the tenth longer than anyone.",
+   "missions": [
+    "c5_m1",
+    "c5_m2",
+    "c5_m3",
+    "c5_o1",
+    "c5_o2",
+    "c5_m4",
+    "c5_m5",
+    "c5_boss"
+   ],
+   "radio": "radio/c5.json",
+   "loaners": {
+    "wheels": "meridian",
+    "hover": "zenith"
+   }
+  }
+ ],
+ "seats": [
+  {
+   "seat": 1,
+   "driver": "wren",
+   "taken_by": "c1_m5"
+  },
+  {
+   "seat": 2,
+   "driver": "vex",
+   "taken_by": "c1_boss"
+  },
+  {
+   "seat": 3,
+   "driver": "dune",
+   "taken_by": "c2_m5"
+  },
+  {
+   "seat": 4,
+   "driver": "marrow",
+   "taken_by": "c2_boss"
+  },
+  {
+   "seat": 5,
+   "driver": "kite",
+   "taken_by": "c3_m5"
+  },
+  {
+   "seat": 6,
+   "driver": "tallis",
+   "taken_by": "c3_boss"
+  },
+  {
+   "seat": 7,
+   "driver": "brask",
+   "taken_by": "c4_m2"
+  },
+  {
+   "seat": 8,
+   "driver": "ilse",
+   "taken_by": "c4_m5"
+  },
+  {
+   "seat": 9,
+   "driver": "corvo",
+   "taken_by": "c4_boss"
+  },
+  {
+   "seat": 10,
+   "driver": "sable",
+   "taken_by": "c5_boss"
+  }
+ ]
+}

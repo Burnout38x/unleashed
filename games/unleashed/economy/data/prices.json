@@ -1,0 +1,262 @@
+{
+ "format": 2,
+ "tuning_sliders": [
+  "grip_drift",
+  "speed_accel",
+  "weight_agility"
+ ],
+ "cosmetics": {
+  "paint_sunset": {
+   "kind": "paint",
+   "name": "Sunset",
+   "coins": 300
+  },
+  "paint_ice": {
+   "kind": "paint",
+   "name": "Ice",
+   "coins": 300
+  },
+  "paint_graphite": {
+   "kind": "paint",
+   "name": "Graphite",
+   "coins": 500
+  },
+  "paint_lime": {
+   "kind": "paint",
+   "name": "Lime",
+   "coins": 800
+  },
+  "paint_pearl": {
+   "kind": "paint",
+   "name": "Pearl",
+   "coins": 2000
+  },
+  "wrap_stripes": {
+   "kind": "wrap",
+   "name": "Stripes",
+   "coins": 1200
+  },
+  "wrap_checker": {
+   "kind": "wrap",
+   "name": "Checker",
+   "coins": 1500
+  },
+  "wrap_flame": {
+   "kind": "wrap",
+   "name": "Flame",
+   "coins": 3000
+  },
+  "tint_cyan": {
+   "kind": "blade_tint",
+   "name": "Cyan blade",
+   "coins": 400
+  },
+  "tint_magenta": {
+   "kind": "blade_tint",
+   "name": "Magenta blade",
+   "coins": 400
+  },
+  "tint_gold": {
+   "kind": "blade_tint",
+   "name": "Gold blade",
+   "coins": 2500
+  },
+  "horn_classic": {
+   "kind": "horn",
+   "name": "Classic horn",
+   "coins": 300
+  },
+  "horn_siren": {
+   "kind": "horn",
+   "name": "Siren horn",
+   "coins": 900
+  },
+  "horn_choir": {
+   "kind": "horn",
+   "name": "Choir horn",
+   "coins": 2200
+  },
+  "ribbon_wave": {
+   "kind": "ribbon",
+   "name": "Wave ribbon",
+   "coins": 600
+  },
+  "ribbon_spark": {
+   "kind": "ribbon",
+   "name": "Spark ribbon",
+   "coins": 1800
+  },
+  "ribbon_comet": {
+   "kind": "ribbon",
+   "name": "Comet ribbon",
+   "coins": 5000
+  },
+  "rival_paint_ash": {
+   "kind": "paint",
+   "name": "Rival paint: Ash",
+   "sold": false,
+   "earned_by": "rival"
+  },
+  "rival_paint_vex": {
+   "kind": "paint",
+   "name": "Rival paint: Vex",
+   "sold": false,
+   "earned_by": "rival"
+  },
+  "tenth_seat_tint": {
+   "kind": "blade_tint",
+   "name": "Tenth Seat blade",
+   "sold": false,
+   "earned_by": "story"
+  }
+ },
+ "store": {
+  "note": "Simulated. No payment, no network. A product may only grant coins and sold cosmetics. 'enabled' is the premium switch (DESIGN section 6): false at launch, which hides the coin store and refuses real money purchases; the admin simulated purchase still works for tests.",
+  "products": {
+   "coins_small": {
+    "name": "Handful of coins",
+    "coins": 2000,
+    "price_usd_cents": 99
+   },
+   "coins_medium": {
+    "name": "Bag of coins",
+    "coins": 12000,
+    "price_usd_cents": 499
+   },
+   "coins_large": {
+    "name": "Crate of coins",
+    "coins": 30000,
+    "price_usd_cents": 999
+   },
+   "bundle_neon": {
+    "name": "Neon bundle",
+    "coins": 1000,
+    "cosmetics": [
+     "tint_cyan",
+     "tint_magenta",
+     "ribbon_wave"
+    ],
+    "price_usd_cents": 299
+   }
+  },
+  "enabled": false
+ },
+ "note": "Car prices and licences live in roster/cars.json (the single source of truth); the catalog copies them for the bought cars only. Tuning prices come from roster/levels.json by level.",
+ "mastery_cosmetics": {
+  "1": "paint",
+  "2": "decal",
+  "3": "blade_tint",
+  "4": "decal",
+  "5": "paint",
+  "6": "decal",
+  "7": "blade_tint",
+  "8": "paint",
+  "9": "paint",
+  "10": "wrap"
+ },
+ "rival_drivers": [
+  "vex",
+  "sable",
+  "kite",
+  "marrow",
+  "tallis",
+  "dune",
+  "wren",
+  "brask",
+  "ilse",
+  "corvo"
+ ],
+ "skill_ranks": {
+  "2": {
+   "embers": 250,
+   "mastery": 5
+  },
+  "3": {
+   "embers": 600,
+   "mastery": 10
+  }
+ },
+ "forged": {
+  "embers": 300,
+  "mastery": 3,
+  "finishes": [
+   "brushed_steel",
+   "polished_steel",
+   "raw_titanium",
+   "blue_titanium",
+   "gunmetal",
+   "black_chrome",
+   "mirror_chrome",
+   "satin_chrome",
+   "copper",
+   "bronze",
+   "brass",
+   "rose_gold",
+   "champagne_gold",
+   "antique_gold",
+   "pewter",
+   "nickel",
+   "platinum",
+   "anodised_teal",
+   "anodised_ember",
+   "anodised_violet",
+   "clear_glass",
+   "smoked_glass",
+   "frosted_glass",
+   "tinted_amber",
+   "tinted_cobalt",
+   "tinted_green",
+   "dichroic",
+   "opal",
+   "obsidian",
+   "sea_glass",
+   "ice_glass",
+   "ember_glass",
+   "starlight",
+   "aurora",
+   "carbon_glass",
+   "liquid_metal",
+   "heat_blue",
+   "heat_straw",
+   "hammered_steel",
+   "etched_silver"
+  ]
+ },
+ "upgrades": {
+  "note": "Upgrades (DESIGN.md 4D): four parts (Engine, Tyres, Brakes, Body), five stages each. A stage costs coins_base[level] x coins_mult[stage-1] coins (rounded to 5) and embers_base[level] x embers_mult[stage-1] Embers (none before stage 3). Never sold for real money. Arithmetic: all 20 stages of one car cost 4 x (sum of coins_mult = 15) x base = 60 x base coins and 4 x 6 x embers_base = 24 x embers_base Embers: Common 15,000 and 192; Rare 24,000 and 288; Epic 39,000 and 432; Legendary 60,000 and 624; Odyssey 84,000 and 864. Against the earning table (about 13,000 coins an hour at hour 5, 300,000 coins and 5,600 Embers by hour 20): fully upgrading the cars a player loves (Blade, one Rare, one Epic) is 78,000 coins, 26% of the 20 hour coins, and 912 Embers, 16% of the Embers; stage 1 and 2 of all four parts of Blade is 4,500 coins, about a third of one hour at hour 5, so the first cheap steps never delay a car. Car prices, licences and every earning rate are unchanged, so the time to each car in the earning table still holds for a player who spends nothing on upgrades, and a player who does spend slips by at most the coins spent.",
+  "parts": [
+   "engine",
+   "tyres",
+   "brakes",
+   "body"
+  ],
+  "coins_base": {
+   "common": 250,
+   "rare": 400,
+   "epic": 650,
+   "legendary": 1000,
+   "odyssey": 1400
+  },
+  "coins_mult": [
+   1,
+   1.5,
+   2.5,
+   4,
+   6
+  ],
+  "embers_base": {
+   "common": 8,
+   "rare": 12,
+   "epic": 18,
+   "legendary": 26,
+   "odyssey": 36
+  },
+  "embers_mult": [
+   0,
+   0,
+   1,
+   2,
+   3
+  ]
+ }
+}

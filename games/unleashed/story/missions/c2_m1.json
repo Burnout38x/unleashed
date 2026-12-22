@@ -1,0 +1,54 @@
+{
+ "format": 1,
+ "id": "c2_m1",
+ "chapter": 2,
+ "order": 1,
+ "slot": "required",
+ "title": "Pod run",
+ "brief": [
+  "Odile's parts come in a crew pod. Marrow's people want them first.",
+  "Keep the pod running through the Kiln District to the end gate."
+ ],
+ "type": "escort",
+ "params": {
+  "pod": "pod",
+  "hunters": [
+   "marrow",
+   "brask"
+  ],
+  "hits": 3
+ },
+ "place": "kiln",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "rare",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "marrow",
+ "field": [
+  "marrow",
+  "brask"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "pod_clean"
+  },
+  {
+   "kind": "hunters_down",
+   "count": 1
+  }
+ ],
+ "reward": {
+  "district": 2,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [],
+ "unlocks": [
+  "c2_m2",
+  "c2_boss"
+ ]
+}

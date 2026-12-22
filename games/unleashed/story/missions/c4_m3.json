@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "c4_m3",
+ "chapter": 4,
+ "order": 3,
+ "slot": "required",
+ "title": "Ilse's standard",
+ "brief": [
+  "Ilse set these splits on Terrace Pass and left them for you.",
+  "Eight gates in the morning mist. Ilse never touched a kerb."
+ ],
+ "type": "time_gates",
+ "params": {
+  "gates": 8,
+  "slack": 1.16
+ },
+ "place": "terrace",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "legendary",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "ilse",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "time_left",
+   "share": 0.3
+  },
+  {
+   "kind": "time_left",
+   "share": 0.6
+  }
+ ],
+ "reward": {
+  "district": 4,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c4_m2"
+ ],
+ "unlocks": [
+  "c4_o1",
+  "c4_o2",
+  "c4_m4",
+  "c4_boss"
+ ]
+}

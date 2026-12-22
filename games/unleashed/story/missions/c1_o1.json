@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "id": "c1_o1",
+ "chapter": 1,
+ "order": 4,
+ "slot": "optional",
+ "title": "Brine lines",
+ "brief": [
+  "The long sweepers past the Saltbowl reward a car that keeps sliding.",
+  "Fill nine Charge cells from drifting in one lap."
+ ],
+ "type": "drift_trial",
+ "params": {
+  "cells": 9,
+  "goal": 12
+ },
+ "place": "saltline",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "common",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "cells",
+   "cells": 12
+  },
+  {
+   "kind": "clean_exits"
+  }
+ ],
+ "reward": {
+  "district": 1,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c1_m3"
+ ],
+ "unlocks": [],
+ "script": "res://games/unleashed/story/objectives/drift_trial_long.gd"
+}

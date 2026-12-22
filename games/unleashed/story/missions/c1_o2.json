@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "c1_o2",
+ "chapter": 1,
+ "order": 5,
+ "slot": "optional",
+ "title": "Kiln after dark",
+ "brief": [
+  "Wren runs a late race through the Kiln District and left you a spot.",
+  "Win it. Wren will be watching the gaps you leave."
+ ],
+ "type": "race",
+ "params": {},
+ "place": "kiln",
+ "light": "night_rain",
+ "layout": "laps",
+ "laps": 2,
+ "level_cap": "common",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "wren",
+ "field": [
+  "wren",
+  "marrow",
+  "kite",
+  "dune",
+  "ilse"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "margin",
+   "seconds": 1.0
+  },
+  {
+   "kind": "no_wrecks"
+  }
+ ],
+ "reward": {
+  "district": 1,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c1_m3"
+ ],
+ "unlocks": [],
+ "fallback_place": "saltline"
+}

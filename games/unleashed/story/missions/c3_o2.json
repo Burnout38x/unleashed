@@ -1,0 +1,55 @@
+{
+ "format": 1,
+ "id": "c3_o2",
+ "chapter": 3,
+ "order": 5,
+ "slot": "optional",
+ "title": "Night freight",
+ "brief": [
+  "Odile's new engine is in a pod on the Saltline causeway.",
+  "Get it to the end gate. Tallis and Kite know which pod it is."
+ ],
+ "type": "escort",
+ "params": {
+  "pod": "pod",
+  "hunters": [
+   "tallis",
+   "kite",
+   "brask"
+  ],
+  "hits": 3
+ },
+ "place": "saltline",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "epic",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "tallis",
+ "field": [
+  "tallis",
+  "kite",
+  "brask"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "pod_clean"
+  },
+  {
+   "kind": "hunters_down",
+   "count": 2
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m3"
+ ],
+ "unlocks": []
+}

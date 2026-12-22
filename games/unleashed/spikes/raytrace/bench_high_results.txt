@@ -1,0 +1,15 @@
+# 2026-12-14T20:51:39Z 4.8.stable.official.6b1d9928d
+rep=1 RT_RESULT res=2160 look=high drop=none rt=off repeat=1 gpu_ms_median=50.83 gpu_ms_mean=101.32 cpu_ms_median=0.44 wall_ms_median=51.14 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high drop=sdfgi rt=off repeat=1 gpu_ms_median=36.92 gpu_ms_mean=37.12 cpu_ms_median=0.42 wall_ms_median=37.15 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high drop=ssr rt=off repeat=1 gpu_ms_median=43.48 gpu_ms_mean=90.67 cpu_ms_median=0.43 wall_ms_median=43.36 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high drop=ssao,ssil rt=off repeat=1 gpu_ms_median=28.70 gpu_ms_mean=70.38 cpu_ms_median=0.42 wall_ms_median=30.13 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high drop=fog rt=off repeat=1 gpu_ms_median=45.03 gpu_ms_mean=45.12 cpu_ms_median=0.46 wall_ms_median=45.39 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high drop=soft rt=off repeat=1 gpu_ms_median=45.49 gpu_ms_mean=91.88 cpu_ms_median=0.46 wall_ms_median=45.73 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=1 RT_RESULT res=2160 look=high drop=probe rt=off repeat=1 gpu_ms_median=51.25 gpu_ms_mean=98.44 cpu_ms_median=0.40 wall_ms_median=51.72 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=none rt=off repeat=1 gpu_ms_median=56.82 gpu_ms_mean=103.89 cpu_ms_median=0.40 wall_ms_median=58.53 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=sdfgi rt=off repeat=1 gpu_ms_median=40.64 gpu_ms_mean=48.92 cpu_ms_median=0.47 wall_ms_median=41.32 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=ssr rt=off repeat=1 gpu_ms_median=44.96 gpu_ms_mean=90.73 cpu_ms_median=0.44 wall_ms_median=45.18 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=ssao,ssil rt=off repeat=1 gpu_ms_median=23.86 gpu_ms_mean=24.48 cpu_ms_median=0.44 wall_ms_median=24.38 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=fog rt=off repeat=1 gpu_ms_median=49.69 gpu_ms_mean=76.05 cpu_ms_median=0.54 wall_ms_median=50.09 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=soft rt=off repeat=1 gpu_ms_median=42.66 gpu_ms_mean=43.53 cpu_ms_median=0.51 wall_ms_median=42.91 samples=200 frames_drawn=200 triangles=638 status=no pass
+rep=2 RT_RESULT res=2160 look=high drop=probe rt=off repeat=1 gpu_ms_median=45.26 gpu_ms_mean=75.38 cpu_ms_median=0.47 wall_ms_median=45.96 samples=200 frames_drawn=200 triangles=638 status=no pass

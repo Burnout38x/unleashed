@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "id": "c3_boss",
+ "chapter": 3,
+ "order": 8,
+ "slot": "boss",
+ "title": "Tallis",
+ "brief": [
+  "Tallis holds the sixth seat and drifts Saltline better than anyone.",
+  "Best of three Sprint heats. Tallis turns every sweeper into Charge."
+ ],
+ "type": "boss",
+ "params": {
+  "boss": "tallis"
+ },
+ "place": "saltline",
+ "layout": "sprint",
+ "laps": 1,
+ "level_cap": "epic",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "tallis",
+ "field": [
+  "tallis"
+ ],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "sweep"
+  },
+  {
+   "kind": "boss_takedown"
+  }
+ ],
+ "reward": {
+  "district": 3,
+  "boss": true,
+  "chapter_final": false
+ },
+ "requires": [
+  "c3_m1",
+  "c3_m2",
+  "c3_m3",
+  "c3_m4",
+  "c3_m5"
+ ],
+ "unlocks": [],
+ "boss_moves": [
+  "Holds a Spare Cell for an early Unleash",
+  "Drifts the Saltbowl wide and cuts back",
+  "Holds a Decoy for the last sweeper"
+ ],
+ "boss_timing": "legend",
+ "seat": 6
+}

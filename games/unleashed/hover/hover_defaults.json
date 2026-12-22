@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "note": "Skiff, the reference hover car (DESIGN.md sections 4A and 4C). Keys are car.gd export names; a cars/<id>.json for a hover car sets the same keys inside its level band. suspension_rest_length equals hover_height and wheel_radius is 0, so car.gd's ride_height() (0.70 less the sag) is the hover car's rest height; the pads cast their own longer rays (hover_height + pad_reach). hover_grip_scale multiplies tyre_grip (tyre_grip is already the hover value, 1.15 = 1.50 x 0.77).",
+ "car": {
+  "drive_type": "hover",
+  "top_speed": 60.56,
+  "launch_acceleration": 12.0,
+  "brake_deceleration": 15.0,
+  "tyre_grip": 1.15,
+  "grip_stiffness": 0.40,
+  "downforce_at_top_speed": 0.25,
+  "suspension_rest_length": 0.70,
+  "wheel_radius": 0.0,
+  "spring_stiffness": 15000.0,
+  "spring_damping": 2400.0,
+  "drift_entry_speed": 9.0,
+  "drift_tyre_grip": 0.28,
+  "drift_drag": 5.5,
+  "drift_angle_full": 48.0,
+  "drift_yaw_response": 11.0,
+  "air_gravity": 1.1,
+  "car_mass": 950.0,
+  "hover_height": 0.70,
+  "pad_reach": 0.60,
+  "hover_grip_scale": 1.0,
+  "shove_scale": 1.15
+ }
+}

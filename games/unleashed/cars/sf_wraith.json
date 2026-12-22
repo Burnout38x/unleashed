@@ -1,0 +1,505 @@
+{
+ "format": 1,
+ "note": "Look data for sf_wraith: a ready made model (see source) made game ready by art_src/cars/sketchfab/tools/sf_make.sh. Stats live in roster/cars.json. Read by cars/car_look.gd.",
+ "id": "sf_wraith",
+ "lods": [
+  "res://games/unleashed/models/sf_wraith/sf_wraith_lod0.glb",
+  "res://games/unleashed/models/sf_wraith/sf_wraith_lod1.glb",
+  "res://games/unleashed/models/sf_wraith/sf_wraith_lod2.glb",
+  "res://games/unleashed/models/sf_wraith/sf_wraith_lod3.glb"
+ ],
+ "lod_triangles": [
+  79486,
+  29766,
+  14932,
+  4568
+ ],
+ "top_models": {
+  "race_250k": "res://games/unleashed/models/sf_wraith/sf_wraith_250k.glb"
+ },
+ "top_triangles": {
+  "race_250k": 247998
+ },
+ "detail_note": "Detail steps: -2 race_250k, 0..3 the lods (no 150 k or 400 k model: those steps fall back). The camera car uses LOD0 from High up and the 250 k model at Apex; the garage car the 250 k model at Apex.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": 0,
+   "ultra": 0,
+   "apex": -2
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/sf_wraith/sf_wraith_ao_2048.png",
+  "phone": "res://games/unleashed/models/sf_wraith/sf_wraith_ao_512.png",
+  "top": "res://games/unleashed/models/sf_wraith/sf_wraith_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/sf_wraith/sf_wraith_normal_2048.png",
+  "phone": "res://games/unleashed/models/sf_wraith/sf_wraith_normal_512.png",
+  "top": "res://games/unleashed/models/sf_wraith/sf_wraith_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/sf_wraith/sf_wraith_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/sf_wraith/sf_wraith_rough_metal_512.png",
+  "top": "res://games/unleashed/models/sf_wraith/sf_wraith_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#0b0c0f",
+ "paints": [
+  "#1c3f7a",
+  "#dfe3e6",
+  "#2b2f36",
+  "#7d8a91",
+  "#8c1d24",
+  "#c46a1c"
+ ],
+ "length_m": 4.2,
+ "model_length": 4.5,
+ "model_dimensions": [
+  2.087,
+  1.241,
+  4.5
+ ],
+ "model_wheel_radius": 0.3566,
+ "model_wheels": {
+  "wheel_fl": {
+   "x": 0.8682,
+   "y": 0.3483,
+   "z": 1.3177,
+   "radius": 0.3483,
+   "width": 0.2605
+  },
+  "wheel_fr": {
+   "x": -0.8682,
+   "y": 0.3483,
+   "z": 1.3177,
+   "radius": 0.3483,
+   "width": 0.2605
+  },
+  "wheel_rl": {
+   "x": 0.8787,
+   "y": 0.3649,
+   "z": -1.4722,
+   "radius": 0.3649,
+   "width": 0.3332
+  },
+  "wheel_rr": {
+   "x": -0.8787,
+   "y": 0.3649,
+   "z": -1.4722,
+   "radius": 0.3649,
+   "width": 0.3332
+  }
+ },
+ "model_wheel_note": "Wheel centres in model space (glTF: x left, y up, z to the nose), metres before the loader's scale to 4.2 m.",
+ "model_light_mount": [
+  0.0,
+  0.34,
+  2.2
+ ],
+ "lights": {
+  "nose": "full width light bar across the nose between the headlamps, recessed in a gloss black channel (blade_light)",
+  "tail": "thin full width strip between the tail lamps (tail_light)",
+  "head": "headlamp elements (lights_on) and chrome bowls behind a clear lens (lamp_lens)",
+  "brake": "tail lamp elements (brake) behind a red lens (tail_lens)"
+ },
+ "nodes": {
+  "body": "body",
+  "cabin": "cabin",
+  "wheels": [
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ]
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "tyre",
+  "satin",
+  "gloss_black",
+  "metal",
+  "brake_disc",
+  "interior",
+  "leather",
+  "grille",
+  "lens",
+  "lamp_lens",
+  "tail_lens",
+  "lamp_bowl",
+  "reflector",
+  "lights_on",
+  "brake",
+  "reverse",
+  "indicator",
+  "badge_emblem",
+  "badge_wordmark",
+  "badge_model",
+  "badge_cap",
+  "badge_plate"
+ ],
+ "slot_files": {
+  "glass": "glass.tres",
+  "blade_light": "lamp_blade.tres",
+  "tail_light": "lamp_tail.tres",
+  "tyre": "tyre.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "brake_disc": "brake_disc.tres",
+  "interior": "interior.tres",
+  "leather": "leather.tres",
+  "grille": "grille.tres",
+  "lens": "lens.tres",
+  "lamp_lens": "lamp_lens.tres",
+  "tail_lens": "tail_lens.tres",
+  "lamp_bowl": "lamp_bowl.tres",
+  "reflector": "reflector.tres",
+  "lights_on": "lights_on.tres",
+  "brake": "brake.tres",
+  "reverse": "reverse.tres",
+  "indicator": "indicator.tres"
+ },
+ "light_states": {
+  "note": "Light states (cars/car_look.gd set_lights): the nose bar and tail strip are lamp shader materials ('lit'); the head and tail elements are standard materials ('energy' at level 1).",
+  "blade_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "tail_light": {
+   "param": "lit",
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 0.9
+  },
+  "lights_on": {
+   "energy": 5.0,
+   "off": 0.0,
+   "lights_on": 1.0
+  },
+  "brake": {
+   "energy": 2.0,
+   "off": 0.0,
+   "lights_on": 1.0,
+   "brake": 2.5
+  },
+  "reverse": {
+   "energy": 5.0,
+   "off": 0.0,
+   "reverse": 1.0
+  },
+  "indicator": {
+   "energy": 6.0,
+   "off": 0.0,
+   "indicator_left": 1.0,
+   "indicator_right": 1.0
+  }
+ },
+ "badges": {
+  "note": "Badge spots: each its own material slot whose faces carry UV 0..1 over the spot, lifted 3 mm off the skin. Every logo and plate of the source was left out; these are the game's own invented marks.",
+  "emblem": {
+   "slot": "badge_emblem",
+   "mesh": "body",
+   "where": "nose centre above the light bar, and the tail deck where the generated crest was",
+   "cell": "emblem_kelvane",
+   "material": "badge_cells/emblem_kelvane.tres",
+   "spot": {
+    "aspect": 1.0,
+    "flip_u": false
+   }
+  },
+  "wordmark": {
+   "slot": "badge_wordmark",
+   "mesh": "body",
+   "where": "tail centre where the generated crest was",
+   "cell": "word_kelvane",
+   "material": "badge_cells/word_kelvane.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "model_name": {
+   "slot": "badge_model",
+   "mesh": "body",
+   "where": "tail, right of the wordmark",
+   "cell": "model_wraith",
+   "material": "badge_cells/model_wraith.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "wheel_caps": {
+   "slot": "badge_cap",
+   "mesh": "wheel_fl, wheel_fr, wheel_rl, wheel_rr (centre cap, LOD0 to LOD2 and the 250 k model)",
+   "where": "flat disc",
+   "cell": "emblem_kelvane",
+   "material": "badge_cells/emblem_kelvane.tres"
+  },
+  "plate": {
+   "slot": "badge_plate",
+   "mesh": "body",
+   "where": "low on the tail (left blank: no lettering)",
+   "cell": "plate",
+   "material": "badge_cells/plate.tres",
+   "spot": {
+    "aspect": 2.0,
+    "flip_u": false
+   }
+  },
+  "atlas": "res://games/unleashed/materials/car/badges.png",
+  "atlas_data": "res://games/unleashed/cars/badges.json",
+  "cells": {
+   "badge_emblem": "emblem_kelvane",
+   "badge_wordmark": "word_kelvane",
+   "badge_model": "model_wraith",
+   "badge_cap": "emblem_kelvane",
+   "badge_plate": "plate"
+  },
+  "maker": "kelvane"
+ },
+ "removed_marks": [
+  {
+   "centre": [
+    0.129,
+    0.472,
+    1.157
+   ],
+   "uv": [
+    0.7222386369387308,
+    0.4911188651402792,
+    0.7236386369387309,
+    0.49251886514027915
+   ]
+  },
+  {
+   "centre": [
+    -0.006,
+    2.19,
+    0.657
+   ],
+   "uv": [
+    0.7714499403317769,
+    0.6132608323574066,
+    0.772849940331777,
+    0.6146608323574067
+   ]
+  },
+  {
+   "centre": [
+    -0.006,
+    2.19,
+    0.657
+   ],
+   "uv": [
+    0.7714499403317769,
+    0.6132608323574066,
+    0.772849940331777,
+    0.6146608323574067
+   ]
+  },
+  {
+   "centre": [
+    -0.006,
+    2.19,
+    0.657
+   ],
+   "uv": [
+    0.7714499403317769,
+    0.6132608323574066,
+    0.772849940331777,
+    0.6146608323574067
+   ]
+  },
+  {
+   "centre": [
+    -0.001,
+    -0.47,
+    1.104
+   ],
+   "uv": [
+    0.7703772554079691,
+    0.03046617600123084,
+    0.7717772554079692,
+    0.03186617600123084
+   ]
+  },
+  {
+   "centre": [
+    -0.001,
+    -0.47,
+    1.104
+   ],
+   "uv": [
+    0.7703772554079691,
+    0.03046617600123084,
+    0.7717772554079692,
+    0.03186617600123084
+   ]
+  },
+  {
+   "centre": [
+    -0.104,
+    -0.105,
+    1.16
+   ],
+   "uv": [
+    0.47897083255449935,
+    0.7958190857648849,
+    0.4803708325544993,
+    0.797219085764885
+   ]
+  },
+  {
+   "centre": [
+    0.062,
+    1.513,
+    0.925
+   ],
+   "uv": [
+    0.8608574042002359,
+    0.7779158819993337,
+    0.862257404200236,
+    0.7793158819993338
+   ]
+  },
+  {
+   "centre": [
+    0.062,
+    1.513,
+    0.925
+   ],
+   "uv": [
+    0.8608574042002359,
+    0.7779158819993337,
+    0.862257404200236,
+    0.7793158819993338
+   ]
+  },
+  {
+   "centre": [
+    0.066,
+    1.439,
+    0.948
+   ],
+   "uv": [
+    0.6341410248756408,
+    0.7827523518880208,
+    0.6355410248756409,
+    0.7841523518880209
+   ]
+  },
+  {
+   "centre": [
+    0.111,
+    -0.064,
+    1.163
+   ],
+   "uv": [
+    0.7232860892295837,
+    0.5365639795144398,
+    0.7246860892295838,
+    0.5379639795144399
+   ]
+  },
+  {
+   "centre": [
+    -0.026,
+    -2.233,
+    0.337
+   ],
+   "uv": [
+    0.8140881428400675,
+    0.5361261039257049,
+    0.8154881428400675,
+    0.537526103925705
+   ]
+  }
+ ],
+ "removed_marks_note": "Where logos and plates of the source were left out: the maps are flat there.",
+ "pipeline": {
+  "source_triangles": 195929,
+  "wheels": "replaced by the game's modelled wheel in the recipe's spoke design",
+  "seconds": 64.9
+ },
+ "waviness": {
+  "note": "Reflection waviness of the hood and left flank as authored (before) and as shipped (after).",
+  "factor": 1.8,
+  "hood": {
+   "before": 1.274,
+   "after": 0.825,
+   "region": {
+    "min": [
+     -0.45,
+     -1.9500126361846923,
+     0.0
+    ],
+    "max": [
+     0.45,
+     -1.05,
+     9.0
+    ],
+    "normal_axis": 2,
+    "normal_min": 0.5
+   }
+  },
+  "flank": {
+   "before": 4.415,
+   "after": 5.55,
+   "region": {
+    "min": [
+     0.5,
+     -0.8176994323730469,
+     0.3
+    ],
+    "max": [
+     9.0,
+     0.9722344875335693,
+     0.75
+    ],
+    "normal_axis": 0,
+    "normal_min": 0.5
+   }
+  }
+ },
+ "physics": {
+  "note": "Car space metres (the model scaled to 4.2 m): the wheel mounts on this model's axles and a body box as wide as its tyres' outer faces.",
+  "half_wheelbase": 1.302,
+  "half_track_width": 0.81,
+  "body_box": [
+   1.898,
+   0.55,
+   4.2
+  ]
+ },
+ "source": {
+  "title": "Selva Hypercar concept by Max Hordin 2019",
+  "author": "Max Hordin",
+  "url": "https://sketchfab.com/3d-models/selva-hypercar-concept-by-max-hordin-2019-e426a6e57b364b3fa6c29775c72cac05",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Selva Hypercar concept by Max Hordin 2019\" by Max Hordin, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed for this game",
+  "downloaded": "2026-12-15"
+ }
+}

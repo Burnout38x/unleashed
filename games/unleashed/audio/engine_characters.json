@@ -1,0 +1,366 @@
+{
+ "format": 2,
+ "note": "Engine sound of each roster car (roster/cars.json ids). cars: the character (perf, heavy, elec or hover); a car not listed gets the default. tunes: the layer set each car plays (\"\" = its character's own, else a name in sets) and its own rev range or pitch range and mix, so no two cars sound the same. Engine sets: five on load loops (layers, layer_hz the firing frequency each holds) crossfaded by revs, and off load loops (overrun, overrun_low; \"\" where no off load recording was heard as an engine, then the on load layers play quieter). rev_hz: frequency at rev 0 and rev 1, kept within about 20 to 40 percent of the outer layers so no loop is pitched far. Hover sets: a main whine (turbine), a higher whine and a hum, pitched within pitch and whine_pitch. All loops are recordings (manifest.json names them). Made by art_src/audio/pass3/make_characters3.py.",
+ "default": "perf",
+ "characters": {
+  "perf": {
+   "what": "Turbo four: a recorded Audi 2.0 TFSI, idle to about 4000 rpm and its coast down",
+   "layers": [
+    "eng_idle",
+    "eng_low",
+    "eng_mid",
+    "eng_upper",
+    "eng_high"
+   ],
+   "layer_hz": [
+    27.08,
+    34.62,
+    53.63,
+    86.56,
+    136.33
+   ],
+   "overrun": "eng_overrun",
+   "overrun_hz": 131.8,
+   "overrun_low": "eng_overrun_low",
+   "overrun_low_hz": 104.55,
+   "rev_hz": [
+    27.0,
+    140.0
+   ]
+  },
+  "heavy": {
+   "what": "V8: a recorded Ford Mustang driven in gear, deep and low revving, for rammers and tanks",
+   "layers": [
+    "eng_heavy_idle",
+    "eng_heavy_low",
+    "eng_heavy_mid",
+    "eng_heavy_upper",
+    "eng_heavy_high"
+   ],
+   "layer_hz": [
+    22.52,
+    27.87,
+    37.18,
+    42.85,
+    51.4
+   ],
+   "overrun": "eng_heavy_overrun",
+   "overrun_hz": 42.85,
+   "overrun_low": "eng_heavy_overrun_low",
+   "overrun_low_hz": 27.87,
+   "rev_hz": [
+    22.5,
+    58.0
+   ]
+  },
+  "elec": {
+   "what": "Hybrid electric: a recorded train traction motor whine geared to the turbo four, for top speed cars",
+   "layers": [
+    "eng_elec_idle",
+    "eng_elec_low",
+    "eng_elec_mid",
+    "eng_elec_upper",
+    "eng_elec_high"
+   ],
+   "layer_hz": [
+    27.08,
+    34.62,
+    53.63,
+    86.56,
+    136.33
+   ],
+   "overrun": "eng_elec_overrun",
+   "overrun_hz": 131.8,
+   "overrun_low": "eng_elec_overrun_low",
+   "overrun_low_hz": 104.55,
+   "rev_hz": [
+    27.0,
+    150.0
+   ]
+  },
+  "hover": {
+   "what": "Electric hover drive: recorded traction motor whines (no engine layers)",
+   "hover": true,
+   "turbine": "hover_turbine",
+   "turbine_hz": 554.48,
+   "whine": "hover_whine",
+   "whine_hz": 699.83,
+   "hum": "hover_hum",
+   "pitch": [
+    0.85,
+    1.15
+   ],
+   "whine_pitch": [
+    0.85,
+    1.15
+   ]
+  }
+ },
+ "sets": {
+  "flat4": {
+   "what": "Flat four boxer: a recorded Scion FR-S on a DynoJet",
+   "layers": [
+    "eng_flat4_idle",
+    "eng_flat4_low",
+    "eng_flat4_mid",
+    "eng_flat4_upper",
+    "eng_flat4_high"
+   ],
+   "layer_hz": [
+    31.86,
+    43.56,
+    59.21,
+    82.59,
+    120.28
+   ],
+   "overrun": "eng_flat4_overrun",
+   "overrun_hz": 105.84,
+   "overrun_low": "",
+   "overrun_low_hz": 0.0,
+   "rev_hz": [
+    32.0,
+    130.0
+   ]
+  },
+  "v8hi": {
+   "what": "High revving flat plane V8: a recorded Ferrari 360",
+   "layers": [
+    "eng_v8hi_idle",
+    "eng_v8hi_low",
+    "eng_v8hi_mid",
+    "eng_v8hi_upper",
+    "eng_v8hi_high"
+   ],
+   "layer_hz": [
+    36.22,
+    56.27,
+    102.29,
+    126.73,
+    159.07
+   ],
+   "overrun": "eng_v8hi_overrun",
+   "overrun_hz": 109.83,
+   "overrun_low": "",
+   "overrun_low_hz": 0.0,
+   "rev_hz": [
+    36.0,
+    175.0
+   ]
+  },
+  "hover_mantis": {
+   "what": "Electric hover drive: train traction motor at 620 Hz, a light rail motor whine above it",
+   "hover": true,
+   "turbine": "hover_mantis_turbine",
+   "turbine_hz": 619.08,
+   "whine": "hover_mantis_whine",
+   "whine_hz": 570.63,
+   "hum": "hover_hum",
+   "pitch": [
+    0.82,
+    1.2
+   ],
+   "whine_pitch": [
+    0.85,
+    1.2
+   ]
+  },
+  "hover_halo": {
+   "what": "Electric hover drive: a train's high inverter whine at 1100 Hz, the traction motor at 860 Hz above it",
+   "hover": true,
+   "turbine": "hover_halo_turbine",
+   "turbine_hz": 1103.58,
+   "whine": "hover_halo_whine",
+   "whine_hz": 861.33,
+   "hum": "hover_hum",
+   "pitch": [
+    0.85,
+    1.18
+   ],
+   "whine_pitch": [
+    0.9,
+    1.2
+   ]
+  },
+  "hover_zenith": {
+   "what": "Electric hover drive: traction motor at 790 Hz, coasting whine above it",
+   "hover": true,
+   "turbine": "hover_zenith_turbine",
+   "turbine_hz": 785.96,
+   "whine": "hover_zenith_whine",
+   "whine_hz": 855.94,
+   "hum": "hover_hum",
+   "pitch": [
+    0.8,
+    1.12
+   ],
+   "whine_pitch": [
+    0.82,
+    1.15
+   ]
+  }
+ },
+ "cars": {
+  "blade": "perf",
+  "pip": "perf",
+  "bruiser": "heavy",
+  "ridge": "perf",
+  "vapor": "elec",
+  "arc": "perf",
+  "skiff": "hover",
+  "rook": "heavy",
+  "lumen": "perf",
+  "mantis": "hover",
+  "wraith": "perf",
+  "cinder": "heavy",
+  "tempest": "elec",
+  "halo": "hover",
+  "meridian": "perf",
+  "zenith": "hover"
+ },
+ "tunes": {
+  "blade": {
+   "set": "",
+   "rev_hz": [
+    27.0,
+    140.0
+   ],
+   "overrun_gain": 0.8,
+   "why": "balanced coupe: the turbo four through its whole range"
+  },
+  "pip": {
+   "set": "flat4",
+   "rev_hz": [
+    34.0,
+    140.0
+   ],
+   "overrun_gain": 0.7,
+   "why": "tiny and nimble: the boxer four, revving high"
+  },
+  "bruiser": {
+   "set": "",
+   "rev_hz": [
+    22.5,
+    58.0
+   ],
+   "overrun_gain": 0.9,
+   "why": "heavy rammer: the V8, low and deep"
+  },
+  "ridge": {
+   "set": "flat4",
+   "rev_hz": [
+    28.0,
+    118.0
+   ],
+   "overrun_gain": 0.8,
+   "why": "all terrain: the boxer four held lower, more off load burble"
+  },
+  "vapor": {
+   "set": "",
+   "rev_hz": [
+    27.0,
+    140.0
+   ],
+   "overrun_gain": 0.6,
+   "why": "top speed (rare): the hybrid, whine over the turbo four"
+  },
+  "arc": {
+   "set": "v8hi",
+   "rev_hz": [
+    36.0,
+    165.0
+   ],
+   "overrun_gain": 0.8,
+   "why": "grip and track: the high revving V8"
+  },
+  "skiff": {
+   "set": "",
+   "pitch": [
+    0.85,
+    1.12
+   ],
+   "whine_gain": 0.6,
+   "why": "entry hover: a low traction motor whine, the high whine kept back"
+  },
+  "rook": {
+   "set": "",
+   "rev_hz": [
+    20.5,
+    54.0
+   ],
+   "overrun_gain": 1.0,
+   "why": "rammer: the V8 a little lower than Bruiser, more overrun"
+  },
+  "lumen": {
+   "set": "",
+   "rev_hz": [
+    29.0,
+    160.0
+   ],
+   "overrun_gain": 1.0,
+   "why": "drifter: the turbo four revving higher, loud on the lift"
+  },
+  "mantis": {
+   "set": "hover_mantis",
+   "pitch": [
+    0.82,
+    1.2
+   ],
+   "whine_gain": 0.9,
+   "why": "agile hover: a sharper motor whine, wide pitch"
+  },
+  "wraith": {
+   "set": "v8hi",
+   "rev_hz": [
+    34.0,
+    185.0
+   ],
+   "overrun_gain": 1.0,
+   "why": "late braker: the V8 to its top, loud off throttle"
+  },
+  "cinder": {
+   "set": "",
+   "rev_hz": [
+    19.0,
+    48.0
+   ],
+   "overrun_gain": 0.8,
+   "why": "heavy tank: the V8 at its lowest"
+  },
+  "tempest": {
+   "set": "",
+   "rev_hz": [
+    30.0,
+    160.0
+   ],
+   "overrun_gain": 0.7,
+   "why": "top speed (legendary): the hybrid pulling higher"
+  },
+  "halo": {
+   "set": "hover_halo",
+   "pitch": [
+    0.85,
+    1.18
+   ],
+   "whine_gain": 1.0,
+   "why": "flying hover: the high inverter whine"
+  },
+  "meridian": {
+   "set": "v8hi",
+   "rev_hz": [
+    40.0,
+    190.0
+   ],
+   "overrun_gain": 0.6,
+   "why": "hunter: the V8 held higher, smooth on the lift"
+  },
+  "zenith": {
+   "set": "hover_zenith",
+   "pitch": [
+    0.8,
+    1.12
+   ],
+   "whine_gain": 0.8,
+   "why": "drafter hover: a steady motor whine with the coasting whine above"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://games/unleashed/materials/car/car_part.gdshader" id="1"]
+
+[resource]
+resource_name = "trim"
+shader = ExtResource("1")
+shader_parameter/albedo = Color(0.016, 0.016, 0.017, 1)
+shader_parameter/roughness = 0.78
+shader_parameter/metallic = 0.0
+shader_parameter/specular = 0.35
+shader_parameter/pattern = 3
+shader_parameter/pattern_scale = 700.0
+shader_parameter/pattern_strength = 0.25
+shader_parameter/pattern_roughness = 0.08
+shader_parameter/dust_amount = 0.10
+shader_parameter/env_amount = 0.35

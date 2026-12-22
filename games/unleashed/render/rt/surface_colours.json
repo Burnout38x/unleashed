@@ -1,0 +1,16 @@
+{
+ "_about": "Base colours a reflection ray shows when it hits a surface, by material name, for materials whose colour the generic reader in rt_bvh.gd cannot take from the material itself (shaders that build their colour from several parameters or normalise a photo texture). sRGB, as an artist picks them. Materials not listed: their own colour parameter or albedo texture is used. Read by render/rt/rt_reflections.gd.",
+ "road_asphalt": {"srgb": [0.30, 0.29, 0.28]},
+ "road_runoff": {"srgb": [0.41, 0.40, 0.385]},
+ "road_marks": {"srgb": [0.85, 0.85, 0.82]},
+ "road_paint": {"srgb": [0.90, 0.89, 0.86]},
+ "road_kerb": {"srgb": [0.80, 0.50, 0.45]},
+ "ground_salt": {"srgb": [0.80, 0.76, 0.72]},
+ "gravel_trap": {"srgb": [0.60, 0.55, 0.50]},
+ "mountains": {"srgb": [0.42, 0.38, 0.37]},
+ "fence": {"srgb": [0.52, 0.54, 0.56]},
+ "signs": {"srgb": [0.60, 0.60, 0.60]},
+ "props_corrugated": {"srgb": [0.80, 0.78, 0.74]},
+ "water_lagoon": {"srgb": [0.10, 0.22, 0.24]},
+ "brine_pool": {"srgb": [0.72, 0.33, 0.36]}
+}

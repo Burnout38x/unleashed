@@ -1,0 +1,119 @@
+{
+ "format": 1,
+ "note": "Every number of DESIGN.md section 4B. values: Rank I and Rank III (Rank II: a triggered skill's cooldown is Rank I x 0.85; a passive's numbers sit halfway from Rank I to Rank III). A Rank III cooldown missing means Rank II's. Distances m, times s, speeds km/h, Charge in cells.",
+ "tell_time": 0.2,
+ "rank2_cooldown_cut": 0.15,
+ "base_rules": {
+  "clean_exit_bonus": 0.2,
+  "slipstream_length": 18.0,
+  "slipstream_half_width": 3.0,
+  "slipstream_fill": 0.4,
+  "slipstream_delay": 0.8,
+  "slipstream_top_mult": 1.04,
+  "boost_top_mult": 1.2,
+  "seconds_per_cell": 2.0,
+  "unleash_refund": 0.0,
+  "brake_deceleration": 18.0,
+  "contact_mass_mult": 1.0,
+  "wreck_threshold": 18.0
+ },
+ "difficulty": {
+  "rookie": {"chance": 0.5, "delay": 1.0, "contact_at_player": false, "plan_unleash": false},
+  "pro": {"chance": 0.8, "delay": 0.4, "contact_at_player": true, "plan_unleash": false},
+  "legend": {"chance": 1.0, "delay": 0.2, "contact_at_player": true, "plan_unleash": true}
+ },
+ "pair_rules": {
+  "max_skills": 2,
+  "pair_needs": "one passive and one triggered, from different families, never two Charge family skills",
+  "banned": [["overdrive", "echo_charge"], ["bulwark", "ion_lance"], ["phase_step", "updraft"], ["ghostline", "afterglow"]]
+ },
+ "caps": {"single_pct": 1.5, "pair_pct": 2.5, "pair_takedown_ratio": 1.3},
+ "skills": {
+  "afterglow": {
+   "name": "Afterglow", "car": "lumen", "kind": "passive", "family": "charge", "enabled": true,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"clean_exit_bonus": [0.35, 0.45]},
+   "counter": "Any contact or gadget hit during the drift voids the clean exit",
+   "ai": "chain clean exits and hold cells for Unleash"
+  },
+  "late_apex": {
+   "name": "Late Apex", "car": "wraith", "kind": "passive", "family": "movement", "enabled": true,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"brake_mult": [1.15, 1.2], "min_speed_kmh": [120, 120], "pass_bonus": [0.25, 0.35], "pass_window_m": [60, 60], "braking_point_brake": [0.5, 0.5]},
+   "counter": "Cover the inside line into braking zones; nothing on fast sweepers",
+   "ai": "dive inside at every heavy braking zone"
+  },
+  "phase_step": {
+   "name": "Phase Step", "car": "mantis", "kind": "triggered", "family": "movement", "enabled": true,
+   "cost": 1, "cooldown": [12, 10],
+   "values": {"distance": [4.0, 4.0], "step_time": [0.25, 0.25], "ghost_time": [0.4, 0.4]},
+   "counter": "Ghosted: cannot take down or be taken down; walls stay solid; a stuck Magnet Mine stays stuck",
+   "ai": "step out of Static Nets, mines and rammers"
+  },
+  "bulwark": {
+   "name": "Bulwark", "car": "cinder", "kind": "triggered", "family": "contact", "enabled": true,
+   "cost": 1, "cooldown": [15, 15],
+   "values": {"duration": [3.0, 3.5], "contact_mass_mult": [1.6, 1.6], "wreck_threshold": [26.0, 26.0]},
+   "immune": ["pulse_ram", "tow_line"],
+   "counter": "Back off for 3 s; contact is still not a takedown; Static Net and Cold Patch still work",
+   "ai": "trigger when side by side"
+  },
+  "overdrive": {
+   "name": "Overdrive", "car": "tempest", "kind": "passive", "family": "charge", "enabled": true,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"boost_top_mult": [1.24, 1.25], "seconds_per_cell": [1.85, 1.95], "drafter_fill_mult": [1.5, 1.5]},
+   "counter": "Burns cells fast; cars drafting a boosting Tempest fill slipstream 50% faster",
+   "ai": "save boost for long straights"
+  },
+  "updraft": {
+   "name": "Updraft", "car": "halo", "kind": "triggered", "family": "movement", "enabled": true,
+   "cost": 1, "cooldown": [15, 12],
+   "values": {"lift": [2.5, 2.5], "duration": [1.2, 1.2], "steer_mult": [0.4, 0.4], "ring_lead": [0.4, 0.4], "roof_check": [4.0, 4.0]},
+   "clears": ["cold_patch", "magnet_mine"],
+   "counter": "Static Net and Pulse Ram still hit it; no takedowns either way in the air; landing ring shows 0.4 s early; disabled under roofs",
+   "ai": "use over traps and on the Updraft gap"
+  },
+  "echo_charge": {
+   "name": "Echo Charge", "car": "meridian", "kind": "passive", "family": "charge", "enabled": true,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"unleash_refund": [0.5, 0.75], "per_takedown": [0.25, 0.25], "refund_cap": [1.0, 1.0]},
+   "counter": "Stay away from it during Unleash; deny it takedowns",
+   "ai": "hunt takedowns during Unleash at Pro and Legend"
+  },
+  "ion_lance": {
+   "name": "Ion Lance", "car": "meridian", "kind": "triggered", "family": "contact", "enabled": true,
+   "cost": 1, "cooldown": [20, 17],
+   "values": {"range": [60.0, 60.0], "width": [3.0, 3.0], "scan_time": [0.3, 0.3], "mark_time": [3.0, 3.0]},
+   "counter": "Marked car: brake, swerve, Phase Step, Decoy or Unleash; misses through walls; a miss still costs the cell",
+   "ai": "hunters at Pro and Legend; Rookie never aims it at the player"
+  },
+  "ghostline": {
+   "name": "Ghostline", "car": "zenith", "kind": "passive", "family": "charge", "enabled": true,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"slipstream_length": [26.0, 30.0], "slipstream_half_width": [4.0, 4.0], "slipstream_fill": [0.55, 0.6]},
+   "counter": "Weave to break the draft; worth nothing while leading",
+   "ai": "sit in the draft of the leader"
+  },
+  "slingshot": {
+   "name": "Slingshot", "car": "zenith", "kind": "triggered", "family": "movement", "enabled": true,
+   "cost": 1, "cooldown": [18, 18],
+   "values": {"window": [1.5, 1.5], "kick_kmh": [20.0, 20.0], "top_mult": [1.24, 1.24], "duration": [2.5, 3.0]},
+   "counter": "Deny the draft; the tell lets the car ahead block; useless when leading",
+   "ai": "pull out of the draft on straights to pass"
+  },
+  "static_skin": {
+   "name": "Static Skin", "car": "", "kind": "passive", "family": "contact", "enabled": false,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"absorb_per_lap": [1, 1]},
+   "counter": "Hit it twice; skills still work on it",
+   "ai": "leaders"
+  },
+  "rebound": {
+   "name": "Rebound", "car": "", "kind": "passive", "family": "movement", "enabled": false,
+   "cost": 0, "cooldown": [0, 0],
+   "values": {"recovery_back_m": [20.0, 20.0], "recovery_speed_frac": [0.7, 0.7]},
+   "counter": "Make it crash less",
+   "ai": "aggressive drivers"
+  }
+ }
+}

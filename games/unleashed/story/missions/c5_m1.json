@@ -1,0 +1,48 @@
+{
+ "format": 1,
+ "id": "c5_m1",
+ "chapter": 5,
+ "order": 1,
+ "slot": "required",
+ "title": "Called up",
+ "brief": [
+  "Sable sent an Odyssey car. Drive it well and you race for the seat.",
+  "Eight gates on the Mirefield boardwalks, water on both sides."
+ ],
+ "type": "time_gates",
+ "params": {
+  "gates": 8,
+  "slack": 1.12
+ },
+ "place": "mirefield",
+ "layout": "laps",
+ "laps": 1,
+ "level_cap": "odyssey",
+ "drive_rule": "any",
+ "skills": "on",
+ "driver": "sable",
+ "field": [],
+ "stars": [
+  {
+   "kind": "complete"
+  },
+  {
+   "kind": "time_left",
+   "share": 0.3
+  },
+  {
+   "kind": "time_left",
+   "share": 0.6
+  }
+ ],
+ "reward": {
+  "district": 5,
+  "boss": false,
+  "chapter_final": false
+ },
+ "requires": [],
+ "unlocks": [
+  "c5_m2",
+  "c5_boss"
+ ]
+}
