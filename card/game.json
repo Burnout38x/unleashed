@@ -1,0 +1,22 @@
+{
+  "id": "unleashed",
+  "title": "Unleashed",
+  "tagline": "Drift, draft and scrape past rivals to fill your Charge, then unleash it.",
+  "genre": "Racing",
+  "players": "1 player",
+  "status": "development",
+  "accent": "#ff6b1a",
+  "accent2": "#0b0d11",
+  "controls": "Controller, touch, keys",
+  "orientation": "landscape",
+  "modes": [
+    "Circuit",
+    "Knockout",
+    "Time attack"
+  ],
+  "difficulty": [
+    "Rookie",
+    "Pro",
+    "Legend"
+  ]
+}

@@ -1,0 +1,25 @@
+; unleashed: arcade racing. Driving feel prototype (slice 1). Ships as a pack under res://games/unleashed/.
+; When loaded by the launcher none of these settings apply: the game sets what it needs in code.
+config_version=5
+
+[application]
+
+config/name="unleashed"
+run/main_scene="res://games/unleashed/main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+timers/tooltip_delay_sec=1000000000.0
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
