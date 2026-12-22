@@ -1,0 +1,757 @@
+{
+ "eng_idle": {
+  "name": "eng_idle",
+  "hz": 27.16,
+  "tracked_hz": 27.16,
+  "drift_percent": 1.5,
+  "seconds": 3.645,
+  "seam": 0.959,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   0.5,
+   4.3
+  ],
+  "desc": "Performance engine idle: Audi A4 2.0 TFSI at about 780 rpm",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_low": {
+  "name": "eng_low",
+  "hz": 66.57,
+  "tracked_hz": 66.57,
+  "drift_percent": 17.8,
+  "seconds": 0.916,
+  "seam": 0.294,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   9.0,
+   10.0
+  ],
+  "desc": "Performance engine low revs, about 1900 rpm, on the rise",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_mid": {
+  "name": "eng_mid",
+  "hz": 99.1,
+  "tracked_hz": 33.03,
+  "drift_percent": 13.2,
+  "seconds": 1.423,
+  "seam": 0.873,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   13.5,
+   15.0
+  ],
+  "desc": "Performance engine mid revs, about 2900 rpm, on the rise",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_high": {
+  "name": "eng_high",
+  "hz": 135.4,
+  "tracked_hz": 135.4,
+  "drift_percent": 7.4,
+  "seconds": 1.676,
+  "seam": 0.053,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   17.7,
+   19.5
+  ],
+  "desc": "Performance engine high revs, about 4000 rpm, held",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_overrun": {
+  "name": "eng_overrun",
+  "hz": 128.97,
+  "tracked_hz": 85.98,
+  "drift_percent": 13.4,
+  "seconds": 1.326,
+  "seam": 0.013,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   20.0,
+   21.4
+  ],
+  "desc": "Performance engine overrun: revs falling off throttle from about 4000 rpm",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_heavy_idle": {
+  "name": "eng_heavy_idle",
+  "hz": 28.57,
+  "tracked_hz": 28.57,
+  "drift_percent": 1.2,
+  "seconds": 1.855,
+  "seam": 0.474,
+  "source": "engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+  "cut": [
+   18.0,
+   20.0
+  ],
+  "desc": "Heavy engine idle: Case IH CX90 tractor diesel",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+   "title": "tractor Case II CX90 engine rpm ramps engine off mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425859/",
+   "file_url": "https://cdn.freesound.org/previews/425/425859_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"tractor Case II CX90 engine rpm ramps engine off mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425859/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:46:40.213Z",
+   "openverse_id": "6addb244-3732-4fdd-81d7-2a348367d260",
+   "seconds": 87.260625,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_heavy_low": {
+  "name": "eng_heavy_low",
+  "hz": 40.18,
+  "tracked_hz": 40.18,
+  "drift_percent": 4.5,
+  "seconds": 1.966,
+  "seam": 0.339,
+  "source": "engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+  "cut": [
+   52.4,
+   54.5
+  ],
+  "desc": "Heavy engine low revs, held",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+   "title": "tractor Case II CX90 engine rpm ramps engine off mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425859/",
+   "file_url": "https://cdn.freesound.org/previews/425/425859_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"tractor Case II CX90 engine rpm ramps engine off mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425859/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:46:40.213Z",
+   "openverse_id": "6addb244-3732-4fdd-81d7-2a348367d260",
+   "seconds": 87.260625,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_heavy_mid": {
+  "name": "eng_heavy_mid",
+  "hz": 50.9,
+  "tracked_hz": 50.9,
+  "drift_percent": 6.5,
+  "seconds": 1.67,
+  "seam": 0.308,
+  "source": "engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+  "cut": [
+   33.5,
+   35.3
+  ],
+  "desc": "Heavy engine mid revs, easing",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+   "title": "tractor Case II CX90 engine rpm ramps engine off mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425859/",
+   "file_url": "https://cdn.freesound.org/previews/425/425859_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"tractor Case II CX90 engine rpm ramps engine off mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425859/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:46:40.213Z",
+   "openverse_id": "6addb244-3732-4fdd-81d7-2a348367d260",
+   "seconds": 87.260625,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_heavy_high": {
+  "name": "eng_heavy_high",
+  "hz": 68.06,
+  "tracked_hz": 68.06,
+  "drift_percent": 12.4,
+  "seconds": 0.808,
+  "seam": 0.036,
+  "source": "engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+  "cut": [
+   45.3,
+   46.2
+  ],
+  "desc": "Heavy engine high revs, held",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+   "title": "tractor Case II CX90 engine rpm ramps engine off mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425859/",
+   "file_url": "https://cdn.freesound.org/previews/425/425859_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"tractor Case II CX90 engine rpm ramps engine off mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425859/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:46:40.213Z",
+   "openverse_id": "6addb244-3732-4fdd-81d7-2a348367d260",
+   "seconds": 87.260625,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_heavy_overrun": {
+  "name": "eng_heavy_overrun",
+  "hz": 43.79,
+  "tracked_hz": 43.79,
+  "drift_percent": 15.5,
+  "seconds": 1.781,
+  "seam": 0.099,
+  "source": "engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+  "cut": [
+   36.5,
+   38.4
+  ],
+  "desc": "Heavy engine overrun: diesel revs falling off throttle",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/tractor-case-ii-cx90-engine-rpm-ramps-engine-off-m-freesound-425859.mp3",
+   "title": "tractor Case II CX90 engine rpm ramps engine off mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425859/",
+   "file_url": "https://cdn.freesound.org/previews/425/425859_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"tractor Case II CX90 engine rpm ramps engine off mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425859/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:46:40.213Z",
+   "openverse_id": "6addb244-3732-4fdd-81d7-2a348367d260",
+   "seconds": 87.260625,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "_whine_idle": {
+  "name": "_whine_idle",
+  "hz": 243.48,
+  "tracked_hz": 243.48,
+  "drift_percent": 30.7,
+  "seconds": 3.996,
+  "seam": 0.259,
+  "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+  "cut": [
+   28.5,
+   32.5
+  ],
+  "desc": "Traction motor whine at walking pace",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "title": "Skytrain Acceleration FS.wav",
+   "creator": "Sailor55",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+   "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_required": true,
+   "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+   "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+   "seconds": 67.430771,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "_whine_low": {
+  "name": "_whine_low",
+  "hz": 298.03,
+  "tracked_hz": 298.03,
+  "drift_percent": 6.8,
+  "seconds": 9.841,
+  "seam": 0.48,
+  "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+  "cut": [
+   38.0,
+   48.0
+  ],
+  "desc": "Traction motor whine cruising",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "title": "Skytrain Acceleration FS.wav",
+   "creator": "Sailor55",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+   "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_required": true,
+   "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+   "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+   "seconds": 67.430771,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "_whine_mid": {
+  "name": "_whine_mid",
+  "hz": 524.5,
+  "tracked_hz": 524.5,
+  "drift_percent": 19.5,
+  "seconds": 2.252,
+  "seam": 0.253,
+  "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+  "cut": [
+   18.6,
+   21.0
+  ],
+  "desc": "Traction motor whine pulling hard",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "title": "Skytrain Acceleration FS.wav",
+   "creator": "Sailor55",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+   "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_required": true,
+   "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+   "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+   "seconds": 67.430771,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "_whine_high": {
+  "name": "_whine_high",
+  "hz": 596.8,
+  "tracked_hz": 596.8,
+  "drift_percent": 8.8,
+  "seconds": 1.893,
+  "seam": 0.547,
+  "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+  "cut": [
+   21.6,
+   23.6
+  ],
+  "desc": "Traction motor whine near top speed",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "title": "Skytrain Acceleration FS.wav",
+   "creator": "Sailor55",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+   "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_required": true,
+   "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+   "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+   "seconds": 67.430771,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "_whine_overrun": {
+  "name": "_whine_overrun",
+  "hz": 284.35,
+  "tracked_hz": 284.35,
+  "drift_percent": 9.4,
+  "seconds": 3.907,
+  "seam": 0.245,
+  "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+  "cut": [
+   49.5,
+   53.5
+  ],
+  "desc": "Traction motor whine coasting",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "title": "Skytrain Acceleration FS.wav",
+   "creator": "Sailor55",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+   "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_required": true,
+   "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+   "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+   "seconds": 67.430771,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  }
+ },
+ "eng_elec_idle": {
+  "name": "eng_elec_idle",
+  "hz": 27.16,
+  "tracked_hz": 27.16,
+  "drift_percent": 1.5,
+  "seconds": 3.645,
+  "seam": 0.728,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   0.5,
+   4.3
+  ],
+  "desc": "High strung hybrid drive idle: motor whine over the performance engine",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  },
+  "whine": {
+   "layer": "_whine_idle",
+   "hz": 266.95,
+   "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "cut": [
+    28.5,
+    32.5
+   ],
+   "licence": {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+    "title": "Skytrain Acceleration FS.wav",
+    "creator": "Sailor55",
+    "source": "Freesound",
+    "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+    "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true,
+    "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+    "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+    "seconds": 67.430771,
+    "codec": "mp3",
+    "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+   }
+  },
+  "engine_layer": "eng_idle"
+ },
+ "eng_elec_low": {
+  "name": "eng_elec_low",
+  "hz": 66.57,
+  "tracked_hz": 66.57,
+  "drift_percent": 17.8,
+  "seconds": 10.08,
+  "seam": 0.452,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   9.0,
+   10.0
+  ],
+  "desc": "High strung hybrid drive low revs: motor whine over the engine",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  },
+  "whine": {
+   "layer": "_whine_low",
+   "hz": 290.96,
+   "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "cut": [
+    38.0,
+    48.0
+   ],
+   "licence": {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+    "title": "Skytrain Acceleration FS.wav",
+    "creator": "Sailor55",
+    "source": "Freesound",
+    "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+    "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true,
+    "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+    "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+    "seconds": 67.430771,
+    "codec": "mp3",
+    "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+   }
+  },
+  "engine_layer": "eng_low"
+ },
+ "eng_elec_mid": {
+  "name": "eng_elec_mid",
+  "hz": 99.1,
+  "tracked_hz": 33.03,
+  "drift_percent": 13.2,
+  "seconds": 2.846,
+  "seam": 0.801,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   13.5,
+   15.0
+  ],
+  "desc": "High strung hybrid drive mid revs: rising motor whine over the engine",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  },
+  "whine": {
+   "layer": "_whine_mid",
+   "hz": 415.03,
+   "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "cut": [
+    18.6,
+    21.0
+   ],
+   "licence": {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+    "title": "Skytrain Acceleration FS.wav",
+    "creator": "Sailor55",
+    "source": "Freesound",
+    "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+    "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true,
+    "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+    "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+    "seconds": 67.430771,
+    "codec": "mp3",
+    "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+   }
+  },
+  "engine_layer": "eng_mid"
+ },
+ "eng_elec_high": {
+  "name": "eng_elec_high",
+  "hz": 135.4,
+  "tracked_hz": 135.4,
+  "drift_percent": 7.4,
+  "seconds": 1.676,
+  "seam": 0.054,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   17.7,
+   19.5
+  ],
+  "desc": "High strung hybrid drive high revs: high motor whine over the engine",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  },
+  "whine": {
+   "layer": "_whine_high",
+   "hz": 674.03,
+   "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "cut": [
+    21.6,
+    23.6
+   ],
+   "licence": {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+    "title": "Skytrain Acceleration FS.wav",
+    "creator": "Sailor55",
+    "source": "Freesound",
+    "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+    "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true,
+    "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+    "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+    "seconds": 67.430771,
+    "codec": "mp3",
+    "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+   }
+  },
+  "engine_layer": "eng_high"
+ },
+ "eng_elec_overrun": {
+  "name": "eng_elec_overrun",
+  "hz": 128.97,
+  "tracked_hz": 85.98,
+  "drift_percent": 13.4,
+  "seconds": 3.978,
+  "seam": 0.039,
+  "source": "engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+  "cut": [
+   20.0,
+   21.4
+  ],
+  "desc": "High strung hybrid drive overrun: coasting motor whine over the engine",
+  "licence": {
+   "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/audi-a4-allroad-20tfsi-engine-rpm-ramp-fast-mono-freesound-425384.mp3",
+   "title": "audi a4 allroad 20TFSI engine rpm ramp fast mono.wav",
+   "creator": "Soundholder",
+   "source": "Freesound",
+   "source_page": "https://freesound.org/people/Soundholder/sounds/425384/",
+   "file_url": "https://cdn.freesound.org/previews/425/425384_4421503-hq.mp3",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "credit_required": true,
+   "credit_line": "\"audi a4 allroad 20TFSI engine rpm ramp fast mono.wav\" by Soundholder (https://freesound.org/people/Soundholder/sounds/425384/), licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+   "licence_checked_on": "the Freesound page, 2026-12-14T21:42:13.959Z",
+   "openverse_id": "f82ed894-12a9-48c4-9d89-351ff7a5a780",
+   "seconds": 33.194667,
+   "codec": "mp3",
+   "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+  },
+  "whine": {
+   "layer": "_whine_overrun",
+   "hz": 279.29,
+   "source": "engine/skytrain-acceleration-fs-freesound-87317.mp3",
+   "cut": [
+    49.5,
+    53.5
+   ],
+   "licence": {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/engine/skytrain-acceleration-fs-freesound-87317.mp3",
+    "title": "Skytrain Acceleration FS.wav",
+    "creator": "Sailor55",
+    "source": "Freesound",
+    "source_page": "https://freesound.org/people/Sailor55/sounds/87317/",
+    "file_url": "https://cdn.freesound.org/previews/87/87317_529600-hq.mp3",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true,
+    "credit_line": "\"Skytrain Acceleration FS.wav\" by Sailor55 (https://freesound.org/people/Sailor55/sounds/87317/), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:40:41.918Z",
+    "openverse_id": "8e8cf4af-7fdd-441b-8264-b1c217ab8480",
+    "seconds": 67.430771,
+    "codec": "mp3",
+    "note": "CC BY: put the credit line in the video description; if you changed the sound, add \"edited\". A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from."
+   }
+  },
+  "engine_layer": "eng_overrun"
+ }
+}

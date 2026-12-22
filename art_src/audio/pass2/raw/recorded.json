@@ -1,0 +1,762 @@
+{
+ "hover_turbine": {
+  "name": "hover_turbine",
+  "kind": "loop",
+  "desc": "Hover turbine: a recorded jet turbine at speed, whine over the roar",
+  "seconds": 4.45,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/hover/jet-turbine-noise-freesound-205581.mp3",
+    "title": "Jet Turbine Noise.flac",
+    "creator": "qubodup",
+    "source": "hover/jet-turbine-noise-freesound-205581.mp3",
+    "source_page": "https://freesound.org/people/qubodup/sounds/205581/",
+    "file_url": "https://cdn.freesound.org/previews/205/205581_71257-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Jet Turbine Noise.flac\" by qubodup (https://freesound.org/people/qubodup/sounds/205581/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:39:47.045Z",
+    "openverse_id": "a4e62dec-001e-4176-b51c-35b437120d02",
+    "seconds": 68.105021,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     63.2,
+     67.9
+    ]
+   }
+  ],
+  "seam": 0.484,
+  "hz": 2510.0
+ },
+ "hover_hum": {
+  "name": "hover_hum",
+  "kind": "loop",
+  "desc": "Hover hum: a recorded turbine motor an octave down, low passed",
+  "seconds": 16.1,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/hover/motor-turbine-loud-mono-freesound-637714.mp3",
+    "title": "motor turbine loud mono.flac",
+    "creator": "kyles",
+    "source": "hover/motor-turbine-loud-mono-freesound-637714.mp3",
+    "source_page": "https://freesound.org/people/kyles/sounds/637714/",
+    "file_url": "https://cdn.freesound.org/previews/637/637714_612689-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"motor turbine loud mono.flac\" by kyles (https://freesound.org/people/kyles/sounds/637714/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:40:00.267Z",
+    "openverse_id": "9e1ec06e-cbcd-4709-b886-5b64da35f2dc",
+    "seconds": 30.730708,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     0.4,
+     8.6
+    ]
+   }
+  ],
+  "seam": 0.246,
+  "hz": 502.0
+ },
+ "tyre_squeal_light": {
+  "name": "tyre_squeal_light",
+  "kind": "loop",
+  "desc": "Tyre squeal, light: a recorded Chrysler LHS squeal at its softest steady part",
+  "seconds": 3.2,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/tyre/chrysler-lhs-tire-squeal-01-04-25-2009-freesound-71736.mp3",
+    "title": "Chrysler LHS tire squeal 01 (04-25-2009).wav",
+    "creator": "audible-edge",
+    "source": "tyre/chrysler-lhs-tire-squeal-01-04-25-2009-freesound-71736.mp3",
+    "source_page": "https://freesound.org/people/audible-edge/sounds/71736/",
+    "file_url": "https://cdn.freesound.org/previews/71/71736_995351-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Chrysler LHS tire squeal 01 (04-25-2009).wav\" by audible-edge (https://freesound.org/people/audible-edge/sounds/71736/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:53:49.829Z",
+    "openverse_id": "d5854264-af21-436d-9108-a9e49d7b32e0",
+    "seconds": 9.996188,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     0.5,
+     3.9
+    ]
+   }
+  ],
+  "seam": 0.421
+ },
+ "tyre_squeal": {
+  "name": "tyre_squeal",
+  "kind": "loop",
+  "desc": "Tyre squeal, mid: a recorded Chrysler LHS squeal, its steady middle",
+  "seconds": 2.5,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/tyre/chrysler-lhs-tire-squeal-01-04-25-2009-freesound-71736.mp3",
+    "title": "Chrysler LHS tire squeal 01 (04-25-2009).wav",
+    "creator": "audible-edge",
+    "source": "tyre/chrysler-lhs-tire-squeal-01-04-25-2009-freesound-71736.mp3",
+    "source_page": "https://freesound.org/people/audible-edge/sounds/71736/",
+    "file_url": "https://cdn.freesound.org/previews/71/71736_995351-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Chrysler LHS tire squeal 01 (04-25-2009).wav\" by audible-edge (https://freesound.org/people/audible-edge/sounds/71736/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:53:49.829Z",
+    "openverse_id": "d5854264-af21-436d-9108-a9e49d7b32e0",
+    "seconds": 9.996188,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     4.9,
+     7.6
+    ]
+   }
+  ],
+  "seam": 0.034
+ },
+ "tyre_squeal_heavy": {
+  "name": "tyre_squeal_heavy",
+  "kind": "loop",
+  "desc": "Tyre squeal, heavy: a recorded Chrysler LHS squeal at full lock with its loud peaks",
+  "seconds": 4.15,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/tyre/chrysler-lhs-tire-squeal-02-04-25-2009-freesound-71737.mp3",
+    "title": "Chrysler LHS tire squeal 02 (04-25-2009).wav",
+    "creator": "audible-edge",
+    "source": "tyre/chrysler-lhs-tire-squeal-02-04-25-2009-freesound-71737.mp3",
+    "source_page": "https://freesound.org/people/audible-edge/sounds/71737/",
+    "file_url": "https://cdn.freesound.org/previews/71/71737_995351-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Chrysler LHS tire squeal 02 (04-25-2009).wav\" by audible-edge (https://freesound.org/people/audible-edge/sounds/71737/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:53:54.113Z",
+    "openverse_id": "de4f3e1c-f464-45fd-b741-7566c497646f",
+    "seconds": 11.141667,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     3.0,
+     7.4
+    ]
+   }
+  ],
+  "seam": 0.054
+ },
+ "road_tarmac": {
+  "name": "road_tarmac",
+  "kind": "loop",
+  "desc": "Road roll on tarmac: recorded road noise inside a moving car",
+  "seconds": 11.4,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/road/inside-car-noise-while-driving-freesound-439311.mp3",
+    "title": "Inside Car Noise While Driving",
+    "creator": "jackthemurray",
+    "source": "road/inside-car-noise-while-driving-freesound-439311.mp3",
+    "source_page": "https://freesound.org/people/jackthemurray/sounds/439311/",
+    "file_url": "https://cdn.freesound.org/previews/439/439311_5618682-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Inside Car Noise While Driving\" by jackthemurray (https://freesound.org/people/jackthemurray/sounds/439311/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:54:47.214Z",
+    "openverse_id": "1bca5bea-6d91-411a-8654-b20026fd0ebc",
+    "seconds": 52.277333,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     10.0,
+     22.0
+    ]
+   }
+  ],
+  "seam": 0.217
+ },
+ "road_gravel": {
+  "name": "road_gravel",
+  "kind": "loop",
+  "desc": "Road roll on gravel: a recorded car tyre rolling on gravel, close",
+  "seconds": 11.4,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/road/car-tire-on-gravel-rear-cu-blyth-21-6-12-freesound-577504.mp3",
+    "title": "car tire on gravel rear cu blyth 21 6 12.flac",
+    "creator": "TRP",
+    "source": "road/car-tire-on-gravel-rear-cu-blyth-21-6-12-freesound-577504.mp3",
+    "source_page": "https://freesound.org/people/TRP/sounds/577504/",
+    "file_url": "https://cdn.freesound.org/previews/577/577504_97550-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"car tire on gravel rear cu blyth 21 6 12.flac\" by TRP (https://freesound.org/people/TRP/sounds/577504/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:54:29.022Z",
+    "openverse_id": "14ed8809-d70c-409e-b668-2f9a4ec6bf89",
+    "seconds": 55.376354,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     16.0,
+     28.0
+    ]
+   }
+  ],
+  "seam": 0.071
+ },
+ "wind_rush": {
+  "name": "wind_rush",
+  "kind": "loop",
+  "desc": "Wind rush at speed: recorded strong wind gusts over open land",
+  "seconds": 15.0,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/atm-ext-openfarmlanddaystrongwindgustsmidpartshelt-freesound-487542.mp3",
+    "title": "ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav",
+    "creator": "tbsound101",
+    "source": "ambience/atm-ext-openfarmlanddaystrongwindgustsmidpartshelt-freesound-487542.mp3",
+    "source_page": "https://freesound.org/people/tbsound101/sounds/487542/",
+    "file_url": "https://cdn.freesound.org/previews/487/487542_10432520-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav\" by tbsound101 (https://freesound.org/people/tbsound101/sounds/487542/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:58:34.759Z",
+    "openverse_id": "3104fb1f-c51a-4c0f-adaf-31ee47367c39",
+    "seconds": 116.696417,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     40.0,
+     56.0
+    ]
+   }
+  ],
+  "seam": 0.222
+ },
+ "gravel_spray": {
+  "name": "gravel_spray",
+  "kind": "oneshot",
+  "desc": "Gravel spray: a burst of recorded gravel under a tyre",
+  "seconds": 1.4,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/road/car-tire-on-gravel-rear-cu-blyth-21-6-12-freesound-577504.mp3",
+    "title": "car tire on gravel rear cu blyth 21 6 12.flac",
+    "creator": "TRP",
+    "source": "road/car-tire-on-gravel-rear-cu-blyth-21-6-12-freesound-577504.mp3",
+    "source_page": "https://freesound.org/people/TRP/sounds/577504/",
+    "file_url": "https://cdn.freesound.org/previews/577/577504_97550-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"car tire on gravel rear cu blyth 21 6 12.flac\" by TRP (https://freesound.org/people/TRP/sounds/577504/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:54:29.022Z",
+    "openverse_id": "14ed8809-d70c-409e-b668-2f9a4ec6bf89",
+    "seconds": 55.376354,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     17.0,
+     18.4
+    ]
+   }
+  ]
+ },
+ "scrape_loop": {
+  "name": "scrape_loop",
+  "kind": "loop",
+  "desc": "Wall slide: a recorded long metal scrape, looped",
+  "seconds": 5.4,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/impact/long-metal-scrape-03-freesound-337829.mp3",
+    "title": "long-metal-scrape-03.wav",
+    "creator": "newagesoup",
+    "source": "impact/long-metal-scrape-03-freesound-337829.mp3",
+    "source_page": "https://freesound.org/people/newagesoup/sounds/337829/",
+    "file_url": "https://cdn.freesound.org/previews/337/337829_4067257-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"long-metal-scrape-03.wav\" by newagesoup (https://freesound.org/people/newagesoup/sounds/337829/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:06:50.978Z",
+    "openverse_id": "77a31d06-abec-4562-a0e6-9c104a5bcdf8",
+    "seconds": 10.173646,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     3.3,
+     9.0
+    ]
+   }
+  ],
+  "seam": 0.399
+ },
+ "crash_metal": {
+  "name": "crash_metal",
+  "kind": "oneshot",
+  "desc": "Metal crunch: a recorded car crash metal sweetener (craigsmith)",
+  "seconds": 3.6,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/impact/s36-08-car-crash-metal-sweetener-freesound-675469.mp3",
+    "title": "S36-08 Car crash metal sweetener.wav",
+    "creator": "craigsmith",
+    "source": "impact/s36-08-car-crash-metal-sweetener-freesound-675469.mp3",
+    "source_page": "https://freesound.org/people/craigsmith/sounds/675469/",
+    "file_url": "https://cdn.freesound.org/previews/675/675469_2524442-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"S36-08 Car crash metal sweetener.wav\" by craigsmith (https://freesound.org/people/craigsmith/sounds/675469/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:56:31.863Z",
+    "openverse_id": "47a66975-a8a4-4451-b429-e53cf4dfda7c",
+    "seconds": 3.870042,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     0.0,
+     3.6
+    ]
+   }
+  ]
+ },
+ "glass_break": {
+  "name": "glass_break",
+  "kind": "oneshot",
+  "desc": "Glass break: recorded breaking glass",
+  "seconds": 1.45,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/impact/glass-break-1-freesound-371094.mp3",
+    "title": "Glass Break 1.wav",
+    "creator": "mccormick_iain",
+    "source": "impact/glass-break-1-freesound-371094.mp3",
+    "source_page": "https://freesound.org/people/mccormick_iain/sounds/371094/",
+    "file_url": "https://cdn.freesound.org/previews/371/371094_6901532-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Glass Break 1.wav\" by mccormick_iain (https://freesound.org/people/mccormick_iain/sounds/371094/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:56:33.398Z",
+    "openverse_id": "dda52f56-93f9-446f-8dd8-f89c3e8dc757",
+    "seconds": 1.8,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     0.15,
+     1.6
+    ]
+   }
+  ]
+ },
+ "bump_metal": {
+  "name": "bump_metal",
+  "kind": "oneshot",
+  "desc": "Light bump: a recorded impact on metal, cut short",
+  "seconds": 1.2,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/impact/impact-on-metal-freesound-726486.mp3",
+    "title": "Impact on metal",
+    "creator": "JoMungus",
+    "source": "impact/impact-on-metal-freesound-726486.mp3",
+    "source_page": "https://freesound.org/people/JoMungus/sounds/726486/",
+    "file_url": "https://cdn.freesound.org/previews/726/726486_11865776-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Impact on metal\" by JoMungus (https://freesound.org/people/JoMungus/sounds/726486/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:56:35.803Z",
+    "openverse_id": "abb131ee-fbf9-4429-b471-03ccafbbf4c5",
+    "seconds": 2.159002,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     0.0,
+     1.2
+    ]
+   }
+  ]
+ },
+ "amb_saltline": {
+  "name": "amb_saltline",
+  "kind": "loop",
+  "desc": "Saltline bed: recorded wind over open farmland, sea and gulls, a distant compressor",
+  "seconds": 30.0,
+  "channels": 2,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/atm-ext-openfarmlanddaystrongwindgustsmidpartshelt-freesound-487542.mp3",
+    "title": "ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav",
+    "creator": "tbsound101",
+    "source": "ambience/atm-ext-openfarmlanddaystrongwindgustsmidpartshelt-freesound-487542.mp3",
+    "source_page": "https://freesound.org/people/tbsound101/sounds/487542/",
+    "file_url": "https://cdn.freesound.org/previews/487/487542_10432520-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"ATM_EXT_OpenFarmlandDayStrongWindGustsMidPartShelteredHillsideBusstopREJ_644ST081019T05.wav\" by tbsound101 (https://freesound.org/people/tbsound101/sounds/487542/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T21:58:34.759Z",
+    "openverse_id": "3104fb1f-c51a-4c0f-adaf-31ee47367c39",
+    "seconds": 116.696417,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     20.0,
+     52.0
+    ]
+   },
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/sea-and-seagull-wave-freesound-410323.mp3",
+    "title": "Sea and Seagull, wave",
+    "creator": "suukadi",
+    "source": "ambience/sea-and-seagull-wave-freesound-410323.mp3",
+    "source_page": "https://freesound.org/people/suukadi/sounds/410323/",
+    "file_url": "https://cdn.freesound.org/previews/410/410323_7968027-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Sea and Seagull, wave\" by suukadi (https://freesound.org/people/suukadi/sounds/410323/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:00:46.877Z",
+    "openverse_id": "16628ea6-fccd-447d-8c94-fb912c312987",
+    "seconds": 70.061474,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     8.0,
+     40.0
+    ]
+   },
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3",
+    "title": "Industrial-compressor.wav",
+    "creator": "Astounded",
+    "source": "ambience/industrial-compressor-freesound-478118.mp3",
+    "source_page": "https://freesound.org/people/Astounded/sounds/478118/",
+    "file_url": "https://cdn.freesound.org/previews/478/478118_10201334-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:08.143Z",
+    "openverse_id": "621e6f1c-74c3-491a-ba89-95c6b6096b6c",
+    "seconds": 65.029771,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     18.0,
+     50.0
+    ]
+   }
+  ],
+  "seam": 0.357,
+  "group": "ambience"
+ },
+ "amb_city": {
+  "name": "amb_city",
+  "kind": "loop",
+  "desc": "City street bed: recorded busy city traffic, horns and people",
+  "seconds": 28.0,
+  "channels": 2,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/busy-city-05-freesound-462494.mp3",
+    "title": "busy city 05",
+    "creator": "rucisko",
+    "source": "ambience/busy-city-05-freesound-462494.mp3",
+    "source_page": "https://freesound.org/people/rucisko/sounds/462494/",
+    "file_url": "https://cdn.freesound.org/previews/462/462494_2978883-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"busy city 05\" by rucisko (https://freesound.org/people/rucisko/sounds/462494/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:40.882Z",
+    "openverse_id": "a2591c85-1936-4386-98b5-62977d9aa4dc",
+    "seconds": 60.824671,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     0.0,
+     30.0
+    ]
+   }
+  ],
+  "seam": 0.445,
+  "group": "ambience"
+ },
+ "amb_crowd": {
+  "name": "amb_crowd",
+  "kind": "loop",
+  "desc": "Grandstand bed: a recorded football crowd, steady",
+  "seconds": 28.0,
+  "channels": 2,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3",
+    "title": "19 Football Crowd - Reaction To Goal.flac",
+    "creator": "D.jones",
+    "source": "ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3",
+    "source_page": "https://freesound.org/people/D.jones/sounds/528799/",
+    "file_url": "https://cdn.freesound.org/previews/528/528799_11431915-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"19 Football Crowd - Reaction To Goal.flac\" by D.jones (https://freesound.org/people/D.jones/sounds/528799/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:00:05.987Z",
+    "openverse_id": "6b7c55b5-7bd8-4def-93f0-fd6817be8873",
+    "seconds": 93.173333,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     12.0,
+     42.0
+    ]
+   }
+  ],
+  "seam": 0.184,
+  "group": "ambience"
+ },
+ "crowd_cheer": {
+  "name": "crowd_cheer",
+  "kind": "oneshot",
+  "desc": "Cheer swell: a recorded crowd roaring up and settling",
+  "seconds": 8.0,
+  "channels": 2,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3",
+    "title": "19 Football Crowd - Reaction To Goal.flac",
+    "creator": "D.jones",
+    "source": "ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3",
+    "source_page": "https://freesound.org/people/D.jones/sounds/528799/",
+    "file_url": "https://cdn.freesound.org/previews/528/528799_11431915-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"19 Football Crowd - Reaction To Goal.flac\" by D.jones (https://freesound.org/people/D.jones/sounds/528799/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:00:05.987Z",
+    "openverse_id": "6b7c55b5-7bd8-4def-93f0-fd6817be8873",
+    "seconds": 93.173333,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     1.0,
+     9.0
+    ]
+   }
+  ]
+ },
+ "amb_pit": {
+  "name": "amb_pit",
+  "kind": "loop",
+  "desc": "Pit garage bed: a recorded compressor with impact wrench bursts",
+  "seconds": 22.5,
+  "channels": 2,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3",
+    "title": "Industrial-compressor.wav",
+    "creator": "Astounded",
+    "source": "ambience/industrial-compressor-freesound-478118.mp3",
+    "source_page": "https://freesound.org/people/Astounded/sounds/478118/",
+    "file_url": "https://cdn.freesound.org/previews/478/478118_10201334-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:08.143Z",
+    "openverse_id": "621e6f1c-74c3-491a-ba89-95c6b6096b6c",
+    "seconds": 65.029771,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     20.0,
+     44.0
+    ]
+   },
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/impact-wrench-freesound-458855.mp3",
+    "title": "IMPACT WRENCH",
+    "creator": "SamuelGremaud",
+    "source": "ambience/impact-wrench-freesound-458855.mp3",
+    "source_page": "https://freesound.org/people/SamuelGremaud/sounds/458855/",
+    "file_url": "https://cdn.freesound.org/previews/458/458855_8031303-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"IMPACT WRENCH\" by SamuelGremaud (https://freesound.org/people/SamuelGremaud/sounds/458855/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:22.079Z",
+    "openverse_id": "ca5866fe-66a5-486d-a334-c845ad164abc",
+    "seconds": 41.656875,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     7.0,
+     12.0
+    ]
+   }
+  ],
+  "seam": 0.443,
+  "group": "ambience"
+ },
+ "amb_startline": {
+  "name": "amb_startline",
+  "kind": "loop",
+  "desc": "Start line bed: a recorded crowd further off, pit tools behind",
+  "seconds": 20.0,
+  "channels": 2,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3",
+    "title": "19 Football Crowd - Reaction To Goal.flac",
+    "creator": "D.jones",
+    "source": "ambience/19-football-crowd-reaction-to-goal-freesound-528799.mp3",
+    "source_page": "https://freesound.org/people/D.jones/sounds/528799/",
+    "file_url": "https://cdn.freesound.org/previews/528/528799_11431915-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"19 Football Crowd - Reaction To Goal.flac\" by D.jones (https://freesound.org/people/D.jones/sounds/528799/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:00:05.987Z",
+    "openverse_id": "6b7c55b5-7bd8-4def-93f0-fd6817be8873",
+    "seconds": 93.173333,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     44.0,
+     66.0
+    ]
+   },
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3",
+    "title": "Industrial-compressor.wav",
+    "creator": "Astounded",
+    "source": "ambience/industrial-compressor-freesound-478118.mp3",
+    "source_page": "https://freesound.org/people/Astounded/sounds/478118/",
+    "file_url": "https://cdn.freesound.org/previews/478/478118_10201334-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:08.143Z",
+    "openverse_id": "621e6f1c-74c3-491a-ba89-95c6b6096b6c",
+    "seconds": 65.029771,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     20.0,
+     44.0
+    ]
+   },
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/impact-wrench-freesound-458855.mp3",
+    "title": "IMPACT WRENCH",
+    "creator": "SamuelGremaud",
+    "source": "ambience/impact-wrench-freesound-458855.mp3",
+    "source_page": "https://freesound.org/people/SamuelGremaud/sounds/458855/",
+    "file_url": "https://cdn.freesound.org/previews/458/458855_8031303-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"IMPACT WRENCH\" by SamuelGremaud (https://freesound.org/people/SamuelGremaud/sounds/458855/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:22.079Z",
+    "openverse_id": "ca5866fe-66a5-486d-a334-c845ad164abc",
+    "seconds": 41.656875,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     7.0,
+     12.0
+    ]
+   }
+  ],
+  "seam": 0.473,
+  "group": "ambience"
+ },
+ "amb_machinery": {
+  "name": "amb_machinery",
+  "kind": "loop",
+  "desc": "Machinery emitter: a recorded industrial compressor",
+  "seconds": 23.0,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/industrial-compressor-freesound-478118.mp3",
+    "title": "Industrial-compressor.wav",
+    "creator": "Astounded",
+    "source": "ambience/industrial-compressor-freesound-478118.mp3",
+    "source_page": "https://freesound.org/people/Astounded/sounds/478118/",
+    "file_url": "https://cdn.freesound.org/previews/478/478118_10201334-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Industrial-compressor.wav\" by Astounded (https://freesound.org/people/Astounded/sounds/478118/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:01:08.143Z",
+    "openverse_id": "621e6f1c-74c3-491a-ba89-95c6b6096b6c",
+    "seconds": 65.029771,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     18.0,
+     42.0
+    ]
+   }
+  ],
+  "seam": 0.107,
+  "group": "ambience"
+ },
+ "amb_gulls": {
+  "name": "amb_gulls",
+  "kind": "loop",
+  "desc": "Water and gulls emitter: recorded sea wash and seagulls",
+  "seconds": 24.5,
+  "channels": 1,
+  "sources": [
+   {
+    "file": "/Users/shadow/Documents/AI Code/anyplay/code/games/unleashed/art_src/audio/recorded/ambience/sea-and-seagull-wave-freesound-410323.mp3",
+    "title": "Sea and Seagull, wave",
+    "creator": "suukadi",
+    "source": "ambience/sea-and-seagull-wave-freesound-410323.mp3",
+    "source_page": "https://freesound.org/people/suukadi/sounds/410323/",
+    "file_url": "https://cdn.freesound.org/previews/410/410323_7968027-hq.mp3",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false,
+    "credit_line": "none needed (CC0); optional: \"Sea and Seagull, wave\" by suukadi (https://freesound.org/people/suukadi/sounds/410323/)",
+    "licence_checked_on": "the Freesound page, 2026-12-14T22:00:46.877Z",
+    "openverse_id": "16628ea6-fccd-447d-8c94-fb912c312987",
+    "seconds": 70.061474,
+    "codec": "mp3",
+    "note": "A free licence does not stop a Content ID claim by someone who registered the same sound; keep this file as the record of where it came from.",
+    "cut": [
+     40.0,
+     66.0
+    ]
+   }
+  ],
+  "seam": 0.017,
+  "group": "ambience"
+ }
+}

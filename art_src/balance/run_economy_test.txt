@@ -1,0 +1,10 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+session sim (400 runs): coins avg 4398 (min 3040, max 6210, range 3500-4700); Embers avg 90 (min 60, max 127, range 60-100); 65% inside coins, 78% inside Embers, 64% both
+worked example (new player at Pro, 12 events an hour, simulated here vs DESIGN.md section 6):
+  hour | earned coins (design) | earned Embers (design) | owns cars | left coins/Embers | stars | district | Blade/Lumen mastery | tuned cars | cosmetics coins | ranks Afterglow/Phase Step
+     1 |  12527 ( 11000) |   261 (  230) | 3 |   3527 /   81 |  14 | D2 | 3 / 0 | 1 |      0 | 1 / 1   Knockout wins 0, D4 finale false
+     5 |  70593 ( 65000) |  1398 ( 1250) | 7 |  12593 /  208 |  26 | D3 | 5 / 0 | 1 |      0 | 1 / 1   Knockout wins 2, D4 finale false
+     6 |  88425 ( 65000) |  1676 ( 1250) | 7 |  24725 /  486 |  30 | D4 | 5 / 3 | 1 |   5700 | 1 / 1   Knockout wins 4, D4 finale false
+    20 | 304720 (300000) |  5965 ( 5600) | 9 | 149020 /  625 |  47 | D5 | 5 / 10 | 5 |  23700 | 3 / 2   Knockout wins 5, D4 finale false
+ECONOMY PASS 2969 checks

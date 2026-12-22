@@ -1,0 +1,47 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+     Afterglow      lumen     off 37.157 s  on 37.003 s  gain +0.41%  (limit 1.5%)  uses 0  wall hits 0/0
+     Late Apex      wraith    off 37.207 s  on 36.950 s  gain +0.69%  (limit 1.5%)  uses 0  wall hits 0/0
+     Phase Step     mantis    off 40.990 s  on 41.727 s  gain -1.80%  (limit 1.5%)  uses 6  wall hits 0/0
+     Bulwark        cinder    off 37.083 s  on 37.463 s  gain -1.02%  (limit 1.5%)  uses 6  wall hits 5/3
+     Overdrive      tempest   off 36.973 s  on 36.953 s  gain +0.05%  (limit 1.5%)  uses 0  wall hits 0/0
+     Updraft        halo      off 40.437 s  on 40.237 s  gain +0.49%  (limit 1.5%)  uses 6  wall hits 0/0
+     Echo Charge    meridian  off 38.463 s  on 38.053 s  gain +1.07%  (limit 1.5%)  uses 0  wall hits 0/0
+     Ion Lance      meridian  off 37.983 s  on 38.277 s  gain -0.77%  (limit 1.5%)  uses 6  wall hits 20/20
+     Ghostline      zenith    off 40.190 s  on 40.070 s  gain +0.30%  (limit 1.5%)  uses 0  wall hits 0/0
+     Slingshot      zenith    off 40.547 s  on 40.550 s  gain -0.01%  (limit 1.5%)  uses 6  wall hits 4/0
+     Meridian pair  meridian  off 39.837 s  on 39.890 s  gain -0.13%  (limit 2.5%)  uses 6  wall hits 20/20
+     Zenith pair    zenith    off 40.547 s  on 40.483 s  gain +0.16%  (limit 2.5%)  uses 6  wall hits 4/11
+
+     | Skill          | Car       | Flying lap off | on (Rank III) | Gain    | Limit |
+     |----------------|-----------|----------------|---------------|---------|-------|
+     | Afterglow      | lumen     |       37.157 s |      37.003 s |  +0.41% |  1.5% |
+     | Late Apex      | wraith    |       37.207 s |      36.950 s |  +0.69% |  1.5% |
+     | Phase Step     | mantis    |       40.990 s |      41.727 s |  -1.80% |  1.5% |
+     | Bulwark        | cinder    |       37.083 s |      37.463 s |  -1.02% |  1.5% |
+     | Overdrive      | tempest   |       36.973 s |      36.953 s |  +0.05% |  1.5% |
+     | Updraft        | halo      |       40.437 s |      40.237 s |  +0.49% |  1.5% |
+     | Echo Charge    | meridian  |       38.463 s |      38.053 s |  +1.07% |  1.5% |
+     | Ion Lance      | meridian  |       37.983 s |      38.277 s |  -0.77% |  1.5% |
+     | Ghostline      | zenith    |       40.190 s |      40.070 s |  +0.30% |  1.5% |
+     | Slingshot      | zenith    |       40.547 s |      40.550 s |  -0.01% |  1.5% |
+     | Meridian pair  | meridian  |       39.837 s |      39.890 s |  -0.13% |  2.5% |
+     | Zenith pair    | zenith    |       40.547 s |      40.483 s |  +0.16% |  2.5% |
+
+ok   Afterglow gains at most 1.5% of lap time at Rank III (+0.41% (37.157 s to 37.003 s))
+ok   Late Apex gains at most 1.5% of lap time at Rank III (+0.69% (37.207 s to 36.950 s))
+ok   Phase Step gains at most 1.5% of lap time at Rank III (-1.80% (40.990 s to 41.727 s))
+ok   Bulwark gains at most 1.5% of lap time at Rank III (-1.02% (37.083 s to 37.463 s))
+ok   Overdrive gains at most 1.5% of lap time at Rank III (+0.05% (36.973 s to 36.953 s))
+ok   Updraft gains at most 1.5% of lap time at Rank III (+0.49% (40.437 s to 40.237 s))
+ok   Echo Charge gains at most 1.5% of lap time at Rank III (+1.07% (38.463 s to 38.053 s))
+ok   Ion Lance gains at most 1.5% of lap time at Rank III (-0.77% (37.983 s to 38.277 s))
+ok   Ghostline gains at most 1.5% of lap time at Rank III (+0.30% (40.190 s to 40.070 s))
+ok   Slingshot gains at most 1.5% of lap time at Rank III (-0.01% (40.547 s to 40.550 s))
+ok   Meridian pair gains at most 2.5% of lap time at Rank III (-0.13% (39.837 s to 39.890 s))
+ok   Zenith pair gains at most 2.5% of lap time at Rank III (+0.16% (40.547 s to 40.483 s))
+BALANCE PASS 12 checks
+WARNING: 3 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 1 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

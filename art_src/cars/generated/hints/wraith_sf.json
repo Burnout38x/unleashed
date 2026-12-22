@@ -1,0 +1,15 @@
+{
+ "note": "Wraith, from a Sketchfab model by Max Hordin (CC BY). Written by art_src/cars/sketchfab/tools/sf_build.py.",
+ "length_m": 4.5,
+ "paint_default": "#0b0c0f",
+ "maker": "kelvane",
+ "model_cell": "model_wraith",
+ "roster_id": "wraith",
+ "rim_ratio": 0.8,
+ "wheel_design": {
+  "spokes": 8,
+  "split": false
+ },
+ "arch_gap": 0.03,
+ "crease_deg": 38
+}

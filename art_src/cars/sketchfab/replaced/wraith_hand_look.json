@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "note": "Look data only for Wraith (late braker, epic, wheels): models per level of detail, texture sets, material slots, paints, node names. Stats live in roster/cars.json. Read by cars/car_look.gd. Built by art_src/cars/make_wraith.py on art_src/cars/carkit.py (written by its LOOK setting). Shown at 4.45 m (model metres x 4.45 / 4.6).",
+ "id": "wraith",
+ "lods": [
+  "res://games/unleashed/models/wraith/wraith_lod0.glb",
+  "res://games/unleashed/models/wraith/wraith_lod1.glb",
+  "res://games/unleashed/models/wraith/wraith_lod2.glb",
+  "res://games/unleashed/models/wraith/wraith_lod3.glb"
+ ],
+ "lod_triangles": [
+  80000,
+  30000,
+  15000,
+  5000
+ ],
+ "detail_note": "Detail steps: -3 photo_400k, -2 race_250k, -1 race_150k, 0..3 the lods. 'camera' is the camera car per tier, 'garage' the garage and photo car per tier (DESIGN.md section 10). Near cars use one step lower than the camera car, far cars the last lod. A top model that is not installed falls back to LOD0.",
+ "detail": {
+  "camera": {
+   "low": 2,
+   "medium": 1,
+   "high": 0,
+   "ultra": -1,
+   "apex": -2
+  },
+  "garage": {
+   "low": 1,
+   "medium": 1,
+   "high": -1,
+   "ultra": -1,
+   "apex": -3
+  }
+ },
+ "occlusion": {
+  "desktop": "res://games/unleashed/models/wraith/wraith_ao_2048.png",
+  "phone": "res://games/unleashed/models/wraith/wraith_ao_512.png",
+  "top": "res://games/unleashed/models/wraith/wraith_ao_4096.png"
+ },
+ "normal": {
+  "desktop": "res://games/unleashed/models/wraith/wraith_normal_2048.png",
+  "phone": "res://games/unleashed/models/wraith/wraith_normal_512.png",
+  "top": "res://games/unleashed/models/wraith/wraith_normal_4096.png"
+ },
+ "rough_metal": {
+  "desktop": "res://games/unleashed/models/wraith/wraith_rough_metal_2048.png",
+  "phone": "res://games/unleashed/models/wraith/wraith_rough_metal_512.png",
+  "top": "res://games/unleashed/models/wraith/wraith_rough_metal_4096.png"
+ },
+ "texture_sets": {
+  "low": "phone",
+  "medium": "phone",
+  "high": "desktop",
+  "ultra": "top",
+  "apex": "top"
+ },
+ "default_paint": "#121418",
+ "paints": [
+  "#121418",
+  "#2b2f36",
+  "#3a3f46",
+  "#5c1a1a",
+  "#1c3f7a",
+  "#b9b4a8"
+ ],
+ "length_m": 4.45,
+ "model_length": 4.6,
+ "model_dimensions": [
+  2.009,
+  1.125,
+  4.6
+ ],
+ "model_wheel_radius": 0.375,
+ "model_light_mount": [
+  0.0,
+  0.436,
+  2.25
+ ],
+ "lights": {
+  "nose": "white light blade across the low nose, projector headlamps either side",
+  "tail": "ember slit across the full width of the high tail; the tail blade's trailing edge is a third brake light",
+  "seams": "two white sill seams (Rare and up): the one thin seam of the look line",
+  "wheels": "white lit rims (Epic) on ten slot blade wheels"
+ },
+ "nodes": {
+  "body": "body",
+  "canopy": "canopy",
+  "cabin": "cabin",
+  "wheels": [
+   "wheel_fl",
+   "wheel_fr",
+   "wheel_rl",
+   "wheel_rr"
+  ]
+ },
+ "slots": [
+  "paint",
+  "glass",
+  "trim",
+  "blade_light",
+  "tail_light",
+  "wheel_cover",
+  "rim_light",
+  "tyre",
+  "satin",
+  "gloss_black",
+  "metal",
+  "lens",
+  "reflector",
+  "interior",
+  "stitch",
+  "screen",
+  "frit",
+  "lights_on",
+  "brake",
+  "reverse",
+  "indicator",
+  "badge_emblem",
+  "badge_wordmark",
+  "badge_model",
+  "badge_cap",
+  "badge_plate"
+ ],
+ "slot_files": {
+  "tyre": "tyre.tres",
+  "satin": "satin.tres",
+  "gloss_black": "gloss_black.tres",
+  "metal": "metal.tres",
+  "lens": "lens.tres",
+  "reflector": "reflector.tres",
+  "interior": "interior.tres",
+  "stitch": "stitch.tres",
+  "screen": "screen.tres",
+  "frit": "frit.tres",
+  "lights_on": "lights_on.tres",
+  "brake": "brake.tres",
+  "reverse": "reverse.tres",
+  "indicator": "indicator.tres",
+  "badge_emblem": "badge.tres",
+  "badge_wordmark": "badge.tres",
+  "badge_model": "badge.tres",
+  "badge_cap": "badge.tres",
+  "badge_plate": "badge_plate.tres"
+ },
+ "badges": {
+  "note": "Badge spots: each is its own material slot whose faces carry UV 0..1 over the spot (u to the viewer's right, v up as seen from outside); the loader gives each spot slot its atlas cell material. Present on LOD0 to LOD2; the far LOD3 has none.",
+  "emblem": {
+   "slot": "badge_emblem",
+   "mesh": "body",
+   "where": "raised plinth on the nose, centred above the light blade",
+   "cell": "emblem_tarne",
+   "material": "badge_cells/wraith_emblem.tres",
+   "spot": {
+    "aspect": 2.5,
+    "flip_u": false
+   }
+  },
+  "wordmark": {
+   "slot": "badge_wordmark",
+   "mesh": "body",
+   "where": "tail, centred",
+   "cell": "word_tarne",
+   "material": "badge_cells/wraith_wordmark.tres",
+   "spot": {
+    "aspect": 9.091,
+    "flip_u": true
+   }
+  },
+  "model_name": {
+   "slot": "badge_model",
+   "mesh": "body",
+   "where": "tail, centred under or beside the wordmark",
+   "cell": "model_wraith",
+   "material": "badge_cells/wraith_model_name.tres",
+   "spot": {
+    "aspect": 6.111,
+    "flip_u": true
+   }
+  },
+  "plate": {
+   "slot": "badge_plate",
+   "mesh": "body",
+   "where": "licence plate recess low on the tail (left blank: no lettering)",
+   "cell": "plate",
+   "material": "badge_cells/wraith_plate.tres",
+   "spot": {
+    "aspect": 4.565,
+    "flip_u": true
+   }
+  },
+  "wheel_caps": {
+   "slot": "badge_cap",
+   "mesh": "wheel_fl, wheel_fr, wheel_rl, wheel_rr (centre cap, LOD0 to LOD2)",
+   "where": "flat disc",
+   "cell": "emblem_tarne",
+   "material": "badge_cells/emblem_tarne.tres"
+  },
+  "atlas": "res://games/unleashed/materials/car/badges.png",
+  "atlas_data": "res://games/unleashed/cars/badges.json",
+  "cells": {
+   "badge_emblem": "emblem_tarne",
+   "badge_wordmark": "word_tarne",
+   "badge_model": "model_wraith",
+   "badge_plate": "plate",
+   "badge_cap": "emblem_tarne"
+  },
+  "maker": "tarne",
+  "maker_note": "Invented marque set (cars/badges.json, art_src/cars/badges): this car's maker, its emblem, wordmark and model mark."
+ },
+ "lamps": {
+  "note": "Lamp units behind a clear outer lens (slot glass). The game drives the slots by name.",
+  "lights_on": "two projector modules per unit (chrome bowl, dark barrel, lit emitter, domed glass lens) under a lit guide strip",
+  "brake": "one round light guide tube per tail unit over a chrome strip, and the tail blade's trailing edge",
+  "reverse": "tail unit inner lamp (white, off by default)",
+  "indicator": "turn elements at the outer end of every unit (ember amber, off by default)",
+  "running": "blade_light (nose blade) and tail_light (tail slit) stay the always on signature lights"
+ }
+}

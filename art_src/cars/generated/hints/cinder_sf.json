@@ -1,0 +1,32 @@
+{
+ "note": "Cinder, from a Sketchfab model by Jungle Jim (CC BY). Written by art_src/cars/sketchfab/tools/sf_build.py.",
+ "length_m": 4.2,
+ "paint_default": "#26282b",
+ "maker": "kelvane",
+ "model_cell": "model_cinder",
+ "rim_ratio": 0.6,
+ "wheel_design": {
+  "spokes": 8,
+  "split": false
+ },
+ "arch_gap": 0.03,
+ "crease_deg": 38,
+ "tyre_tread": {
+  "blocks": 36,
+  "depth": 0.018
+ },
+ "roster_id": "cinder",
+ "slot_files_extra": {
+  "reflector": "../../models/sf_cinder/sf_cinder_accent.tres",
+  "glass": "../../models/sf_cinder/sf_cinder_glass.tres"
+ },
+ "look": {
+  "paint_params": {
+   "roughness": 0.45,
+   "clearcoat_amount": 0.4,
+   "clearcoat_roughness": 0.25,
+   "metallic": 0.15,
+   "flake_amount": 0.0
+  }
+ }
+}

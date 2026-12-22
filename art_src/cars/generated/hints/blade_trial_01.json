@@ -1,0 +1,18 @@
+{
+ "note": "Per car hints for the generated car pipeline (art_src/cars/generated/tools). Everything here has an automatic default; these are the values this mesh needed or that set the car's identity.",
+ "length_m": 4.4,
+ "up_axis": "z",
+ "paint_default": "#2a5aa6",
+ "wheel_design": {
+  "spokes": 7,
+  "split": true,
+  "note": "seven spokes, each splitting into two arms at the rim, read off the generated wheel"
+ },
+ "belt_z_frac": 0.66,
+ "roster_id": "blade",
+ "maker": "kelvane",
+ "model_cell": "model_blade",
+ "normal_sim": 0.3,
+ "normal_radius": 0.18,
+ "valance_h": 0.32
+}

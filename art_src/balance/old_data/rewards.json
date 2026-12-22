@@ -1,0 +1,137 @@
+{
+	"format": 2,
+	"place_coins": [
+		600,
+		450,
+		350,
+		280,
+		220,
+		170,
+		130,
+		100
+	],
+	"place_coins_beyond": 100,
+	"podium_places": 3,
+	"podium_embers": 3,
+	"difficulty": {
+		"rookie": 0.8,
+		"pro": 1.0,
+		"legend": 1.3
+	},
+	"takedown": {
+		"coins": 40,
+		"embers": 2,
+		"rival_coins": 80,
+		"rival_embers": 4
+	},
+	"charge_cell": {
+		"embers": 1,
+		"max_per_race": 12
+	},
+	"star": {
+		"coins": 150,
+		"embers": 5
+	},
+	"medal_order": [
+		"bronze",
+		"silver",
+		"gold",
+		"unleashed"
+	],
+	"medal": {
+		"bronze": {
+			"coins": 150,
+			"embers": 5
+		},
+		"silver": {
+			"coins": 250,
+			"embers": 10
+		},
+		"gold": {
+			"coins": 400,
+			"embers": 15
+		},
+		"unleashed": {
+			"coins": 800,
+			"embers": 30
+		}
+	},
+	"daily_challenge": {
+		"coins": 200,
+		"embers": 5,
+		"per_day": 3
+	},
+	"daily_run": {
+		"coins": 500,
+		"embers": 10
+	},
+	"grudge_win": {
+		"coins": 500,
+		"embers": 15
+	},
+	"session_ranges": {
+		"coins": [
+			3500,
+			4700
+		],
+		"embers": [
+			60,
+			100
+		]
+	},
+	"ember_sources": [
+		"race_podium",
+		"takedown",
+		"charge_cell",
+		"star",
+		"medal",
+		"daily_challenge",
+		"daily_run",
+		"grudge_win",
+		"underdog",
+		"trial",
+		"story"
+	],
+	"district_mult": [
+		1.0,
+		1.15,
+		1.3,
+		1.45,
+		1.6
+	],
+	"underdog": {
+		"per_level": 0.25,
+		"max": 0.5
+	},
+	"loaner": 0.8,
+	"trial": {
+		"coins": 1000,
+		"embers": 25
+	},
+	"odyssey": {
+		"all_five": {
+			"embers": 100
+		},
+		"repeat": {
+			"coins": 5000,
+			"embers": 150
+		}
+	},
+	"story": {
+		"win_coins": 600,
+		"win_embers": 3,
+		"star_coins": 150,
+		"star_embers": 5,
+		"boss_embers": 20,
+		"replay": 0.5
+	},
+	"versus": {
+		"my_garage": 0.5
+	},
+	"mastery_points": {
+		"cell": 1,
+		"takedown": 3,
+		"podium": 5,
+		"lap": 2
+	}
+}

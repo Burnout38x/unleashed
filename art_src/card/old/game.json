@@ -1,0 +1,21 @@
+{
+  "id": "unleashed",
+  "title": "Unleashed",
+  "tagline": "Street speed, kart chaos. Charge your drift, grab a gadget and send your rivals into the wall.",
+  "genre": "Racing",
+  "players": "1 player",
+  "status": "development",
+  "accent": "#ff9a3d",
+  "accent2": "#d63f6a",
+  "controls": "Controller, touch, keys",
+  "modes": [
+    "Circuit",
+    "Knockout",
+    "Time attack"
+  ],
+  "difficulty": [
+    "Rookie",
+    "Pro",
+    "Legend"
+  ]
+}

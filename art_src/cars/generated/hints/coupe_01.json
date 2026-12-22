@@ -1,0 +1,41 @@
+{
+ "note": "Hints for coupe_01 (white front engine sports coupe with a hoop wing). Everything else is found automatically.",
+ "length_m": 4.5,
+ "wheel_design": {
+  "spokes": 5,
+  "split": false,
+  "note": "five plain spokes"
+ },
+ "remove_spikes": true,
+ "tail_rebuild": {
+  "rounds_per_side": 2,
+  "radius": 0.05
+ },
+ "maker": "tarne",
+ "model_cell": "model_arc",
+ "nose": "-y",
+ "badges_extra": [
+  {
+   "centre": [
+    0.0,
+    2.165,
+    0.96
+   ],
+   "extent": 0.12,
+   "note": "the round emblem on the tail (white on white: no colour contrast to find it by)"
+  },
+  {
+   "centre": [
+    0.0,
+    2.22,
+    0.79
+   ],
+   "extent": 0.4,
+   "note": "the licence plate recess between the tail lamps and its relief"
+  }
+ ],
+ "tail_strip": false,
+ "roster_id": "arc",
+ "normal_sim": 0.4,
+ "normal_radius": 0.22
+}

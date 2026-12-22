@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+LAP PENDING 16 cars: benchmark laps need the autopilot for any car file (S2) and hover maths (S17); not passed
+NOTE economy differences: blade missing from prices.json (starter); pip missing from prices.json (bought); bruiser missing from prices.json (bought); ridge missing from prices.json (bought); vapor missing from prices.json (bought); arc missing from prices.json (bought); skiff missing from prices.json (bought); rook missing from prices.json (unlock); lumen missing from prices.json (bought); mantis missing from prices.json (bought); wraith missing from prices.json (unlock); cinder missing from prices.json (unlock); tempest missing from prices.json (bought); halo missing from prices.json (unlock); meridian missing from prices.json (odyssey); zenith missing from prices.json (odyssey)
+ROSTER PASS 543 checks

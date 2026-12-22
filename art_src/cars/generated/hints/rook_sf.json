@@ -1,0 +1,28 @@
+{
+ "note": "Rook, from a Sketchfab model by Vijaysarathi (CC BY). Written by art_src/cars/sketchfab/tools/sf_build.py.",
+ "length_m": 4.2,
+ "paint_default": "#34373b",
+ "maker": "kelvane",
+ "model_cell": "model_rook",
+ "rim_ratio": 0.62,
+ "wheel_design": {
+  "spokes": 10,
+  "split": false
+ },
+ "arch_gap": 0.03,
+ "crease_deg": 38,
+ "tyre_tread": {
+  "blocks": 36,
+  "depth": 0.018
+ },
+ "roster_id": "rook",
+ "look": {
+  "paint_params": {
+   "clearcoat_amount": 0.15,
+   "clearcoat_roughness": 0.35,
+   "roughness": 0.55,
+   "metallic": 0.1,
+   "flake_amount": 0.0
+  }
+ }
+}

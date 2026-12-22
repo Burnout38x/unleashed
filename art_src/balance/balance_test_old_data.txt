@@ -1,0 +1,100 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+cars (benchmark lap on Saltline, model; % of blade):
+  blade     common    wheels  62.62 s 100.00%  target 100.0±0.5  fastest lap at the common cap; highest top speed (fast layouts, slipstream passes)
+  pip       common    wheels  63.62 s 101.59%  target 100.0±0.5  
+  FAIL pip is best at nothing an event asks for
+  FAIL pip benchmark 101.59% is off its level target 100.0% ±0.5
+  bruiser   common    wheels  64.74 s 103.39%  target 100.0±0.5  heaviest (Knockout pack fights, side checks)
+  FAIL bruiser benchmark 103.39% is off its level target 100.0% ±0.5
+  ridge     common    wheels  63.92 s 102.07%  target 100.0±0.5  off road grip 0.85 (gravel and grass lines)
+  FAIL ridge benchmark 102.07% is off its level target 100.0% ±0.5
+  vapor     rare      wheels  62.61 s  99.99%  target  98.0±0.5  highest top speed (fast layouts, slipstream passes)
+  FAIL vapor benchmark 99.99% is off its level target 98.0% ±0.5
+  arc       rare      wheels  61.91 s  98.86%  target  98.0±0.5  fastest lap at the rare cap; quickest launch (Knockout restarts, tight Sprints); hardest brakes (the wheeled chicane sectors)
+  FAIL arc benchmark 98.86% is off its level target 98.0% ±0.5
+  skiff     rare      hover   68.10 s 108.76%  target  98.0±0.5  best car for Hover only events at the rare cap and the water lanes
+  FAIL hover skiff 108.76% (107.48% with its water lane) is too slow to be worth driving at the rare cap
+  rook      rare      wheels  62.94 s 100.52%  target  98.0±0.5  heaviest (Knockout pack fights, side checks)
+  FAIL rook benchmark 100.52% is off its level target 98.0% ±0.5
+  lumen     epic      wheels  61.20 s  97.73%  target  96.0±0.5  hardest brakes (the wheeled chicane sectors); drift grip 0.24 (drift trials, Charge from drifting)
+  FAIL lumen benchmark 97.73% is off its level target 96.0% ±0.5
+  mantis    epic      hover   66.30 s 105.87%  target  96.0±0.5  best car for Hover only events at the epic cap and the water lanes; quickest launch (Knockout restarts, tight Sprints)
+  FAIL hover mantis 105.87% (104.59% with its water lane) is too slow to be worth driving at the epic cap
+  wraith    epic      wheels  60.72 s  96.97%  target  96.0±0.5  fastest lap at the epic cap; highest top speed (fast layouts, slipstream passes)
+  FAIL wraith benchmark 96.97% is off its level target 96.0% ±0.5
+  cinder    epic      wheels  61.86 s  98.79%  target  96.0±0.5  heaviest (Knockout pack fights, side checks)
+  FAIL cinder benchmark 98.79% is off its level target 96.0% ±0.5
+  tempest   legendary wheels  59.66 s  95.27%  target  94.5±0.5  fastest lap at the legendary cap; highest top speed (fast layouts, slipstream passes); quickest launch (Knockout restarts, tight Sprints); hardest brakes (the wheeled chicane sectors); heaviest (Knockout pack fights, side checks)
+  FAIL tempest benchmark 95.27% is off its level target 94.5% ±0.5
+  halo      legendary hover   64.78 s 103.45%  target  94.5±0.5  best car for Hover only events at the legendary cap and the water lanes
+  FAIL hover halo 103.45% (102.17% with its water lane) is too slow to be worth driving at the legendary cap
+  meridian  odyssey   wheels  58.64 s  93.65%  target  93.5±0.5  fastest lap at the odyssey cap; highest top speed (fast layouts, slipstream passes); hardest brakes (the wheeled chicane sectors); heaviest (Knockout pack fights, side checks)
+  zenith    odyssey   hover   63.82 s 101.91%  target  93.5±0.5  best car for Hover only events at the odyssey cap and the water lanes; quickest launch (Knockout restarts, tight Sprints)
+  FAIL hover zenith 101.91% (100.64% with its water lane) is too slow to be worth driving at the odyssey cap
+  level common    mean 101.77%
+  level rare      mean 99.79%  step 1.98%
+  level epic      mean 97.83%  step 1.96%
+  level legendary mean 95.27%  step 2.56%
+  FAIL the step to legendary is 2.56% of lap time (at most 2.0%)
+  level odyssey   mean 93.65%  step 1.62%
+  ladder Common to Odyssey with its pair: 8.94% (at most 9.0%)
+  FAIL inside one level a car beats another on every axis: [["blade", "pip"]]
+skills (lap gain %%, model Rank I / Rank III, measured Rank III; race value s a use; uptime):
+  afterglow    lumen     passive   I +0.54  III +0.89  measured +0.89  race +0.56 s  uptime 0%  III/I 1.29
+  late_apex    wraith    passive   I +0.45  III +0.59  measured +0.66  race +0.37 s  uptime 0%  III/I 1.40
+  phase_step   mantis    triggered I -1.69  III -1.69  measured -1.69  race +0.21 s  uptime 3%  III/I 1.20
+  bulwark      cinder    triggered I -0.96  III -0.96  measured -0.96  race +0.30 s  uptime 22%  III/I 1.17
+  overdrive    tempest   passive   I +0.48  III +0.59  measured +0.04  race +0.37 s  uptime 0%  III/I 1.06
+  updraft      halo      triggered I -0.07  III -0.07  measured -0.07  race -0.25 s  uptime 8%  III/I 1.25
+  FAIL updraft is worth nothing: -0.07% a lap, -0.25 s a use in a race
+  echo_charge  meridian  passive   I +0.59  III +0.83  measured +1.10  race +0.52 s  uptime 0%  III/I 1.50
+  ion_lance    meridian  triggered I -0.01  III -0.01  measured -0.01  race +0.45 s  uptime 15%  III/I 1.18
+  ghostline    zenith    passive   I +0.67  III +0.81  measured +0.26  race +0.51 s  uptime 0%  III/I 1.15
+  slingshot    zenith    triggered I -0.77  III -0.76  measured -0.63  race -0.48 s  uptime 17%  III/I 1.20
+  FAIL slingshot is worth nothing: -0.76% a lap, -0.48 s a use in a race
+  pair meridian  model +0.82%  measured +1.10
+  pair zenith    model +0.05%  measured -0.16
+economy (simulated careers, 12 events an hour; coins / Embers EARNED by the end of the hour):
+  hour | new at Rookie      | average at Pro (design)              | skilled at Legend
+     1 |    8056 /   193 |    9750 /   237 (11000 / 230) |   12653 /   279
+     2 |   15494 /   371 |   19546 /   491 (-) |   23123 /   515
+     5 |   42912 /  1001 |   50255 /  1204 (65000 / 1250) |   65970 /  1417
+    10 |   90174 /  2040 |  110658 /  2503 (-) |  162278 /  3296
+    15 |  142696 /  3148 |  183990 /  4042 (-) |  244422 /  4751
+    20 |  194589 /  4160 |  249977 /  5340 (300000 / 5600) |  320017 /  5936
+  new: cars by hour: blade 0.0, pip 0.6, ridge 1.2, bruiser 1.9, vapor 2.9, skiff 4.2, arc 5.2, lumen 7.9, halo 10.2, mantis 10.2, wraith 11.8, tempest 15.2
+  new: districts open by hour: D1 0.0, D2 1.8, D3 4.1, D4 8.3, D5 10.1; stars 62; settled 7; mastery 10 cars 2; trials 0
+  new: hour 20 left 32255 coins, 75 Embers; most held 50753 coins, 1158 Embers; Ember sinks left 150090; longest wait for the next thing 34 min (19.7 h: tuning lumen:speed_accel); longest gap between purchases 240 min; Knockout wins 0
+  new: mastery at hour 20: blade 10, pip 0, ridge 0, bruiser 0, vapor 0, skiff 0, arc 4, lumen 10, halo 3, mantis 0, wraith 0, tempest 8
+  new: earned by source (run 0, coins/Embers): daily 22000/500, place 108770/758, takedown 19675/1257, star 9300/310, cell 0/708, story 36210/627, medal 2000/75, grudge 1000/30
+  new: longest wait for the next thing: hours 1 to 10 0 min, hours 11 to 20 34 min
+  average: cars by hour: blade 0.0, pip 0.2, ridge 0.9, bruiser 1.2, vapor 2.6, rook 3.2, skiff 3.6, arc 4.9, lumen 6.6, halo 7.2, mantis 8.6, wraith 11.2, tempest 12.6, cinder 14.7
+  average: districts open by hour: D1 0.0, D2 2.3, D3 5.3, D4 8.4, D5 11.3; stars 74; settled 10; mastery 10 cars 4; trials 0
+  average: hour 20 left 82393 coins, 12 Embers; most held 82393 coins, 1190 Embers; Ember sinks left 174290; longest wait for the next thing 24 min (20.0 h: tuning wraith:speed_accel); longest gap between purchases 200 min; Knockout wins 11
+  average: mastery at hour 20: blade 10, pip 0, ridge 0, bruiser 0, vapor 0, rook 0, skiff 0, arc 10, lumen 1, halo 10, mantis 0, wraith 0, tempest 10, cinder 0
+  average: earned by source (run 0, coins/Embers): daily 22000/500, place 130657/799, takedown 35936/1780, star 11100/370, cell 0/1081, story 44100/682, medal 2800/105, grudge 2500/75
+  average: longest wait for the next thing: hours 1 to 10 0 min, hours 11 to 20 24 min
+  skilled: cars by hour: blade 0.0, pip 0.2, ridge 0.9, bruiser 1.2, vapor 2.2, skiff 2.9, rook 3.0, arc 3.9, lumen 5.2, wraith 6.5, mantis 6.6, halo 6.9, tempest 9.6, meridian 10.0, cinder 15.2
+  skilled: districts open by hour: D1 0.0, D2 0.8, D3 4.2, D4 5.6, D5 6.8; stars 73; settled 8; mastery 10 cars 3; trials 5
+  skilled: hour 20 left 145466 coins, 104 Embers; most held 145466 coins, 1156 Embers; Ember sinks left 188160; longest wait for the next thing 32 min (17.7 h: tuning rook:speed_accel); longest gap between purchases 140 min; Knockout wins 26
+  skilled: mastery at hour 20: blade 10, pip 0, ridge 0, bruiser 0, vapor 0, skiff 0, rook 0, arc 4, lumen 4, wraith 2, mantis 0, halo 10, tempest 0, meridian 10, cinder 0
+  skilled: earned by source (run 0, coins/Embers): daily 11000/250, place 177695/797, takedown 51961/1952, star 10950/365, cell 0/1448, story 51660/622, medal 2400/90, grudge 1500/45, trial 5000/225
+  skilled: longest wait for the next thing: hours 1 to 10 2 min, hours 11 to 20 32 min
+  FAIL hour 1 coins earned 9750 are -11.4% off the design's 11000 (within 5%)
+  FAIL hour 5 coins earned 50255 are -22.7% off the design's 65000 (within 5%)
+  FAIL hour 5: the average player does not own lumen yet
+  FAIL hour 20 coins earned 249977 are -16.7% off the design's 300000 (within 5%)
+  hour 20 coins against the average player: new at Rookie 0.78, skilled at Legend 1.28
+  average player's first hour per 20 minutes: 3303 coins, 84 Embers (design session [3500.0, 4700.0] coins, [60.0, 100.0] Embers)
+  FAIL a first hour session earns 3303 coins
+rates (one race, District 3, settled average player, against a car at the cap):
+  underdog one level below 1.10, two below 1.18; loaner 0.71; Rookie 0.89; Legend 1.04
+  farming an hour in District 5: career replays 11680, Versus 5840, story replays 5760; the career pays 13197 an hour over hours 15 to 20 (12498 over 20 hours)
+  FAIL underdog_1 pays 1.10 of a car at the cap: the lower car is the best income
+  FAIL underdog_2 pays 1.18 of a car at the cap: the lower car is the best income
+unlocks (average player, hour): { "rook": 3.25, "halo": 7.16666666666667, "wraith": 11.1666666666667, "cinder": 14.6666666666667 }; skilled: { "rook": 3.0, "wraith": 6.5, "halo": 6.91666666666667, "meridian": 10.0, "cinder": 15.1666666666667 }
+  Odyssey: a 3 day a week player with 2 trials a play day owns both cars within 8.0 weeks of becoming eligible (worst start day)
+GAMEBALANCE FAIL 26 of 209 checks, first: pip is best at nothing an event asks for
+WARNING: 1 ObjectDB instance was leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

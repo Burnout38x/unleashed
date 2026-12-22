@@ -1,0 +1,2914 @@
+{
+ "eng_idle": {
+  "words": "a car engine running",
+  "z": 3.79,
+  "verdict": "strong",
+  "summary": "3.47 s busy, 6.3 onsets/s, tonal, pitch ~54 Hz (A1) (attack 18 ms). Sounds most like: a car engine starting (z +2.8), a motorcycle revving (z +2.7), an electrical hum (z +2.7) [plausible reading]. Other readings: a heavy thud (impacts, z +1.9). AudioSet: Vehicle 0.41, Idling 0.30, Engine 0.27. peak -6.0 dBFS, -15.0 LUFS, brightness 1.6 kHz, bandwidth 8.1 kHz, noise floor -18 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a car engine starting",
+    "category": "everyday",
+    "z": 2.89,
+    "cosine": 0.298,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 2.74,
+    "cosine": 0.267,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.73,
+    "cosine": 0.238,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.406
+   },
+   {
+    "label": "Idling",
+    "p": 0.3
+   },
+   {
+    "label": "Engine",
+    "p": 0.273
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.259
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.145
+   }
+  ],
+  "closest": [
+   [
+    "a car engine starting",
+    2.89
+   ],
+   [
+    "a motorcycle revving",
+    2.74
+   ],
+   [
+    "an electrical hum",
+    2.73
+   ],
+   [
+    "a power drill",
+    2.62
+   ]
+  ],
+  "heard_as": "as is"
+ },
+ "eng_elec_high": {
+  "words": "a car engine running",
+  "z": 2.93,
+  "verdict": "plausible",
+  "summary": "3.73 s 5 separate events, tonal, pitch ~91 Hz (F#2) (attack 8 ms). Sounds most like: a vacuum cleaner (z +3.1), a phone vibration buzz (z +3.0), a power drill (z +3.0) [clear reading]. Other readings: an electrical hum (ambience, z +2.7), a balloon squeak (foley, z +2.3). AudioSet: Vehicle 0.25, Motorboat, speedboat 0.18, Boat, Water vehicle 0.13. peak -6.0 dBFS, -14.1 LUFS, brightness 2.5 kHz, ba",
+  "top_tags": [
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 3.11,
+    "cosine": 0.249,
+    "verdict": "strong"
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.09,
+    "cosine": 0.249,
+    "verdict": "strong"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.05,
+    "cosine": 0.232,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.25
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.182
+   },
+   {
+    "label": "Boat, Water vehicle",
+    "p": 0.132
+   },
+   {
+    "label": "Engine",
+    "p": 0.121
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.09
+   }
+  ],
+  "closest": [
+   [
+    "a vacuum cleaner",
+    3.11
+   ],
+   [
+    "a phone vibration buzz",
+    3.09
+   ],
+   [
+    "a power drill",
+    3.05
+   ],
+   [
+    "a microwave beep",
+    2.83
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_elec_idle": {
+  "words": "a car engine running",
+  "z": 3.43,
+  "verdict": "strong",
+  "summary": "3.47 s busy, 4.6 onsets/s, tonal, pitch ~51 Hz (Ab1) (attack 167 ms). Sounds most like: a computer fan hum (z +2.7), a power drill (z +2.7), an electrical hum (z +2.6) [plausible reading]. Other readings: a low rumble (impacts, z +1.8). AudioSet: Vehicle 0.42, Medium engine (mid frequency) 0.20, Idling 0.19. peak -6.0 dBFS, -18.2 LUFS, brightness 1.4 kHz, bandwidth 8.1 kHz, noise floor -22 dBFS, m",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.73,
+    "cosine": 0.269,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.72,
+    "cosine": 0.267,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.65,
+    "cosine": 0.252,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.425
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.205
+   },
+   {
+    "label": "Idling",
+    "p": 0.189
+   },
+   {
+    "label": "Engine",
+    "p": 0.188
+   },
+   {
+    "label": "Car",
+    "p": 0.116
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    2.73
+   ],
+   [
+    "a power drill",
+    2.72
+   ],
+   [
+    "an electrical hum",
+    2.65
+   ],
+   [
+    "a car engine starting",
+    2.64
+   ]
+  ],
+  "heard_as": "as is"
+ },
+ "eng_elec_low": {
+  "words": "a car engine running",
+  "z": 3.59,
+  "verdict": "strong",
+  "summary": "4.85 s busy, 5.6 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 167 ms). Sounds most like: an electrical hum (z +3.0), a computer fan hum (z +2.8), a city street with traffic (z +2.3) [clear reading]. Other readings: a motorcycle revving (everyday, z +2.2), a low rumble (impacts, z +2.0). AudioSet: Vehicle 0.30, Medium engine (mid frequency) 0.14, Engine 0.12. peak -6.0 dBFS, -16.4 LUFS, brightness 1",
+  "top_tags": [
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.02,
+    "cosine": 0.316,
+    "verdict": "strong"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.88,
+    "cosine": 0.311,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a city street with traffic",
+    "category": "ambience",
+    "z": 2.31,
+    "cosine": 0.204,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.298
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.135
+   },
+   {
+    "label": "Engine",
+    "p": 0.121
+   },
+   {
+    "label": "Car",
+    "p": 0.095
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.081
+   }
+  ],
+  "closest": [
+   [
+    "an electrical hum",
+    3.02
+   ],
+   [
+    "a computer fan hum",
+    2.88
+   ],
+   [
+    "a city street with traffic",
+    2.31
+   ],
+   [
+    "a motorcycle revving",
+    2.22
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_elec_mid": {
+  "words": "a car engine running",
+  "z": 3.08,
+  "verdict": "strong",
+  "summary": "4.70 s busy, 3.4 onsets/s, tonal, pitch ~54 Hz (A1) (attack 265 ms). Sounds most like: a computer fan hum (z +2.6), an electrical hum (z +2.5), an error buzz (z +2.5) [plausible reading]. Other readings: a microwave beep (everyday, z +2.1). AudioSet tagger unsure (Hum 0.12, Vehicle 0.11, Throbbing 0.08). peak -6.0 dBFS, -17.3 LUFS, brightness 1.7 kHz, bandwidth 12.9 kHz, noise floor -21 dBFS, mono",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.66,
+    "cosine": 0.293,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.55,
+    "cosine": 0.272,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 2.52,
+    "cosine": 0.302,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Hum",
+    "p": 0.116
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.11
+   },
+   {
+    "label": "Throbbing",
+    "p": 0.08
+   },
+   {
+    "label": "Heart sounds, heartbeat",
+    "p": 0.075
+   },
+   {
+    "label": "White noise",
+    "p": 0.07
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    2.66
+   ],
+   [
+    "an electrical hum",
+    2.55
+   ],
+   [
+    "an error buzz",
+    2.52
+   ],
+   [
+    "a man shouting",
+    2.18
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_elec_overrun": {
+  "words": "a car engine running",
+  "z": 2.81,
+  "verdict": "plausible",
+  "summary": "3.69 s busy, 1.6 onsets/s, tonal, pitch ~88 Hz (F2) (attack 124 ms). Sounds most like: a power drill (z +3.2), an error buzz (z +3.1), a microwave beep (z +3.1) [clear reading]. Other readings: a computer fan hum (ambience, z +2.8). AudioSet: Vehicle 0.32, Engine 0.12, Motorboat, speedboat 0.10. peak -6.0 dBFS, -15.4 LUFS, brightness 2.7 kHz, bandwidth 20.5 kHz, noise floor -20 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.25,
+    "cosine": 0.294,
+    "verdict": "strong"
+   },
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 3.15,
+    "cosine": 0.309,
+    "verdict": "strong"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.15,
+    "cosine": 0.31,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.316
+   },
+   {
+    "label": "Engine",
+    "p": 0.115
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.101
+   },
+   {
+    "label": "Speech",
+    "p": 0.076
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.072
+   }
+  ],
+  "closest": [
+   [
+    "a power drill",
+    3.25
+   ],
+   [
+    "an error buzz",
+    3.15
+   ],
+   [
+    "a microwave beep",
+    3.15
+   ],
+   [
+    "a computer fan hum",
+    2.87
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_elec_overrun_low": {
+  "words": "a car engine running",
+  "z": 2.51,
+  "verdict": "plausible",
+  "summary": "5.51 s busy, 2.2 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 162 ms). Sounds most like: a microwave beep (z +3.2), a car engine starting (z +2.5), a power drill (z +2.4) [clear reading]. Other readings: an error buzz (ui, z +2.2), a city street with traffic (ambience, z +2.0). AudioSet: Vehicle 0.29, Engine 0.11, Heavy engine (low frequency) 0.11. peak -6.0 dBFS, -14.8 LUFS, brightness 2.5 kHz, ba",
+  "top_tags": [
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.27,
+    "cosine": 0.291,
+    "verdict": "strong"
+   },
+   {
+    "term": "a car engine starting",
+    "category": "everyday",
+    "z": 2.59,
+    "cosine": 0.237,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.46,
+    "cosine": 0.189,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.292
+   },
+   {
+    "label": "Engine",
+    "p": 0.111
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.108
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.087
+   },
+   {
+    "label": "Speech",
+    "p": 0.061
+   }
+  ],
+  "closest": [
+   [
+    "a microwave beep",
+    3.27
+   ],
+   [
+    "a car engine starting",
+    2.59
+   ],
+   [
+    "a power drill",
+    2.46
+   ],
+   [
+    "an error buzz",
+    2.26
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_elec_upper": {
+  "words": "a car engine running",
+  "z": 3.95,
+  "verdict": "strong",
+  "summary": "3.99 s busy, 1.8 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 6 ms). Sounds most like: a computer fan hum (z +2.8), an electrical hum (z +2.6), a motorcycle revving (z +2.5) [plausible reading]. Other readings: a big braam (impacts, z +2.2). AudioSet: Vehicle 0.29, Car 0.12, Engine 0.09. peak -6.0 dBFS, -16.2 LUFS, brightness 2.2 kHz, bandwidth 20.5 kHz, noise floor -20 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.82,
+    "cosine": 0.222,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.69,
+    "cosine": 0.201,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 2.53,
+    "cosine": 0.214,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.286
+   },
+   {
+    "label": "Car",
+    "p": 0.125
+   },
+   {
+    "label": "Engine",
+    "p": 0.094
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.081
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.064
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    2.82
+   ],
+   [
+    "an electrical hum",
+    2.69
+   ],
+   [
+    "a motorcycle revving",
+    2.53
+   ],
+   [
+    "a car engine starting",
+    2.39
+   ]
+  ],
+  "heard_as": "as is"
+ },
+ "eng_flat4_high": {
+  "words": "a car engine running",
+  "z": 3.1,
+  "verdict": "strong",
+  "summary": "3.66 s 3 separate events, tonal, pitch ~60 Hz (B1) (attack 36 ms). Sounds most like: a power drill (z +3.5), a vacuum cleaner (z +3.2), a computer fan hum (z +2.5) [clear reading]. AudioSet tagger unsure (Vehicle 0.18, Music 0.16, Engine 0.08). peak -6.0 dBFS, -12.0 LUFS, brightness 1.9 kHz, bandwidth 16.3 kHz, noise floor -17 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.54,
+    "cosine": 0.238,
+    "verdict": "strong"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 3.24,
+    "cosine": 0.222,
+    "verdict": "strong"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.54,
+    "cosine": 0.15,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.185
+   },
+   {
+    "label": "Music",
+    "p": 0.161
+   },
+   {
+    "label": "Engine",
+    "p": 0.082
+   },
+   {
+    "label": "Car",
+    "p": 0.074
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.072
+   }
+  ],
+  "closest": [
+   [
+    "a power drill",
+    3.54
+   ],
+   [
+    "a vacuum cleaner",
+    3.24
+   ],
+   [
+    "a computer fan hum",
+    2.54
+   ],
+   [
+    "an electrical hum",
+    2.2
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_flat4_idle": {
+  "words": "a car engine running",
+  "z": 2.81,
+  "verdict": "plausible",
+  "summary": "3.95 s busy, 2.8 onsets/s, tonal, pitch ~64 Hz (C2) (attack 54 ms). Sounds most like: a computer fan hum (z +3.0), a vacuum cleaner (z +2.8), an electrical hum (z +2.4) [clear reading]. Other readings: a waterfall (water, z +2.1), a big braam (impacts, z +1.9). AudioSet: Vehicle 0.48, Whir 0.18, Car 0.16. peak -6.0 dBFS, -14.6 LUFS, brightness 974 Hz, bandwidth 10.2 kHz, noise floor -19 dBFS, mono",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.08,
+    "cosine": 0.261,
+    "verdict": "strong"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.86,
+    "cosine": 0.249,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.49,
+    "cosine": 0.195,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.477
+   },
+   {
+    "label": "Whir",
+    "p": 0.178
+   },
+   {
+    "label": "Car",
+    "p": 0.158
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.146
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.105
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    3.08
+   ],
+   [
+    "a vacuum cleaner",
+    2.86
+   ],
+   [
+    "an electrical hum",
+    2.49
+   ],
+   [
+    "a power drill",
+    2.28
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_flat4_low": {
+  "words": "a car engine running",
+  "z": 3.1,
+  "verdict": "strong",
+  "summary": "3.17 s busy, 5.7 onsets/s, tonal, pitch ~87 Hz (F2) (attack 100 ms). Sounds most like: a computer fan hum (z +3.0), an error buzz (z +2.7), a microwave beep (z +2.4) [clear reading]. Other readings: a big braam (impacts, z +1.8). AudioSet: Vehicle 0.34, Microwave oven 0.09, Heavy engine (low frequency) 0.08. peak -6.0 dBFS, -15.4 LUFS, brightness 1.2 kHz, bandwidth 12.9 kHz, noise floor -19 dBFS, ",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.0,
+    "cosine": 0.231,
+    "verdict": "strong"
+   },
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 2.73,
+    "cosine": 0.232,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.43,
+    "cosine": 0.205,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.335
+   },
+   {
+    "label": "Microwave oven",
+    "p": 0.089
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.082
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.078
+   },
+   {
+    "label": "Car",
+    "p": 0.074
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    3.0
+   ],
+   [
+    "an error buzz",
+    2.73
+   ],
+   [
+    "a microwave beep",
+    2.43
+   ],
+   [
+    "an electrical hum",
+    2.32
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_flat4_mid": {
+  "words": "a car engine running",
+  "z": 3.19,
+  "verdict": "strong",
+  "summary": "3.12 s busy, 2.2 onsets/s, tonal, pitch ~59 Hz (Bb1) (attack 183 ms). Sounds most like: a computer fan hum (z +3.0), a vacuum cleaner (z +2.6), an electrical hum (z +2.5) [clear reading]. Other readings: an error buzz (ui, z +2.2). AudioSet: Vehicle 0.32, Microwave oven 0.11, Medium engine (mid frequency) 0.09. peak -6.0 dBFS, -15.5 LUFS, brightness 1.5 kHz, bandwidth 12.9 kHz, noise floor -19 dBF",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.04,
+    "cosine": 0.257,
+    "verdict": "strong"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.66,
+    "cosine": 0.229,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.55,
+    "cosine": 0.2,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.315
+   },
+   {
+    "label": "Microwave oven",
+    "p": 0.106
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.093
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.087
+   },
+   {
+    "label": "Engine",
+    "p": 0.072
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    3.04
+   ],
+   [
+    "a vacuum cleaner",
+    2.66
+   ],
+   [
+    "an electrical hum",
+    2.55
+   ],
+   [
+    "a power drill",
+    2.4
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_flat4_overrun": {
+  "words": "a car engine running",
+  "z": 2.88,
+  "verdict": "plausible",
+  "summary": "3.40 s busy, 2.4 onsets/s, tonal, pitch ~53 Hz (Ab1) (attack 13 ms). Sounds most like: a vacuum cleaner (z +3.6), a power drill (z +3.2), a big braam (z +2.5) [clear reading]. Other readings: an uplifter sweep (transitions, z +1.9). Unvalidated hint: energetic and driving music (z +3.1). AudioSet: Vehicle 0.32, Medium engine (mid frequency) 0.18, Engine 0.17. peak -6.0 dBFS, -12.7 LUFS, brightness",
+  "top_tags": [
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 3.6,
+    "cosine": 0.226,
+    "verdict": "strong"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.22,
+    "cosine": 0.183,
+    "verdict": "strong"
+   },
+   {
+    "term": "a big braam",
+    "category": "impacts",
+    "z": 2.54,
+    "cosine": 0.179,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.316
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.179
+   },
+   {
+    "label": "Engine",
+    "p": 0.166
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.138
+   },
+   {
+    "label": "Car",
+    "p": 0.111
+   }
+  ],
+  "closest": [
+   [
+    "a vacuum cleaner",
+    3.6
+   ],
+   [
+    "a power drill",
+    3.22
+   ],
+   [
+    "energetic and driving music",
+    3.11
+   ],
+   [
+    "a snare roll",
+    2.7
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_flat4_upper": {
+  "words": "a car engine running",
+  "z": 3.29,
+  "verdict": "strong",
+  "summary": "3.34 s busy, 2.1 onsets/s (attack 265 ms). Sounds most like: a power drill (z +3.3), a vacuum cleaner (z +2.9), a computer fan hum (z +2.4) [clear reading]. AudioSet: Vehicle 0.28, Medium engine (mid frequency) 0.13, Accelerating, revving, vroom 0.12. peak -6.0 dBFS, -14.1 LUFS, brightness 1.7 kHz, bandwidth 12.9 kHz, noise floor -18 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.3,
+    "cosine": 0.227,
+    "verdict": "strong"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.93,
+    "cosine": 0.206,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.41,
+    "cosine": 0.152,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.284
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.133
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.122
+   },
+   {
+    "label": "Engine",
+    "p": 0.121
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.066
+   }
+  ],
+  "closest": [
+   [
+    "a power drill",
+    3.3
+   ],
+   [
+    "a vacuum cleaner",
+    2.93
+   ],
+   [
+    "a computer fan hum",
+    2.41
+   ],
+   [
+    "a printer printing",
+    2.37
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_high": {
+  "words": "a car engine running",
+  "z": 3.85,
+  "verdict": "strong",
+  "summary": "3.13 s busy, 8.9 onsets/s, tonal, pitch ~51 Hz (Ab1) (attack 0 ms). Sounds most like: an electrical hum (z +3.0), a motorcycle revving (z +2.9), a computer fan hum (z +2.8) [clear reading]. Other readings: a big braam (impacts, z +2.7), an error buzz (ui, z +2.5). AudioSet: Vehicle 0.42, Car 0.21, Accelerating, revving, vroom 0.20. peak -6.0 dBFS, -13.3 LUFS, brightness 509 Hz, bandwidth 5.1 kHz, ",
+  "top_tags": [
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.09,
+    "cosine": 0.256,
+    "verdict": "strong"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 2.93,
+    "cosine": 0.27,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.86,
+    "cosine": 0.245,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.425
+   },
+   {
+    "label": "Car",
+    "p": 0.211
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.201
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.121
+   },
+   {
+    "label": "Whir",
+    "p": 0.087
+   }
+  ],
+  "closest": [
+   [
+    "an electrical hum",
+    3.09
+   ],
+   [
+    "a motorcycle revving",
+    2.93
+   ],
+   [
+    "a computer fan hum",
+    2.86
+   ],
+   [
+    "a big braam",
+    2.74
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_idle": {
+  "words": "a car engine running",
+  "z": 4.23,
+  "verdict": "strong",
+  "summary": "4.09 s busy, 8.3 onsets/s, tonal, pitch ~61 Hz (B1) (attack 5 ms). Sounds most like: an electrical hum (z +3.1), a motorcycle revving (z +3.0), a computer fan hum (z +2.7) [clear reading]. Other readings: a big braam (impacts, z +2.6). AudioSet: Vehicle 0.39, Car 0.28, Whir 0.24. peak -6.0 dBFS, -16.1 LUFS, brightness 542 Hz, bandwidth 5.1 kHz, noise floor -20 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.15,
+    "cosine": 0.229,
+    "verdict": "strong"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 3.04,
+    "cosine": 0.247,
+    "verdict": "strong"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.76,
+    "cosine": 0.204,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.39
+   },
+   {
+    "label": "Car",
+    "p": 0.283
+   },
+   {
+    "label": "Whir",
+    "p": 0.239
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.132
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.126
+   }
+  ],
+  "closest": [
+   [
+    "an electrical hum",
+    3.15
+   ],
+   [
+    "a motorcycle revving",
+    3.04
+   ],
+   [
+    "a computer fan hum",
+    2.76
+   ],
+   [
+    "a big braam",
+    2.63
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_low": {
+  "words": "a car engine running",
+  "z": 3.76,
+  "verdict": "strong",
+  "summary": "3.01 s busy, 11.3 onsets/s, tonal, pitch ~75 Hz (D2) (attack 0 ms). Sounds most like: an electrical hum (z +3.1), a microwave beep (z +2.7), a motorcycle revving (z +2.6) [clear reading]. Other readings: a big braam (impacts, z +2.5). AudioSet: Vehicle 0.33, Car 0.21, Whir 0.15. peak -6.0 dBFS, -13.2 LUFS, brightness 460 Hz, bandwidth 5.1 kHz, noise floor -16 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.19,
+    "cosine": 0.244,
+    "verdict": "strong"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.72,
+    "cosine": 0.237,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 2.62,
+    "cosine": 0.221,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.332
+   },
+   {
+    "label": "Car",
+    "p": 0.211
+   },
+   {
+    "label": "Whir",
+    "p": 0.154
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.134
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.078
+   }
+  ],
+  "closest": [
+   [
+    "an electrical hum",
+    3.19
+   ],
+   [
+    "a microwave beep",
+    2.72
+   ],
+   [
+    "a motorcycle revving",
+    2.62
+   ],
+   [
+    "a big braam",
+    2.56
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_mid": {
+  "words": "a car engine running",
+  "z": 2.72,
+  "verdict": "plausible",
+  "summary": "3.39 s busy, 10.9 onsets/s, tonal, pitch ~150 Hz (D3) (attack 9 ms). Sounds most like: an electrical hum (z +2.8), a motorcycle revving (z +2.8), a phone vibration buzz (z +2.6) [plausible reading]. Other readings: a big braam (impacts, z +2.6), a rising riser building tension (transitions, z +2.0). AudioSet tagger unsure (Vehicle 0.12, Car 0.12, Rumble 0.11). peak -6.0 dBFS, -12.2 LUFS, brightnes",
+  "top_tags": [
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.88,
+    "cosine": 0.258,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 2.86,
+    "cosine": 0.283,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 2.67,
+    "cosine": 0.258,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.124
+   },
+   {
+    "label": "Car",
+    "p": 0.117
+   },
+   {
+    "label": "Rumble",
+    "p": 0.114
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.053
+   }
+  ],
+  "closest": [
+   [
+    "an electrical hum",
+    2.88
+   ],
+   [
+    "a motorcycle revving",
+    2.86
+   ],
+   [
+    "a phone vibration buzz",
+    2.67
+   ],
+   [
+    "a big braam",
+    2.66
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_overrun": {
+  "words": "a car engine running",
+  "z": 2.76,
+  "verdict": "plausible",
+  "summary": "4.27 s busy, 7.0 onsets/s, tonal, pitch ~58 Hz (Bb1) (attack 90 ms). Sounds most like: an airplane flying overhead (z +2.9), a big braam (z +2.7), an electrical hum (z +2.5) [plausible reading]. Other readings: an error buzz (ui, z +2.5), a motorcycle revving (everyday, z +2.5). AudioSet: Vehicle 0.33, Motorboat, speedboat 0.24, Car 0.13. peak -6.0 dBFS, -13.6 LUFS, brightness 318 Hz, bandwidth 2.",
+  "top_tags": [
+   {
+    "term": "an airplane flying overhead",
+    "category": "ambience",
+    "z": 2.98,
+    "cosine": 0.247,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a big braam",
+    "category": "impacts",
+    "z": 2.74,
+    "cosine": 0.266,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.58,
+    "cosine": 0.191,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.329
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.237
+   },
+   {
+    "label": "Car",
+    "p": 0.127
+   },
+   {
+    "label": "Boat, Water vehicle",
+    "p": 0.1
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.099
+   }
+  ],
+  "closest": [
+   [
+    "an airplane flying overhead",
+    2.98
+   ],
+   [
+    "a deep sub bass",
+    2.85
+   ],
+   [
+    "a big braam",
+    2.74
+   ],
+   [
+    "an electrical hum",
+    2.58
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_overrun_low": {
+  "words": "a car engine running",
+  "z": 2.78,
+  "verdict": "plausible",
+  "summary": "3.01 s busy, 9.3 onsets/s, tonal, pitch ~75 Hz (D2) (attack 0 ms). Sounds most like: a big braam (z +2.6), an error buzz (z +2.5), a motorcycle revving (z +2.5) [plausible reading]. Other readings: an electrical hum (ambience, z +2.3). AudioSet: Vehicle 0.35, Car 0.16, Motorboat, speedboat 0.12. peak -6.0 dBFS, -13.1 LUFS, brightness 320 Hz, bandwidth 2.6 kHz, noise floor -16 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a big braam",
+    "category": "impacts",
+    "z": 2.67,
+    "cosine": 0.259,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 2.57,
+    "cosine": 0.223,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 2.56,
+    "cosine": 0.216,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.35
+   },
+   {
+    "label": "Car",
+    "p": 0.163
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.124
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.075
+   },
+   {
+    "label": "Engine",
+    "p": 0.062
+   }
+  ],
+  "closest": [
+   [
+    "a big braam",
+    2.67
+   ],
+   [
+    "a deep sub bass",
+    2.63
+   ],
+   [
+    "an error buzz",
+    2.57
+   ],
+   [
+    "a motorcycle revving",
+    2.56
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_heavy_upper": {
+  "words": "a car engine running",
+  "z": 3.93,
+  "verdict": "strong",
+  "summary": "4.27 s busy, 9.1 onsets/s, tonal, pitch ~58 Hz (Bb1) (attack 90 ms). Sounds most like: an electrical hum (z +3.2), a computer fan hum (z +2.9), a big braam (z +2.6) [clear reading]. Other readings: a motorcycle revving (everyday, z +2.6). AudioSet: Vehicle 0.35, Whir 0.24, Car 0.19. peak -6.0 dBFS, -13.6 LUFS, brightness 476 Hz, bandwidth 5.1 kHz, noise floor -17 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.26,
+    "cosine": 0.242,
+    "verdict": "strong"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.95,
+    "cosine": 0.225,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a big braam",
+    "category": "impacts",
+    "z": 2.69,
+    "cosine": 0.254,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.355
+   },
+   {
+    "label": "Whir",
+    "p": 0.243
+   },
+   {
+    "label": "Car",
+    "p": 0.192
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.115
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.108
+   }
+  ],
+  "closest": [
+   [
+    "an electrical hum",
+    3.26
+   ],
+   [
+    "a computer fan hum",
+    2.95
+   ],
+   [
+    "a big braam",
+    2.69
+   ],
+   [
+    "a motorcycle revving",
+    2.62
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_high": {
+  "words": "a car engine running",
+  "z": 2.79,
+  "verdict": "plausible",
+  "summary": "3.73 s 3 separate events, tonal, pitch ~91 Hz (F#2) (attack 28 ms). Sounds most like: a power drill (z +3.6), a vacuum cleaner (z +3.5), a phone vibration buzz (z +3.0) [clear reading]. Other readings: a computer fan hum (ambience, z +2.7), a balloon squeak (foley, z +2.2). AudioSet: Vehicle 0.29, Engine 0.16, Medium engine (mid frequency) 0.14. peak -5.9 dBFS, -13.7 LUFS, brightness 2.6 kHz, band",
+  "top_tags": [
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.64,
+    "cosine": 0.286,
+    "verdict": "strong"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 3.5,
+    "cosine": 0.284,
+    "verdict": "strong"
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.06,
+    "cosine": 0.249,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.29
+   },
+   {
+    "label": "Engine",
+    "p": 0.156
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.14
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.103
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.085
+   }
+  ],
+  "closest": [
+   [
+    "a power drill",
+    3.64
+   ],
+   [
+    "a vacuum cleaner",
+    3.5
+   ],
+   [
+    "a phone vibration buzz",
+    3.06
+   ],
+   [
+    "a microwave beep",
+    2.91
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_low": {
+  "words": "a car engine running",
+  "z": 4.16,
+  "verdict": "strong",
+  "summary": "3.64 s busy, 7.4 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 4 ms). Sounds most like: a motorcycle revving (z +3.1), an electrical hum (z +3.0), a computer fan hum (z +2.7) [clear reading]. Other readings: a low rumble (impacts, z +2.1). AudioSet: Vehicle 0.32, Engine 0.25, Medium engine (mid frequency) 0.21. peak -6.0 dBFS, -13.1 LUFS, brightness 1.3 kHz, bandwidth 6.5 kHz, noise floor -15 dBFS, ",
+  "top_tags": [
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 3.13,
+    "cosine": 0.308,
+    "verdict": "strong"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.05,
+    "cosine": 0.274,
+    "verdict": "strong"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.71,
+    "cosine": 0.252,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.317
+   },
+   {
+    "label": "Engine",
+    "p": 0.253
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.215
+   },
+   {
+    "label": "Idling",
+    "p": 0.192
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.147
+   }
+  ],
+  "closest": [
+   [
+    "a motorcycle revving",
+    3.13
+   ],
+   [
+    "an electrical hum",
+    3.05
+   ],
+   [
+    "a computer fan hum",
+    2.71
+   ],
+   [
+    "a power drill",
+    2.5
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_mid": {
+  "words": "a car engine running",
+  "z": 3.15,
+  "verdict": "strong",
+  "summary": "3.13 s busy, 2.2 onsets/s, tonal, pitch ~54 Hz (A1) (attack 14 ms). Sounds most like: an error buzz (z +2.7), a computer fan hum (z +2.7), an electrical hum (z +2.5) [plausible reading]. Other readings: a microwave beep (everyday, z +2.4). AudioSet: Vehicle 0.25, Engine 0.20, Medium engine (mid frequency) 0.15. peak -6.0 dBFS, -15.2 LUFS, brightness 1.8 kHz, bandwidth 12.9 kHz, noise floor -18 dBF",
+  "top_tags": [
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 2.78,
+    "cosine": 0.293,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.71,
+    "cosine": 0.261,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.59,
+    "cosine": 0.24,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.247
+   },
+   {
+    "label": "Engine",
+    "p": 0.196
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.148
+   },
+   {
+    "label": "Idling",
+    "p": 0.116
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.096
+   }
+  ],
+  "closest": [
+   [
+    "an error buzz",
+    2.78
+   ],
+   [
+    "a computer fan hum",
+    2.71
+   ],
+   [
+    "an electrical hum",
+    2.59
+   ],
+   [
+    "a microwave beep",
+    2.4
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_overrun": {
+  "words": "a car engine running",
+  "z": 2.79,
+  "verdict": "plausible",
+  "summary": "3.69 s 5 separate events, tonal, pitch ~88 Hz (F2) (attack 69 ms). Sounds most like: a power drill (z +3.7), a vacuum cleaner (z +3.2), a microwave beep (z +3.1) [clear reading]. Other readings: an error buzz (ui, z +3.0), an electrical hum (ambience, z +2.8). AudioSet: Vehicle 0.37, Engine 0.17, Motorboat, speedboat 0.12. peak -6.0 dBFS, -13.6 LUFS, brightness 2.8 kHz, bandwidth 20.5 kHz, noise f",
+  "top_tags": [
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.7,
+    "cosine": 0.328,
+    "verdict": "strong"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 3.25,
+    "cosine": 0.291,
+    "verdict": "strong"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.12,
+    "cosine": 0.295,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.369
+   },
+   {
+    "label": "Engine",
+    "p": 0.173
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.12
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.112
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.091
+   }
+  ],
+  "closest": [
+   [
+    "a power drill",
+    3.7
+   ],
+   [
+    "a vacuum cleaner",
+    3.25
+   ],
+   [
+    "a microwave beep",
+    3.12
+   ],
+   [
+    "an error buzz",
+    3.07
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_overrun_low": {
+  "words": "a car engine running",
+  "z": 3.03,
+  "verdict": "strong",
+  "summary": "3.67 s busy, 2.7 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 33 ms). Sounds most like: a microwave beep (z +3.1), a power drill (z +3.0), a car engine starting (z +3.0) [clear reading]. Other readings: a city street with traffic (ambience, z +2.2), an error buzz (ui, z +2.1). AudioSet: Vehicle 0.30, Engine 0.15, Medium engine (mid frequency) 0.12. peak -6.0 dBFS, -13.7 LUFS, brightness 2.5 kHz, ba",
+  "top_tags": [
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.11,
+    "cosine": 0.247,
+    "verdict": "strong"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.03,
+    "cosine": 0.213,
+    "verdict": "strong"
+   },
+   {
+    "term": "a car engine starting",
+    "category": "everyday",
+    "z": 3.0,
+    "cosine": 0.247,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.296
+   },
+   {
+    "label": "Engine",
+    "p": 0.152
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.12
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.102
+   },
+   {
+    "label": "Idling",
+    "p": 0.072
+   }
+  ],
+  "closest": [
+   [
+    "a microwave beep",
+    3.11
+   ],
+   [
+    "a power drill",
+    3.03
+   ],
+   [
+    "a car engine starting",
+    3.0
+   ],
+   [
+    "a vacuum cleaner",
+    2.34
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_upper": {
+  "words": "a car engine running",
+  "z": 3.7,
+  "verdict": "strong",
+  "summary": "3.19 s busy, 1.6 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 6 ms). Sounds most like: a computer fan hum (z +2.6), an electrical hum (z +2.5), a power drill (z +2.4) [plausible reading]. Other readings: an error buzz (ui, z +2.4), a big braam (impacts, z +2.2). AudioSet: Vehicle 0.24, Engine 0.12, Car 0.11. peak -6.0 dBFS, -14.9 LUFS, brightness 2.3 kHz, bandwidth 20.5 kHz, noise floor -19 dBFS, m",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.61,
+    "cosine": 0.205,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.59,
+    "cosine": 0.194,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.49,
+    "cosine": 0.192,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.236
+   },
+   {
+    "label": "Engine",
+    "p": 0.122
+   },
+   {
+    "label": "Car",
+    "p": 0.11
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.095
+   },
+   {
+    "label": "Music",
+    "p": 0.072
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    2.61
+   ],
+   [
+    "an electrical hum",
+    2.59
+   ],
+   [
+    "a power drill",
+    2.49
+   ],
+   [
+    "an error buzz",
+    2.47
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_v8hi_high": {
+  "words": "a car engine running",
+  "z": 3.53,
+  "verdict": "strong",
+  "summary": "3.32 s sustained, tonal, pitch ~80 Hz (Eb2) (attack 15 ms). Sounds most like: a phone vibration buzz (z +3.1), a car horn honking (z +2.5), a power drill (z +2.4) [clear reading]. Other readings: an electrical hum (ambience, z +2.0). AudioSet: Vehicle 0.31, Accelerating, revving, vroom 0.30, Engine 0.26. peak -6.0 dBFS, -13.2 LUFS, brightness 2.6 kHz, bandwidth 16.3 kHz, noise floor -17 dBFS, mono",
+  "top_tags": [
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.13,
+    "cosine": 0.22,
+    "verdict": "strong"
+   },
+   {
+    "term": "a car horn honking",
+    "category": "everyday",
+    "z": 2.51,
+    "cosine": 0.127,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.46,
+    "cosine": 0.153,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.313
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.304
+   },
+   {
+    "label": "Engine",
+    "p": 0.262
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.255
+   },
+   {
+    "label": "Car",
+    "p": 0.176
+   }
+  ],
+  "closest": [
+   [
+    "a phone vibration buzz",
+    3.13
+   ],
+   [
+    "a car horn honking",
+    2.51
+   ],
+   [
+    "a power drill",
+    2.46
+   ],
+   [
+    "an error buzz",
+    2.46
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_v8hi_idle": {
+  "words": "a car engine running",
+  "z": 3.94,
+  "verdict": "strong",
+  "summary": "6.38 s busy, 6.4 onsets/s, tonal, pitch ~73 Hz (D2) (attack 18 ms). Sounds most like: a motorcycle revving (z +4.4), a car engine starting (z +3.5), a phone vibration buzz (z +3.0) [clear reading]. Other readings: a city street with traffic (ambience, z +2.3). Unvalidated hint: a man shouting (z +3.1). AudioSet: Speech 0.61, Vehicle 0.50, Medium engine (mid frequency) 0.16. peak -6.0 dBFS, -15.5 L",
+  "top_tags": [
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 4.49,
+    "cosine": 0.375,
+    "verdict": "strong"
+   },
+   {
+    "term": "a car engine starting",
+    "category": "everyday",
+    "z": 3.52,
+    "cosine": 0.314,
+    "verdict": "strong"
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.07,
+    "cosine": 0.255,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Speech",
+    "p": 0.61
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.501
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.159
+   },
+   {
+    "label": "Car",
+    "p": 0.143
+   },
+   {
+    "label": "Engine",
+    "p": 0.133
+   }
+  ],
+  "closest": [
+   [
+    "a motorcycle revving",
+    4.49
+   ],
+   [
+    "a car engine starting",
+    3.52
+   ],
+   [
+    "a man shouting",
+    3.18
+   ],
+   [
+    "a phone vibration buzz",
+    3.07
+   ]
+  ],
+  "heard_as": "as is"
+ },
+ "eng_v8hi_low": {
+  "words": "a car engine running",
+  "z": 3.47,
+  "verdict": "strong",
+  "summary": "3.20 s busy, 7.8 onsets/s, tonal, pitch ~57 Hz (A1) (attack 12 ms). Sounds most like: a motorcycle revving (z +3.2), a phone vibration buzz (z +2.6), a car engine starting (z +2.5) [clear reading]. Other readings: an electrical hum (ambience, z +2.5). AudioSet: Vehicle 0.25, Medium engine (mid frequency) 0.18, Accelerating, revving, vroom 0.14. peak -6.0 dBFS, -13.4 LUFS, brightness 1.7 kHz, bandw",
+  "top_tags": [
+   {
+    "term": "a motorcycle revving",
+    "category": "everyday",
+    "z": 3.22,
+    "cosine": 0.29,
+    "verdict": "strong"
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 2.61,
+    "cosine": 0.227,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a car engine starting",
+    "category": "everyday",
+    "z": 2.56,
+    "cosine": 0.247,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.246
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.185
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.141
+   },
+   {
+    "label": "Engine",
+    "p": 0.114
+   },
+   {
+    "label": "Idling",
+    "p": 0.09
+   }
+  ],
+  "closest": [
+   [
+    "a motorcycle revving",
+    3.22
+   ],
+   [
+    "a phone vibration buzz",
+    2.61
+   ],
+   [
+    "a car engine starting",
+    2.56
+   ],
+   [
+    "an electrical hum",
+    2.5
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_v8hi_mid": {
+  "words": "a car engine running",
+  "z": 2.52,
+  "verdict": "plausible",
+  "summary": "3.17 s busy, 2.8 onsets/s, tonal, pitch ~102 Hz (Ab2) (attack 7 ms). Sounds most like: a vacuum cleaner (z +3.2), a power drill (z +3.0), an error buzz (z +2.6) [clear reading]. Other readings: an electrical hum (ambience, z +2.2), a snare hit (impacts, z +2.1). AudioSet: Vehicle 0.33, Engine 0.28, Medium engine (mid frequency) 0.24. peak -6.0 dBFS, -12.7 LUFS, brightness 2.2 kHz, bandwidth 16.3 k",
+  "top_tags": [
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 3.26,
+    "cosine": 0.265,
+    "verdict": "strong"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 3.0,
+    "cosine": 0.232,
+    "verdict": "strong"
+   },
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 2.67,
+    "cosine": 0.229,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.33
+   },
+   {
+    "label": "Engine",
+    "p": 0.276
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.239
+   },
+   {
+    "label": "Idling",
+    "p": 0.144
+   },
+   {
+    "label": "Accelerating, revving, vroom",
+    "p": 0.121
+   }
+  ],
+  "closest": [
+   [
+    "a vacuum cleaner",
+    3.26
+   ],
+   [
+    "a power drill",
+    3.0
+   ],
+   [
+    "an error buzz",
+    2.67
+   ],
+   [
+    "a snare roll",
+    2.55
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_v8hi_overrun": {
+  "words": "a car engine running",
+  "z": 2.62,
+  "verdict": "plausible",
+  "summary": "4.26 s busy, 5.4 onsets/s, tonal, pitch ~55 Hz (A1) (attack 0 ms). Sounds most like: an error buzz (z +3.4), a phone vibration buzz (z +3.1), an electrical hum (z +3.0) [clear reading]. Other readings: a vacuum cleaner (everyday, z +2.7). AudioSet tagger unsure (Vehicle 0.08, Music 0.06). peak -6.0 dBFS, -14.4 LUFS, brightness 1.3 kHz, bandwidth 6.5 kHz, noise floor -18 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 3.49,
+    "cosine": 0.354,
+    "verdict": "strong"
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.16,
+    "cosine": 0.311,
+    "verdict": "strong"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 3.05,
+    "cosine": 0.28,
+    "verdict": "strong"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.08
+   },
+   {
+    "label": "Music",
+    "p": 0.064
+   }
+  ],
+  "closest": [
+   [
+    "an error buzz",
+    3.49
+   ],
+   [
+    "a phone vibration buzz",
+    3.16
+   ],
+   [
+    "an electrical hum",
+    3.05
+   ],
+   [
+    "a computer fan hum",
+    2.9
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "eng_v8hi_upper": {
+  "words": "a car engine running",
+  "z": 2.67,
+  "verdict": "plausible",
+  "summary": "3.27 s busy, 5.8 onsets/s, tonal, pitch ~127 Hz (C3) (attack 119 ms). Sounds most like: an error buzz (z +3.1), a power drill (z +2.7), a vacuum cleaner (z +2.6) [clear reading]. Other readings: a computer fan hum (ambience, z +2.3). AudioSet: Vehicle 0.23, Engine 0.16, Medium engine (mid frequency) 0.09. peak -6.0 dBFS, -14.6 LUFS, brightness 2.1 kHz, bandwidth 16.3 kHz, noise floor -19 dBFS, mon",
+  "top_tags": [
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 3.12,
+    "cosine": 0.261,
+    "verdict": "strong"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.73,
+    "cosine": 0.197,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.65,
+    "cosine": 0.199,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.232
+   },
+   {
+    "label": "Engine",
+    "p": 0.161
+   },
+   {
+    "label": "Medium engine (mid frequency)",
+    "p": 0.09
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.078
+   },
+   {
+    "label": "Speech",
+    "p": 0.061
+   }
+  ],
+  "closest": [
+   [
+    "an error buzz",
+    3.12
+   ],
+   [
+    "a power drill",
+    2.73
+   ],
+   [
+    "a vacuum cleaner",
+    2.65
+   ],
+   [
+    "a microwave beep",
+    2.57
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_halo_turbine": {
+  "words": "an electric motor whine",
+  "z": 2.64,
+  "verdict": "plausible",
+  "summary": "4.89 s busy, 4.7 onsets/s, tonal, pitch ~274 Hz (C#4) (attack 17 ms). Sounds most like: a train passing (z +3.3), a kettle whistling (z +3.1), a power drill (z +2.3) [clear reading]. Character: loud. AudioSet: Train 0.77, Rail transport 0.49, Railroad car, train wagon 0.46. peak -6.0 dBFS, -19.1 LUFS, brightness 2.2 kHz, bandwidth 16.3 kHz, noise floor -28 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a train passing",
+    "category": "everyday",
+    "z": 3.38,
+    "cosine": 0.28,
+    "verdict": "strong"
+   },
+   {
+    "term": "a kettle whistling",
+    "category": "everyday",
+    "z": 3.17,
+    "cosine": 0.219,
+    "verdict": "strong"
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.31,
+    "cosine": 0.179,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Train",
+    "p": 0.767
+   },
+   {
+    "label": "Rail transport",
+    "p": 0.49
+   },
+   {
+    "label": "Railroad car, train wagon",
+    "p": 0.458
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.38
+   },
+   {
+    "label": "Subway, metro, underground",
+    "p": 0.368
+   }
+  ],
+  "closest": [
+   [
+    "a train passing",
+    3.38
+   ],
+   [
+    "a kettle whistling",
+    3.17
+   ],
+   [
+    "a power drill",
+    2.31
+   ],
+   [
+    "a baby crying",
+    2.21
+   ]
+  ],
+  "heard_as": "as is"
+ },
+ "hover_halo_whine": {
+  "words": "an electric motor whine",
+  "z": 3.08,
+  "verdict": "strong",
+  "summary": "5.76 s busy, 6.9 onsets/s (attack 11 ms). Sounds most like: a microwave beep (z +3.1), a cash register (z +2.8), a printer printing (z +2.6) [clear reading]. Other readings: a body falling on the ground (impacts, z +2.5), footsteps on wood (foley, z +2.3). AudioSet: Train 0.83, Vehicle 0.60, Railroad car, train wagon 0.56. peak -6.0 dBFS, -21.9 LUFS, brightness 963 Hz, bandwidth 12.9 kHz, noise fl",
+  "top_tags": [
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.17,
+    "cosine": 0.297,
+    "verdict": "strong"
+   },
+   {
+    "term": "a cash register",
+    "category": "everyday",
+    "z": 2.85,
+    "cosine": 0.274,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a printer printing",
+    "category": "everyday",
+    "z": 2.64,
+    "cosine": 0.251,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Train",
+    "p": 0.826
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.599
+   },
+   {
+    "label": "Railroad car, train wagon",
+    "p": 0.559
+   },
+   {
+    "label": "Rail transport",
+    "p": 0.51
+   },
+   {
+    "label": "Clickety-clack",
+    "p": 0.192
+   }
+  ],
+  "closest": [
+   [
+    "a microwave beep",
+    3.17
+   ],
+   [
+    "a cash register",
+    2.85
+   ],
+   [
+    "a printer printing",
+    2.64
+   ],
+   [
+    "a body falling on the ground",
+    2.59
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_hum": {
+  "words": "an electric motor humming",
+  "z": 2.11,
+  "verdict": "weak",
+  "summary": "7.70 s busy, 10.8 onsets/s, tonal, pitch ~72 Hz (D2) (attack 112 ms). Sounds most like: a low rumble (z +3.1), a sub bass drop (z +2.7), a deep cinematic boom (z +2.4) [clear reading]. Other readings: an electrical hum (ambience, z +2.3), a deep cinematic whoosh (transitions, z +2.0). Unvalidated hint: a deep sub bass (z +3.1). AudioSet: Rumble 0.31, Explosion 0.25, Eruption 0.11. peak -6.0 dBFS, ",
+  "top_tags": [
+   {
+    "term": "a low rumble",
+    "category": "impacts",
+    "z": 3.18,
+    "cosine": 0.356,
+    "verdict": "strong"
+   },
+   {
+    "term": "a sub bass drop",
+    "category": "impacts",
+    "z": 2.76,
+    "cosine": 0.337,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 2.4,
+    "cosine": 0.273,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rumble",
+    "p": 0.312
+   },
+   {
+    "label": "Explosion",
+    "p": 0.251
+   },
+   {
+    "label": "Eruption",
+    "p": 0.114
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.099
+   }
+  ],
+  "closest": [
+   [
+    "a low rumble",
+    3.18
+   ],
+   [
+    "a deep sub bass",
+    3.16
+   ],
+   [
+    "a sub bass drop",
+    2.76
+   ],
+   [
+    "a deep cinematic boom",
+    2.4
+   ]
+  ],
+  "heard_as": "as is"
+ },
+ "hover_mantis_turbine": {
+  "words": "an electric motor whine",
+  "z": 3.59,
+  "verdict": "strong",
+  "summary": "4.61 s busy, 5.0 onsets/s, tonal, pitch ~69 Hz (C#2) (attack 166 ms). Sounds most like: a microwave beep (z +3.6), a computer fan hum (z +2.7), an electrical hum (z +2.5) [clear reading]. Other readings: an error buzz (ui, z +2.2). AudioSet: Vehicle 0.36, Car 0.13, Music 0.12. peak -6.0 dBFS, -16.9 LUFS, brightness 914 Hz, bandwidth 6.5 kHz, noise floor -21 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.64,
+    "cosine": 0.284,
+    "verdict": "strong"
+   },
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 2.78,
+    "cosine": 0.183,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.58,
+    "cosine": 0.157,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.362
+   },
+   {
+    "label": "Car",
+    "p": 0.129
+   },
+   {
+    "label": "Music",
+    "p": 0.12
+   },
+   {
+    "label": "Whir",
+    "p": 0.075
+   },
+   {
+    "label": "Engine",
+    "p": 0.052
+   }
+  ],
+  "closest": [
+   [
+    "a microwave beep",
+    3.64
+   ],
+   [
+    "a computer fan hum",
+    2.78
+   ],
+   [
+    "an electrical hum",
+    2.58
+   ],
+   [
+    "a printer printing",
+    2.3
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_mantis_whine": {
+  "words": "an electric motor whine",
+  "z": 2.95,
+  "verdict": "plausible",
+  "summary": "3.66 s busy, 9.8 onsets/s, tonal, pitch ~79 Hz (Eb2) (attack 42 ms). Sounds most like: a kettle whistling (z +2.6), a microwave beep (z +2.5), a metal scrape (z +2.2) [plausible reading]. Other readings: an electrical hum (ambience, z +2.2), a metallic clang (impacts, z +2.0). Character: metallic. AudioSet: Music 0.23, Vehicle 0.08, Electronic music 0.07. peak -6.0 dBFS, -16.0 LUFS, brightness 701",
+  "top_tags": [
+   {
+    "term": "a kettle whistling",
+    "category": "everyday",
+    "z": 2.6,
+    "cosine": 0.134,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.5,
+    "cosine": 0.188,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a metal scrape",
+    "category": "foley",
+    "z": 2.29,
+    "cosine": 0.137,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Music",
+    "p": 0.225
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.082
+   },
+   {
+    "label": "Electronic music",
+    "p": 0.065
+   }
+  ],
+  "closest": [
+   [
+    "a kettle whistling",
+    2.6
+   ],
+   [
+    "a microwave beep",
+    2.5
+   ],
+   [
+    "a metal scrape",
+    2.29
+   ],
+   [
+    "an electrical hum",
+    2.24
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_turbine": {
+  "words": "an electric motor whine",
+  "z": 3.65,
+  "verdict": "strong",
+  "summary": "3.39 s busy, 9.1 onsets/s, tonal, pitch ~72 Hz (D2) (attack 81 ms). Sounds most like: a computer fan hum (z +3.0), a microwave beep (z +2.7), an electrical hum (z +2.5) [clear reading]. Other readings: a low rumble (impacts, z +2.2). AudioSet: Vehicle 0.49, Car 0.17, Bus 0.11. peak -6.0 dBFS, -16.2 LUFS, brightness 736 Hz, bandwidth 5.1 kHz, noise floor -22 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.08,
+    "cosine": 0.243,
+    "verdict": "strong"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.77,
+    "cosine": 0.241,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.53,
+    "cosine": 0.185,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.489
+   },
+   {
+    "label": "Car",
+    "p": 0.166
+   },
+   {
+    "label": "Bus",
+    "p": 0.114
+   },
+   {
+    "label": "Whir",
+    "p": 0.095
+   },
+   {
+    "label": "Heavy engine (low frequency)",
+    "p": 0.068
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    3.08
+   ],
+   [
+    "a microwave beep",
+    2.77
+   ],
+   [
+    "an electrical hum",
+    2.53
+   ],
+   [
+    "an airplane flying overhead",
+    2.3
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_whine": {
+  "words": "an electric motor whine",
+  "z": 3.16,
+  "verdict": "strong",
+  "summary": "3.04 s busy, 7.2 onsets/s, tonal, pitch ~69 Hz (C#2) (attack 1 ms). Sounds most like: a train passing (z +2.6), a microwave beep (z +2.4), a body falling on the ground (z +2.3) [plausible reading]. Other readings: a computer fan hum (ambience, z +2.2), a gust of wind rushing past (transitions, z +2.0). AudioSet: Vehicle 0.45, Car 0.14, Whir 0.09. peak -6.0 dBFS, -17.4 LUFS, brightness 744 Hz, band",
+  "top_tags": [
+   {
+    "term": "a train passing",
+    "category": "everyday",
+    "z": 2.66,
+    "cosine": 0.206,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.44,
+    "cosine": 0.206,
+    "verdict": "weak"
+   },
+   {
+    "term": "a body falling on the ground",
+    "category": "impacts",
+    "z": 2.33,
+    "cosine": 0.171,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.45
+   },
+   {
+    "label": "Car",
+    "p": 0.136
+   },
+   {
+    "label": "Whir",
+    "p": 0.086
+   },
+   {
+    "label": "Rumble",
+    "p": 0.065
+   },
+   {
+    "label": "Engine",
+    "p": 0.064
+   }
+  ],
+  "closest": [
+   [
+    "a train passing",
+    2.66
+   ],
+   [
+    "a microwave beep",
+    2.44
+   ],
+   [
+    "a body falling on the ground",
+    2.33
+   ],
+   [
+    "a low rumble",
+    2.31
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_zenith_turbine": {
+  "words": "an electric motor whine",
+  "z": 2.8,
+  "verdict": "plausible",
+  "summary": "3.39 s busy, 7.4 onsets/s, tonal, pitch ~70 Hz (C#2) (attack 24 ms). Sounds most like: a computer fan hum (z +3.2), a microwave beep (z +2.7), an electrical hum (z +2.6) [clear reading]. Other readings: a low rumble (impacts, z +2.1), an error buzz (ui, z +1.6). AudioSet: Vehicle 0.49, Car 0.15, Rumble 0.09. peak -6.0 dBFS, -15.6 LUFS, brightness 760 Hz, bandwidth 5.1 kHz, noise floor -20 dBFS, mo",
+  "top_tags": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.23,
+    "cosine": 0.335,
+    "verdict": "strong"
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.79,
+    "cosine": 0.316,
+    "verdict": "plausible"
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.67,
+    "cosine": 0.269,
+    "verdict": "plausible"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.487
+   },
+   {
+    "label": "Car",
+    "p": 0.146
+   },
+   {
+    "label": "Rumble",
+    "p": 0.088
+   },
+   {
+    "label": "Aircraft",
+    "p": 0.077
+   },
+   {
+    "label": "Whir",
+    "p": 0.072
+   }
+  ],
+  "closest": [
+   [
+    "a computer fan hum",
+    3.23
+   ],
+   [
+    "a microwave beep",
+    2.79
+   ],
+   [
+    "an electrical hum",
+    2.67
+   ],
+   [
+    "a low rumble",
+    2.14
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ },
+ "hover_zenith_whine": {
+  "words": "an electric motor whine",
+  "z": 3.2,
+  "verdict": "strong",
+  "summary": "4.77 s busy, 4.4 onsets/s, tonal, pitch ~71 Hz (D2) (attack 187 ms). Sounds most like: a microwave beep (z +3.0), a body falling on the ground (z +2.9), a busy cafe (z +2.2) [clear reading]. Other readings: footsteps on wood (foley, z +2.0). AudioSet: Vehicle 0.42, Train 0.33, Sliding door 0.21. peak -6.0 dBFS, -16.6 LUFS, brightness 870 Hz, bandwidth 8.1 kHz, noise floor -22 dBFS, mono.",
+  "top_tags": [
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 3.0,
+    "cosine": 0.25,
+    "verdict": "strong"
+   },
+   {
+    "term": "a body falling on the ground",
+    "category": "impacts",
+    "z": 2.93,
+    "cosine": 0.219,
+    "verdict": "plausible"
+   },
+   {
+    "term": "a busy cafe",
+    "category": "ambience",
+    "z": 2.23,
+    "cosine": 0.07,
+    "verdict": "weak"
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.421
+   },
+   {
+    "label": "Train",
+    "p": 0.329
+   },
+   {
+    "label": "Sliding door",
+    "p": 0.207
+   },
+   {
+    "label": "Railroad car, train wagon",
+    "p": 0.151
+   },
+   {
+    "label": "Rail transport",
+    "p": 0.112
+   }
+  ],
+  "closest": [
+   [
+    "a microwave beep",
+    3.0
+   ],
+   [
+    "a body falling on the ground",
+    2.93
+   ],
+   [
+    "a busy cafe",
+    2.23
+   ],
+   [
+    "a train passing",
+    2.22
+   ]
+  ],
+  "heard_as": "repeated to 3 s"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "roster_id": "ridge",
+ "note": "Ridge, from a Sketchfab model by TiyaMakes (CC BY). Written by art_src/cars/sketchfab/tools/sf_build.py.",
+ "length_m": 4.2,
+ "paint_default": "#5b6470",
+ "maker": "kelvane",
+ "model_cell": "model_ridge",
+ "rim_ratio": 0.64,
+ "wheel_design": {
+  "spokes": 6,
+  "split": false
+ },
+ "arch_gap": 0.03,
+ "crease_deg": 38,
+ "tyre_tread": {
+  "blocks": 34,
+  "depth": 0.022
+ }
+}

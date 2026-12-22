@@ -1,0 +1,18 @@
+{
+	"format": 1,
+	"note": "The four unlock only conditions, DESIGN.md section 6. Evaluated by unlocks/unlock_tracker.gd from the profile and the event bus. Never from a purchase, never from Rookie.",
+	"unlocks": [
+		{"id": "rook_knockout", "car": "rook", "kind": "count", "counter": "knockout_wins", "target": 5,
+			"signal": "event_result", "mode": "knockout", "difficulties": ["pro", "legend"], "place": 1,
+			"text": "Win 5 Knockout events at Pro or Legend"},
+		{"id": "wraith_finale", "car": "wraith", "kind": "flag", "flag": "d4_finale_won", "target": 1,
+			"signal": "event_result", "event_id": "d4e6", "place": 1,
+			"text": "Win the District 4 finale"},
+		{"id": "cinder_mastery", "car": "cinder", "kind": "mastery", "counter": "mastery10_cars", "target": 3, "level": 10,
+			"signal": "mastery_level",
+			"text": "Reach mastery 10 with any 3 cars"},
+		{"id": "halo_grudges", "car": "halo", "kind": "set", "counter": "settled_drivers", "target": 5,
+			"signal": "grudge_settled",
+			"text": "Settle grudges with 5 different drivers"}
+	]
+}

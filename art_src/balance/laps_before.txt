@@ -1,0 +1,5 @@
+LAP blade 62.741 top 59.48 impacts 0
+LAP vapor 62.802 top 61.85 impacts 0
+LAP tempest 59.947 top 66.94 impacts 0
+LAP skiff 68.182 top 59.85 impacts 0
+LAP meridian 58.939 top 68.02 impacts 0

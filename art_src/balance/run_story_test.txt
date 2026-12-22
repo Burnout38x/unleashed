@@ -1,0 +1,52 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ok   the story data loads and validates
+ok   40 missions with unique ids (40 ids, 40 unique)
+ok   five chapters in order
+ok   each chapter: the design's cap, 5 required, 2 optional, ends on its boss (Vex, Marrow, Tallis, Corvo, Sable)
+ok   the ladder: ten seats, ten holders, Sable holds the tenth
+ok   no two neighbouring missions share a type (across chapter ends too) ([])
+ok   all eight mission types are used ({ "chase": 5, "escape": 4, "time_gates": 5, "drift_trial": 5, "race": 7, "takedown_targets": 5, "boss": 5, "escort": 4 })
+ok   difficulty builds: race margins grow and the time gate clock tightens chapter by chapter
+ok   every driver's car exists in the roster and every driver has a rival paint ([])
+ok   every objective, place and driver reference exists or the mission is marked as coming ([])
+ok   chapter one is fully playable on Saltline (Kiln missions stand in there until Kiln exists)
+ok   a mission at a place not built says which place it waits for (Coming with Kiln District)
+     coming later: 29 missions
+ok   all 40 configs meet the race's shape: rules, cars, grid names, objective scripts
+ok   every radio line is at most 12 words and under 90 characters (373 lines; [])
+ok   the crew chief and all ten drivers speak ({ "chief": 222, "vex": 24, "wren": 18, "marrow": 18, "dune": 12, "kite": 17, "tallis": 17, "brask": 11, "ilse": 11, "corvo": 15, "sable": 8 })
+ok   briefs and star lines fit a phone line; two to six radio lines before and during each mission
+ok   every story text passes the gate's text rules (sentence case, no placeholder words, no glyphs) ([])
+ok   no mission file carries an amount: pay comes from the economy's tables ([])
+ok   the brief's reward for c1_m1 (1 stars, pro) is what the economy pays (paid { "coins": 950, "embers": 8, "new_stars": 1, "first": true }, shown 950 / 8)
+ok   the brief's reward for c2_boss (3 stars, legend) is what the economy pays (paid { "coins": 2062, "embers": 40, "new_stars": 3, "first": true }, shown 2062 / 40)
+ok   the brief's reward for c3_o1 (2 stars, rookie, loaner) is what the economy pays (paid { "coins": 1145, "embers": 14, "new_stars": 2, "first": true }, shown 1145 / 14)
+ok   the brief's reward for c5_boss (3 stars, pro, loaner) is what the economy pays (paid { "coins": 1570, "embers": 39, "new_stars": 3, "first": true }, shown 1570 / 39)
+ok   chapter one pays a District 1 Circuit win: 600 coins and 3 Embers ({ "coins": 800, "embers": 3, "star_coins": 150, "star_embers": 5, "replay": 0.5, "paint": false, "tint": false })
+ok   a new profile starts at Uninvited with chapter two closed
+ok   a closed chapter says which district opens it (Opens with district 2)
+ok   the unlock chain reaches and wins the finale from a new profile, all 40 missions at 3 stars (40 played)
+ok   all ten seats are taken by the end
+ok   the finale grants the tenth seat tint and Sable's paint
+ok   each boss win settles that driver's grudge once ({ "vex": 1, "marrow": 1, "tallis": 1, "corvo": 1, "sable": 1 })
+ok   the story pays through the economy (66960 coins, 884 Embers)
+     c1_m1 Uninvited: 3 stars, +1250 coins, next c1_m2
+     c1_m2 Word gets around: 3 stars, +1250 coins, next c1_m3
+     c1_m3 Radio check: 3 stars, +1250 coins, next c1_m4
+     c1_o1 Brine lines: 3 stars, +1250 coins, next c1_m4
+     c1_o2 Kiln after dark: 3 stars, +1250 coins, next c1_m4
+     c1_m4 Wren's game: 3 stars, +1250 coins, next c1_m5
+     c1_m5 Seat one: 3 stars, +1250 coins, next c1_boss
+     c1_boss Vex: 3 stars, +1250 coins, next 
+ok   chapter one plays mission by mission on Saltline with stubbed results, 3 stars each, paid each time
+ok   after chapter one two seats are taken and chapter two waits for district 2
+ok   a failed mission pays nothing and opens nothing
+ok   a failed mission has its own radio line
+ok   a boss heat lost carries the series into the next heat's config
+ok   a boss series won 2 to 1 earns two stars (no sweep) ([true, false, true])
+ok   the boss win takes seat 2 and clears the series
+FAIL a replay pays half (300 coins at Pro in chapter one) (400)
+STORY FAIL a replay pays half (300 coins at Pro in chapter one): 400
+WARNING: 1 ObjectDB instance was leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

@@ -1,0 +1,110 @@
+{
+ "ui_move": {
+  "words": "a soft interface click",
+  "z": 2.5,
+  "top_guesses": [
+   [
+    "a snare hit",
+    3.21
+   ],
+   [
+    "a single mechanical keyboard key press",
+    2.78
+   ],
+   [
+    "an error buzz",
+    2.66
+   ]
+  ]
+ },
+ "ui_select": {
+  "words": "a soft interface click",
+  "z": 2.5,
+  "top_guesses": [
+   [
+    "a single mechanical keyboard key press",
+    3.13
+   ],
+   [
+    "a soft key release click",
+    3.02
+   ],
+   [
+    "an enter key press",
+    2.5
+   ]
+  ]
+ },
+ "ui_back": {
+  "words": "a wooden knock",
+  "z": 2.16,
+  "top_guesses": [
+   [
+    "a wooden block hit",
+    4.0
+   ],
+   [
+    "a snare hit",
+    2.84
+   ],
+   [
+    "a punchy impact hit",
+    2.64
+   ]
+  ]
+ },
+ "ui_error": {
+  "words": "a wooden knock",
+  "z": 2.39,
+  "top_guesses": [
+   [
+    "a wooden block hit",
+    3.59
+   ],
+   [
+    "a punchy impact hit",
+    2.9
+   ],
+   [
+    "a kick drum",
+    2.45
+   ]
+  ]
+ },
+ "ui_purchase": {
+  "words": "a soft interface click",
+  "z": 2.38,
+  "top_guesses": [
+   [
+    "a wooden block hit",
+    3.92
+   ],
+   [
+    "a snare hit",
+    3.23
+   ],
+   [
+    "a crisp interface click",
+    2.61
+   ]
+  ]
+ },
+ "ui_reward": {
+  "words": "a soft air whoosh",
+  "z": 2.42,
+  "top_guesses": [
+   [
+    "a fast whoosh",
+    3.42
+   ],
+   [
+    "a short swish",
+    3.14
+   ],
+   [
+    "a deep cinematic whoosh",
+    2.64
+   ]
+  ]
+ }
+}

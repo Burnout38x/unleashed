@@ -1,0 +1,90 @@
+{
+ "roster_id": "halo",
+ "note": "Halo, from \"(Free) sci-fi flying car cyberpunk edition\" by NIXO (CC BY 4.0). Written by art_src/cars/sketchfab/tools/sf_build.py.",
+ "length_m": 4.2,
+ "paint_default": "#2f8f83",
+ "maker": "orrel",
+ "model_cell": "model_halo",
+ "crease_deg": 38,
+ "look": {
+  "drive_type": "hover",
+  "pad_face_height": 0.545,
+  "pad_mounts": [
+   0.82,
+   1.35
+  ],
+  "nodes": {
+   "body": "body",
+   "cabin": "cabin",
+   "wheels": [],
+   "pads": [
+    "pad_fl",
+    "pad_fr",
+    "pad_rl",
+    "pad_rr"
+   ]
+  },
+  "model_wheels": {},
+  "model_wheel_radius": 0.0,
+  "model_wheel_note": "No wheels: a hover car. Each pad node's origin is the centre of its pad face, on the car code's mounts (half_track_width 0.82, half_wheelbase 1.35) at the pads' rest height (0.545 m above the ground); the hull floats just above.",
+  "slots": [
+   "paint",
+   "glass",
+   "trim",
+   "blade_light",
+   "tail_light",
+   "wheel_cover",
+   "rim_light",
+   "satin",
+   "gloss_black",
+   "metal",
+   "interior",
+   "leather",
+   "grille",
+   "lens",
+   "lamp_lens",
+   "tail_lens",
+   "lamp_bowl",
+   "reflector",
+   "hover_glow",
+   "lights_on",
+   "brake",
+   "reverse",
+   "indicator",
+   "badge_emblem",
+   "badge_wordmark",
+   "badge_model",
+   "badge_cap",
+   "badge_plate"
+  ],
+  "slot_files": {
+   "glass": "glass.tres",
+   "blade_light": "lamp_blade.tres",
+   "tail_light": "lamp_tail.tres",
+   "satin": "satin.tres",
+   "gloss_black": "gloss_black.tres",
+   "metal": "metal.tres",
+   "interior": "interior.tres",
+   "leather": "leather.tres",
+   "grille": "grille.tres",
+   "lens": "lens.tres",
+   "lamp_lens": "lamp_lens.tres",
+   "tail_lens": "tail_lens.tres",
+   "lamp_bowl": "lamp_bowl.tres",
+   "reflector": "reflector.tres",
+   "hover_glow": "hover_glow.tres",
+   "rim_light": "rim_light.tres",
+   "wheel_cover": "wheel_cover.tres",
+   "lights_on": "lights_on.tres",
+   "brake": "brake.tres",
+   "reverse": "reverse.tres",
+   "indicator": "indicator.tres"
+  },
+  "lights": {
+   "nose": "white light seam across the nose (blade_light) over the author's two rows of head lamp elements (lights_on behind a clear lens)",
+   "tail": "the ring pod circling the tail: its trailing face is the ember tail light (tail_light); brake lamp units on the tail face",
+   "pads": "white lip ring round each open ring pad (rim_light)",
+   "lift": "teal glow from each pad's emitter face and inner wall (hover_glow)"
+  }
+ }
+}

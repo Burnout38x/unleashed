@@ -1,0 +1,380 @@
+{
+ "format": 1,
+ "note": "The 16 launch cars, DESIGN.md section 4A and 6. Stats are starting values; tests/roster_test.gd checks them against levels.json. tyre_grip for hover cars is already the hover value. price is null for every car that cannot be bought.",
+ "cars": [
+  {
+   "id": "blade",
+   "name": "Blade",
+   "level": "common",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Balanced coupe",
+   "stats": {
+    "top_kmh": 216,
+    "launch": 12.0,
+    "grip": 1.5,
+    "brake": 17.5,
+    "mass_kg": 1200
+   },
+   "skills": [],
+   "route": "starter",
+   "price": {
+    "coins": 0,
+    "embers": 0
+   },
+   "unlock_id": null,
+   "look": "low canopy coupe, the full width nose blade the brand is known for"
+  },
+  {
+   "id": "pip",
+   "name": "Pip",
+   "level": "common",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Tiny, nimble",
+   "stats": {
+    "top_kmh": 204,
+    "launch": 12.0,
+    "grip": 1.48,
+    "brake": 17.5,
+    "mass_kg": 1050
+   },
+   "skills": [],
+   "route": "bought",
+   "price": {
+    "coins": 4000,
+    "embers": 60
+   },
+   "unlock_id": null,
+   "look": "bubble canopy two seater, short as a hatch, wheel rings pushed to the corners"
+  },
+  {
+   "id": "bruiser",
+   "name": "Bruiser",
+   "level": "common",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Heavy rammer",
+   "stats": {
+    "top_kmh": 205,
+    "launch": 11.0,
+    "grip": 1.42,
+    "brake": 17.2,
+    "mass_kg": 1600
+   },
+   "skills": [],
+   "route": "bought",
+   "price": {
+    "coins": 5000,
+    "embers": 80
+   },
+   "unlock_id": null,
+   "look": "armoured wedge with a bull plate under the blade, six flat panels"
+  },
+  {
+   "id": "ridge",
+   "name": "Ridge",
+   "level": "common",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "All terrain",
+   "stats": {
+    "top_kmh": 208,
+    "launch": 11.5,
+    "grip": 1.45,
+    "brake": 17.5,
+    "mass_kg": 1350
+   },
+   "skills": [],
+   "route": "bought",
+   "price": {
+    "coins": 5000,
+    "embers": 80
+   },
+   "unlock_id": null,
+   "look": "raised wedge on exposed long-travel arms, a single roof light strip",
+   "extras": {
+    "offroad_grip": 0.85
+   }
+  },
+  {
+   "id": "vapor",
+   "name": "Vapor",
+   "level": "rare",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Top speed",
+   "stats": {
+    "top_kmh": 226,
+    "launch": 11.8,
+    "grip": 1.46,
+    "brake": 18.0,
+    "mass_kg": 1150
+   },
+   "skills": [],
+   "route": "bought",
+   "price": {
+    "coins": 10000,
+    "embers": 180
+   },
+   "unlock_id": null,
+   "look": "long dart with faired rear wheels and a needle tail"
+  },
+  {
+   "id": "arc",
+   "name": "Arc",
+   "level": "rare",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Grip, track",
+   "stats": {
+    "top_kmh": 214,
+    "launch": 12.4,
+    "grip": 1.55,
+    "brake": 18.2,
+    "mass_kg": 1100
+   },
+   "skills": [],
+   "route": "bought",
+   "price": {
+    "coins": 11000,
+    "embers": 200
+   },
+   "unlock_id": null,
+   "look": "wide, low, open cockpit under a halo hoop wing"
+  },
+  {
+   "id": "skiff",
+   "name": "Skiff",
+   "level": "rare",
+   "drive_type": "hover",
+   "hover": true,
+   "archetype": "Entry hover",
+   "stats": {
+    "top_kmh": 218,
+    "launch": 12.0,
+    "grip": 1.15,
+    "brake": 15.0,
+    "mass_kg": 950
+   },
+   "skills": [],
+   "route": "bought",
+   "price": {
+    "coins": 12000,
+    "embers": 220
+   },
+   "unlock_id": null,
+   "look": "flat glass-topped teardrop on four round pad pods"
+  },
+  {
+   "id": "rook",
+   "name": "Rook",
+   "level": "rare",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Rammer",
+   "stats": {
+    "top_kmh": 214,
+    "launch": 12.0,
+    "grip": 1.48,
+    "brake": 17.8,
+    "mass_kg": 1550
+   },
+   "skills": [],
+   "route": "unlock",
+   "price": null,
+   "unlock_id": "rook_knockout",
+   "look": "slab-sided armoured shuttle with tread-patterned wheel covers"
+  },
+  {
+   "id": "lumen",
+   "name": "Lumen",
+   "level": "epic",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Drifter",
+   "stats": {
+    "top_kmh": 228,
+    "launch": 12.5,
+    "grip": 1.54,
+    "brake": 18.5,
+    "mass_kg": 1150
+   },
+   "skills": [
+    "afterglow"
+   ],
+   "route": "bought",
+   "price": {
+    "coins": 22000,
+    "embers": 450
+   },
+   "unlock_id": null,
+   "look": "swept coupe with a long rear deck, seams curling over the arches",
+   "extras": {
+    "drift_tyre_grip": 0.24
+   }
+  },
+  {
+   "id": "mantis",
+   "name": "Mantis",
+   "level": "epic",
+   "drive_type": "hover",
+   "hover": true,
+   "archetype": "Agile hover",
+   "stats": {
+    "top_kmh": 230,
+    "launch": 12.8,
+    "grip": 1.2,
+    "brake": 15.4,
+    "mass_kg": 980
+   },
+   "skills": [
+    "phase_step"
+   ],
+   "route": "bought",
+   "price": {
+    "coins": 24000,
+    "embers": 500
+   },
+   "unlock_id": null,
+   "look": "narrow body on four forward-swept pad arms, insect stance"
+  },
+  {
+   "id": "wraith",
+   "name": "Wraith",
+   "level": "epic",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Late braker",
+   "stats": {
+    "top_kmh": 234,
+    "launch": 12.6,
+    "grip": 1.56,
+    "brake": 18.0,
+    "mass_kg": 1150
+   },
+   "skills": [
+    "late_apex"
+   ],
+   "route": "unlock",
+   "price": null,
+   "unlock_id": "wraith_finale",
+   "look": "black glass wedge on blade wheels, one thin seam"
+  },
+  {
+   "id": "cinder",
+   "name": "Cinder",
+   "level": "epic",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Heavy tank",
+   "stats": {
+    "top_kmh": 224,
+    "launch": 12.0,
+    "grip": 1.52,
+    "brake": 18.2,
+    "mass_kg": 1700
+   },
+   "skills": [
+    "bulwark"
+   ],
+   "route": "unlock",
+   "price": null,
+   "unlock_id": "cinder_mastery",
+   "look": "wide armoured hull of dark heat-scarred plates"
+  },
+  {
+   "id": "tempest",
+   "name": "Tempest",
+   "level": "legendary",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Top speed",
+   "stats": {
+    "top_kmh": 246,
+    "launch": 13.2,
+    "grip": 1.58,
+    "brake": 19.0,
+    "mass_kg": 1200
+   },
+   "skills": [
+    "overdrive"
+   ],
+   "route": "bought",
+   "price": {
+    "coins": 50000,
+    "embers": 1200
+   },
+   "unlock_id": null,
+   "look": "long cab-forward hyper with a split tail and twin fins"
+  },
+  {
+   "id": "halo",
+   "name": "Halo",
+   "level": "legendary",
+   "drive_type": "hover",
+   "hover": true,
+   "archetype": "Flying hover",
+   "stats": {
+    "top_kmh": 240,
+    "launch": 13.0,
+    "grip": 1.26,
+    "brake": 15.8,
+    "mass_kg": 1000
+   },
+   "skills": [
+    "updraft"
+   ],
+   "route": "unlock",
+   "price": null,
+   "unlock_id": "halo_grudges",
+   "look": "saucer-flat body with a ring pod circling the tail"
+  },
+  {
+   "id": "meridian",
+   "name": "Meridian",
+   "level": "odyssey",
+   "drive_type": "wheels",
+   "hover": false,
+   "archetype": "Hunter",
+   "stats": {
+    "top_kmh": 250,
+    "launch": 13.6,
+    "grip": 1.64,
+    "brake": 19.5,
+    "mass_kg": 1250
+   },
+   "skills": [
+    "echo_charge",
+    "ion_lance"
+   ],
+   "route": "odyssey",
+   "price": null,
+   "unlock_id": null,
+   "look": "long low wedge with one seam from nose to tail, wheels behind blade skirts"
+  },
+  {
+   "id": "zenith",
+   "name": "Zenith",
+   "level": "odyssey",
+   "drive_type": "hover",
+   "hover": true,
+   "archetype": "Drafter",
+   "stats": {
+    "top_kmh": 248,
+    "launch": 13.8,
+    "grip": 1.28,
+    "brake": 16.2,
+    "mass_kg": 1000
+   },
+   "skills": [
+    "ghostline",
+    "slingshot"
+   ],
+   "route": "odyssey",
+   "price": null,
+   "unlock_id": null,
+   "look": "thin tall fin over a flat glass hull, pads as four open rings"
+  }
+ ]
+}

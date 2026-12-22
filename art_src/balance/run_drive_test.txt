@@ -1,0 +1,41 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+unleashed: running, track 1245 m, 8 checkpoints
+ok   the car settles on the ground and stays above it (wheels on ground 4, height 0.70 m (rest 0.70), speed 0.01)
+ok   full throttle reaches at least 40 m/s within 12 seconds on the straight (40.1 m/s after 4.12 s; 0 to 100 km/h in 2.57 s)
+ok   braking from speed stops it (from 40.1 m/s to 0.42 m/s in 2.25 s over 45.0 m; from 100 km/h in 20.9 m)
+     top speed 59.8 m/s (215 km/h), 0 to 200 km/h in 8.3 s
+     lateral grip 2.15 g at 42.2 m/s
+ok   steering changes its heading (68 degrees in 1.5 s at 15 m/s)
+ok   a held handbrake turn produces a slide and fills Charge (entry 31.4 m/s, slide up to 41 deg, mean 32 deg over 3.0 s drifting, Charge 1.67 cells)
+ok   spending Charge on boost raises speed (+24.4 m/s in 1.5 s with boost (Charge 1.67 cells) against +10.7 m/s without)
+ok   0 to 100 km/h, top speed and lateral grip through the suspension hook are within 2% of before the hook (zero_to_100_kmh_s 2.567 against 2.567 (-0.00%), top_speed_ms 59.846 against 59.846 (-0.00%), lateral_grip_g 2.148 against 2.142 (+0.24%))
+ok   the input structure drifts, boosts and presses Skill from the devices, a code driver and a replay (test setup) (slide up to 37 / 37 / 37 deg, boosted true / true / true, skill true / true / true)
+ok   the car driven through its input structure by the devices, by code and by a replay behaves the same (ends 0.000 m apart, velocity within 0.000 m/s, Charge 0.90 / 0.90 / 0.90)
+ok   the car reaches the first checkpoint for the reset check (last checkpoint 1 after 6.1 s)
+ok   the reset returns it to the last checkpoint (80 m away before, 0.00 m from checkpoint 1 after, facing 1.00, speed 0.31)
+ok   driving into a wall is felt as an impact (strongest hit 10.4 m/s)
+ok   the wall hit sends contact(car, "wall", strength, point) with a plausible strength (1 contact events, strongest 10.4 m/s at an approach of 13.5 m/s, points near the car true)
+ok   a car on its roof rights itself (upright after 1.6 s)
+ok   driving against the track shows the wrong way warning
+ok   ramming a parked car sends contact from both cars with a plausible strength (at 17.6 m/s: player felt 9.5 m/s, the parked car 9.6 m/s (2 events))
+ok   a ghosted car (ghost_until) has no contact with cars and is driven through (ghosted true, 0 contact events, drove through true)
+ok   crossing checkpoints in order completes a lap and records a time (lap 41.33 s, checkpoints [0, 1, 2, 3, 4, 5, 6, 7, 0], best 41.33 s)
+ok   the car never leaves the world bounds during a 60 second scripted drive (laps done 2, best lap 40.57 s, top speed 52.6 m/s, wall hits 0)
+ok   the car stays above the ground for the whole test (lowest body height above the surface 0.34 m)
+ok   the roster gives Skiff's stats as a hover car ({ "top_speed": 62.2222222222222, "launch_acceleration": 12.5, "tyre_grip": 1.42, "brake_deceleration": 16.2, "car_mass": 950.0, "drive_type": "hover", "level": "rare", "skills": [] })
+ok   the hover car settles on its pads at its hover height (pads hover/hover_pads.gd, on the ground 4, pad gap 0.560 m (design 0.55), height 0.56 m, speed 0.01)
+ok   the hover car reaches its top speed within 3% (62.1 m/s against 62.2 m/s, 0 to 100 km/h in 2.42 s)
+ok   the hover car drifts on its pads and fills Charge (slide up to 47 deg, Charge 1.69 cells, surface road)
+     benchmark on Saltline Causeway: Blade 62.69 s, 0 impacts
+ok   the autopilot drives a clean benchmark lap for a wheeled and a hover car's stats (grey track, no Charge used: Blade 40.53 s (top 52.6 m/s), Skiff 41.02 s (top 53.4 m/s))
+ok   the benchmark lap runs on Saltline Causeway now that its track.json exists (Blade 62.69 s, top 59.5 m/s, 0 impacts)
+ok   a wheeled car hitting the practice circuit's own wall at 50 m/s and 10 degrees rises less than 0.2 m (0.12 m above its ride height at most)
+     on the practice circuit's wall as built (solid box segments) a car hit at 50 m/s, 10 deg rises 0.12 m (wheels), 0.05 m (hover) above its ride height
+     on a solid box wall: 0.11 m (wheels), 0.05 m (hover; pads are hover/hover_pads.gd)
+ok   a hover car hitting the practice circuit's own wall at 50 m/s and 10 degrees stays within 0.3 m of its ride height (0.05 m above its ride height at most)
+ok   a wheeled car hitting a solid wall at 50 m/s and 10 degrees does not climb it (rays take no wall as ground) (0.11 m above its ride height at most)
+NUMBERS {"benchmark_grey_blade_s":40.5295588108586,"benchmark_grey_skiff_s":41.0231892068782,"benchmark_saltline_blade_s":62.6944092773644,"best_lap_s":40.5666666666656,"boost_extra_speed_ms":13.7441368103027,"car_contact_strength_ms":[9.51353645324707,9.58026218414307],"charge_after_drift_cells":1.67333333333333,"drift_max_angle_deg":40.9684035474636,"drift_mean_angle_deg":31.5913781005889,"drift_seconds":3.0,"hardest_landing_ms":6.85334873199463,"hover_drift_max_deg":47.1503975199584,"hover_pads_script":true,"hover_rest_gap_m":0.560348808765411,"hover_top_speed_ms":62.0600967407227,"hover_zero_to_100_kmh_s":2.41666666666667,"input_sources_apart_m":0.0,"landings":3,"laps_in_drive":2,"lateral_grip_g":2.14761428234274,"scripted_lap_s":41.3333333333323,"self_right_s":1.65,"settled_height":0.6969193816185,"stop_from_100_kmh_m":20.8628025054932,"stop_from_40_ms_m":44.9669723510742,"top_speed_ms":59.8458061218262,"wall_climb_m":{"grey_wall_hover":0.048470227877299,"grey_wall_wheels":0.117414295856769,"solid_wall_hover":0.048470227877299,"solid_wall_wheels":0.110286474411304},"wall_contact_strength_ms":10.3542947769165,"wall_impact_ms":10.3542947769165,"wall_impacts":0,"zero_to_100_kmh_s":2.56666666666666,"zero_to_200_kmh_s":8.33333333333333,"zero_to_40_ms_s":4.11666666666666}
+DRIVE PASS 29 checks
+WARNING: 1 ObjectDB instance was leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

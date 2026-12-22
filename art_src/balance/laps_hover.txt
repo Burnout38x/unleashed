@@ -1,0 +1,3 @@
+LAP skiff 63.389 top 61.52 impacts 0
+LAP mantis 62.074 top 64.05 impacts 0
+DONE

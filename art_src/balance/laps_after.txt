@@ -1,0 +1,5 @@
+LAP ridge 62.968 top 59.14 impacts 0
+LAP arc 61.626 top 60.84 impacts 0
+LAP lumen 60.559 top 63.28 impacts 0
+LAP tempest 59.466 top 66.96 impacts 0
+LAP skiff 66.970 top 61.42 impacts 0

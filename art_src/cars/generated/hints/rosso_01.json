@@ -1,0 +1,16 @@
+{
+ "note": "Hints for rosso_01 (curved red mid engine car). Everything else is found automatically.",
+ "length_m": 4.55,
+ "wheel_design": {
+  "spokes": 5,
+  "split": true,
+  "note": "five twin spokes"
+ },
+ "maker": "kelvane",
+ "model_cell": "model_lumen",
+ "nose": "-y",
+ "roster_id": "lumen",
+ "paint_default": "#cf3d2e",
+ "normal_sim": 0.3,
+ "normal_radius": 0.18
+}

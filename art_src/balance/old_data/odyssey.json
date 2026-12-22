@@ -1,0 +1,10 @@
+{
+	"epoch": "2027-01-04",
+	"cycle_days": 28,
+	"window_days": 7,
+	"encore_start_day": 26,
+	"encore_days": 2,
+	"encore_min_trials": 3,
+	"trials_per_car": 5,
+	"cars": ["meridian", "zenith"]
+}

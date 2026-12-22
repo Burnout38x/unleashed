@@ -1,0 +1,18 @@
+{
+ "note": "Vapor, from a Sketchfab model by ollitei (CC BY). Written by art_src/cars/sketchfab/tools/sf_build.py.",
+ "length_m": 4.2,
+ "paint_default": "#101215",
+ "maker": "kelvane",
+ "model_cell": "model_vapor",
+ "rim_ratio": 0.7,
+ "wheel_design": {
+  "spokes": 10,
+  "split": false
+ },
+ "arch_gap": 0.03,
+ "crease_deg": 38,
+ "slot_files_extra": {
+  "reflector": "../../models/sf_vapor/sf_vapor_rim.tres"
+ },
+ "roster_id": "vapor"
+}

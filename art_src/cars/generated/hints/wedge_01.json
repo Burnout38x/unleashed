@@ -1,0 +1,13 @@
+{
+ "note": "Hints for wedge_01 (angular yellow mid engine car). Everything else is found automatically.",
+ "length_m": 4.6,
+ "wheel_design": {
+  "spokes": 5,
+  "split": true,
+  "note": "five spokes each splitting into two thin arms"
+ },
+ "maker": "tarne",
+ "model_cell": "model_tempest",
+ "roster_id": "tempest",
+ "paint_default": "#e0a020"
+}

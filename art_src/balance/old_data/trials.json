@@ -1,0 +1,16 @@
+{
+	"meridian": [
+		{"id": "meridian_1", "title": "Hunter: three takedowns", "goal": {"mode": "circuit", "cap": "epic", "difficulty": "pro", "place": 1, "min_takedowns": 3}},
+		{"id": "meridian_2", "title": "Knockout at Legendary cap", "goal": {"mode": "knockout", "cap": "legendary", "difficulty": "pro", "place": 1}},
+		{"id": "meridian_3", "title": "Gold in a Pure Time attack", "goal": {"mode": "time_attack", "cap": "pure", "difficulty": "pro", "medal": "gold"}},
+		{"id": "meridian_4", "title": "Win a Grudge match against your Rival", "goal": {"mode": "grudge", "cap": "legendary", "difficulty": "pro", "place": 1, "vs_current_rival": true}},
+		{"id": "meridian_5", "title": "The Odyssey race", "goal": {"mode": "odyssey", "difficulty": "legend", "place": 1, "loaner": "meridian"}}
+	],
+	"zenith": [
+		{"id": "zenith_1", "title": "Chaser: win from last", "goal": {"mode": "circuit", "cap": "epic", "difficulty": "pro", "place": 1, "last_at_end_of_lap": 1}},
+		{"id": "zenith_2", "title": "Six cells from slipstream", "goal": {"mode": "circuit", "cap": "legendary", "difficulty": "pro", "max_place": 3, "min_slipstream_cells": 6}},
+		{"id": "zenith_3", "title": "Gold in a Pure Time attack with a hover lane", "goal": {"mode": "time_attack", "cap": "pure", "difficulty": "pro", "medal": "gold", "variant_needs": "hover_lane"}},
+		{"id": "zenith_4", "title": "Win a Hover only event at Legendary cap", "goal": {"mode": "hover_only", "cap": "legendary", "difficulty": "pro", "place": 1}},
+		{"id": "zenith_5", "title": "The Odyssey race", "goal": {"mode": "odyssey", "difficulty": "legend", "place": 1, "loaner": "zenith"}}
+	]
+}
