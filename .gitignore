@@ -1,0 +1,13 @@
+.godot/
+build/
+*.pck
+.DS_Store
+__pycache__/
+
+# Kept off the public repository: licence not settled, or holds parts that are not ours to share
+art_src/audio/music_yue/*.wav
+games/unleashed/audio/music/music_afrobeats_01.ogg*
+games/unleashed/audio/music/music_darkpop_01.ogg*
+games/unleashed/audio/music/music_dnb_01.ogg*
+games/unleashed/audio/music/music_hiphop_01.ogg*
+art_src/cars/sketchfab/*_sf/
